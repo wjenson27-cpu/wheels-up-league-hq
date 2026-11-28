@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
   <style>
     .table-wrap { overflow-x: auto; max-width: 100%; margin-bottom: 1.5rem; -webkit-overflow-scrolling: touch; }
     table.archive { width: max-content; min-width: 100%; border-collapse: collapse; font-size: 1rem; }
@@ -38,7 +39,7 @@
       <span class="eyebrow">Archive</span>
       <h1>League history</h1>
       <p class="lede">ESPN 2014–2023 · Fantrax 2024–present.</p>
-      <p><a href="archives.html">Open the 2014–2025 archive</a></p>
+      <p><a class="tap-link" href="archives.html">Open the 2014–2025 archive</a></p>
     </header>
 
     <div class="grid grid-2" style="margin-bottom:1.5rem">
@@ -107,13 +108,20 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       try {
         const data = await WUC.loadJSON("data/history.json");
-        document.getElementById("commishList").innerHTML = (data.commissioners || []).map(c =>
-          `<p class="mb-0" style="margin-bottom:0.5rem"><strong>${WUC.escapeHtml(c.name)}</strong><br><span class="muted">${WUC.escapeHtml(c.era || "")}</span></p>`
-        ).join("");
+        document.getElementById("commishList").innerHTML = WUC.board.boardWrap((data.commissioners || []).map((c) => WUC.board.strip({
+          flight: "HQ",
+          flightLabel: "Flight",
+          gate: "COMM",
+          gateLabel: "Gate",
+          body: `<div class="dep-val"><strong>${WUC.escapeHtml(c.name)}</strong></div><p class="dep-summary">${WUC.escapeHtml(c.era || "")}</p>`,
+          chip: "POSTED",
+          kind: "ontime"
+        })).join(""), "Commissioners");
         const show = (s) => WUC.escapeHtml(WUC.displayText(s || ""));
         const ownerCell = (s) => WUC.escapeHtml(WUC.publicOwner(s, "", ""));
         document.getElementById("ringsLine").textContent = WUC.displayText(data.ringsThrough2025 || "");
@@ -122,61 +130,73 @@
           .map(l => `<li>${show(l)}</li>`)
           .join("");
 
-        const champBody = document.querySelector("#champTable tbody");
-        champBody.innerHTML = (data.champions || []).slice().reverse().map(r => `
-          <tr>
-            <td class="num">${r.year}</td>
-            <td>${show(r.era || "")}</td>
-            <td><strong>${show(r.champion || "")}</strong></td>
-            <td>${ownerCell(r.owner || "")}</td>
-            <td class="num">${show(r.rs || "")}</td>
-            <td class="muted">${show(r.note || "")}</td>
-          </tr>`).join("");
+        const champHost = document.querySelector("#champTable").parentElement;
+        champHost.innerHTML = WUC.board.boardWrap((data.champions || []).slice().reverse().map((r) => WUC.board.strip({
+          flight: String(r.year),
+          flightLabel: "Year",
+          gate: r.era || "—",
+          gateLabel: "Era",
+          plainGate: true,
+          body: `<div class="dep-val"><strong>${show(r.champion || "")}</strong></div><p class="dep-summary">${ownerCell(r.owner || "")}${r.rs ? ` · ${show(r.rs)}` : ""}${r.note ? ` · ${show(r.note)}` : ""}</p>`,
+          chip: "CHAMP",
+          kind: "final"
+        })).join(""), "Champions");
 
-        document.querySelector("#podiumTable tbody").innerHTML = (data.podium || []).slice().reverse().map(r => `
-          <tr>
-            <td class="num">${r.year}</td>
-            <td>${show(r.champion || "")}</td>
-            <td>${show(r.runnerUp || "")}</td>
-            <td>${show(r.third || "")}</td>
-          </tr>`).join("");
+        const podiumHost = document.querySelector("#podiumTable").parentElement;
+        podiumHost.innerHTML = WUC.board.boardWrap((data.podium || []).slice().reverse().map((r) => WUC.board.strip({
+          flight: String(r.year),
+          flightLabel: "Year",
+          gate: "POD",
+          gateLabel: "Gate",
+          body: `<p class="dep-summary"><strong>Champion</strong> ${show(r.champion || "")}<br><strong>Runner-up</strong> ${show(r.runnerUp || "")}<br><strong>Third</strong> ${show(r.third || "")}</p>`,
+          chip: "PODIUM",
+          kind: "delayed"
+        })).join(""), "Podium board");
 
-        document.querySelector("#recordsTable tbody").innerHTML = (data.allTimeRecords || []).map(r => `
-          <tr>
-            <td class="num">${r.rk == null ? "—" : r.rk}</td>
-            <td><strong>${ownerCell(r.owner || "")}</strong></td>
-            <td>${show(r.team2026 || "")}</td>
-            <td class="num">${show(r.overall || "")}</td>
-            <td class="num">${show(r.winPct || "")}</td>
-            <td class="num">${show(r.y2024 || "")}</td>
-            <td class="num">${show(r.y2025 || "")}</td>
-          </tr>`).join("");
+        const recordsHost = document.querySelector("#recordsTable").parentElement;
+        recordsHost.innerHTML = `<p class="scroll-cue" id="recordsCue" hidden>Swipe sideways for the other seasons.</p>` + WUC.board.boardWrap((data.allTimeRecords || []).map((r) => WUC.board.strip({
+          flight: r.rk == null ? "—" : String(r.rk),
+          flightLabel: "Rk",
+          gate: r.winPct || "—",
+          gateLabel: "Win%",
+          plainGate: true,
+          body: `<div class="dep-val"><strong>${ownerCell(r.owner || "")}</strong></div><p class="dep-summary">${show(r.team2026 || "")} · ${show(r.overall || "")} · ’24 ${show(r.y2024 || "—")} · ’25 ${show(r.y2025 || "—")}</p>`,
+          chip: "POSTED",
+          kind: "ontime"
+        })).join(""), "All-time records");
 
-        document.getElementById("seasonTimeline").innerHTML = (data.seasons || []).map(s => `
-          <div class="timeline-item">
-            <div class="timeline-year">${s.year}${s.era ? `<span class="pill">${WUC.escapeHtml(s.era)}</span>` : ""}</div>
-            <div class="card" style="margin-top:0.35rem">
-              <p><strong>Champion:</strong> ${show(s.champion || "TBD")}</p>
-              <p><strong>Runner-up:</strong> ${show(s.runnerUp || "TBD")}</p>
-              ${s.third ? `<p><strong>Third:</strong> ${show(s.third)}</p>` : ""}
-              <p class="muted mb-0">${show(s.note || "")}</p>
-            </div>
-          </div>`).join("");
+        document.getElementById("seasonTimeline").innerHTML = WUC.board.boardWrap((data.seasons || []).map((s) => WUC.board.strip({
+          flight: String(s.year),
+          flightLabel: "Year",
+          gate: s.era || "—",
+          gateLabel: "Era",
+          plainGate: true,
+          body: `<p class="dep-summary"><strong>Champion</strong> ${show(s.champion || "TBD")}<br><strong>Runner-up</strong> ${show(s.runnerUp || "TBD")}${s.third ? `<br><strong>Third</strong> ${show(s.third)}` : ""}</p><p class="dep-summary">${show(s.note || "")}</p>`,
+          chip: s.champion ? "FINAL" : "NOT POSTED",
+          kind: s.champion ? "final" : "delayed"
+        })).join(""), "Season timeline");
 
-        document.getElementById("careerList").innerHTML = (data.careers || []).map(c => `
-          <article class="card career-card">
-            <p class="mb-0">${ownerCell(c.owner) ? `<strong>${ownerCell(c.owner)}</strong> → ` : ""}${show(c.team || "")}</p>
-            <p class="muted mb-0" style="font-size:0.85rem">${WUC.escapeHtml(c.years || "")} · ${WUC.escapeHtml(c.overall || "")}</p>
-            <p class="muted mb-0" style="font-size:0.85rem">${WUC.escapeHtml(c.hardware || "")}</p>
-            <p class="cut">${show(String(c.cut || "").replace(/\s*\((?:confirmed Bill|Bill confirmed)\)/gi, ""))}</p>
-          </article>`).join("");
+        document.getElementById("careerList").innerHTML = WUC.board.boardWrap((data.careers || []).map((c) => WUC.board.strip({
+          flight: "SEAT",
+          flightLabel: "Flight",
+          gate: c.years || "—",
+          gateLabel: "Years",
+          plainGate: true,
+          body: `<div class="dep-val">${ownerCell(c.owner) ? `<strong>${ownerCell(c.owner)}</strong> → ` : ""}${show(c.team || "")}</div><p class="dep-summary">${WUC.escapeHtml(c.overall || "")}${c.hardware ? ` · ${WUC.escapeHtml(c.hardware)}` : ""}</p><p class="cut">${show(String(c.cut || "").replace(/\s*\((?:confirmed Bill|Bill confirmed)\)/gi, ""))}</p>`,
+          chip: "POSTED",
+          kind: "ontime"
+        })).join(""), "Current chairs");
 
-        document.getElementById("alumniList").innerHTML = (data.alumni || []).map(a => `
-          <article class="card career-card">
-            <p class="mb-0">${ownerCell(a.owner) ? `<strong>${ownerCell(a.owner)}</strong>` : ""} <span class="muted">${show(a.years || "")}</span></p>
-            <p class="muted mb-0">${WUC.escapeHtml(a.record || "")}</p>
-            <p class="cut">${show(a.note || "")}</p>
-          </article>`).join("");
+        document.getElementById("alumniList").innerHTML = WUC.board.boardWrap((data.alumni || []).map((a) => WUC.board.strip({
+          flight: "ALUM",
+          flightLabel: "Flight",
+          gate: a.years || "—",
+          gateLabel: "Years",
+          plainGate: true,
+          body: `<div class="dep-val">${ownerCell(a.owner) ? `<strong>${ownerCell(a.owner)}</strong>` : ""}</div><p class="dep-summary">${WUC.escapeHtml(a.record || "")}</p><p class="cut">${show(a.note || "")}</p>`,
+          chip: "CANCELED",
+          kind: "canceled"
+        })).join(""), "Alumni");
       } catch (e) {
         document.getElementById("commishList").innerHTML = `<p class="muted">Couldn’t load history.</p>`;
         console.error(e);

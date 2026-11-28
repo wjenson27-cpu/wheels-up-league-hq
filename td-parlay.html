@@ -11,17 +11,21 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
   <style>
     .wrap-wide { max-width: min(1600px, 98vw); margin: 0 auto; padding: 1.25rem 1rem 3rem; }
     .parlay-toolbar {
       display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
       margin: 0 0 1rem;
     }
-    .parlay-toolbar button, .parlay-toolbar label.btn {
+    .parlay-toolbar button, .parlay-toolbar label.btn, .parlay-toolbar a {
       font: inherit; cursor: pointer;
       background: var(--bg-elev); color: var(--text);
       border: 1px solid var(--border); border-radius: 8px;
       padding: 0.45rem 0.75rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
     }
     .parlay-toolbar button.primary {
       background: rgba(105, 190, 40, 0.2);
@@ -124,7 +128,8 @@
     <header class="page-hero">
       <span class="eyebrow">League side bet</span>
       <h1>TD Parlay</h1>
-      <p class="lede">17 weeks. Anytime TD is Yes, No, or N/A. A week is a HIT when every active pick is Yes. N/A is a player who did not play, and it is left out of that check. <span class="muted dev-note" id="updatedLabel"></span></p>
+      <p class="lede">17 weeks. Anytime TD is Yes, No, or N/A. A week is a HIT when every active pick is Yes. N/A is a player who did not play, and it is left out of that check.</p>
+      <p class="last-sync member-stamp" id="updatedLabel"></p>
       <p class="lede">The published board is this page’s file. Typing here saves only in this browser and does not change that file. Reset board drops those local edits. A published player or result stays when this browser’s copy of that cell is blank.</p>
       <p class="last-sync dev-note" id="parlayAsOf"></p>
       <p class="muted" id="noteLabel"></p>
@@ -147,7 +152,7 @@
     <div id="parlayPhone" class="parlay-phone" hidden></div>
     <div class="card parlay-scroll" id="board"><p class="muted">Loading…</p></div>
 
-    <div class="season-tally">
+    <div class="season-tally dep-tile">
       <div>Season parlays HIT: <strong id="seasonHits">0</strong> <span class="muted">of 17</span></div>
       <div>Season parlays MISS: <strong id="seasonMisses">0</strong></div>
     </div>
@@ -155,6 +160,7 @@
   <div id="site-footer"></div>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     const STORAGE_KEY = "wuc-td-parlay-v1";
     let state = null;
@@ -236,18 +242,34 @@
       const key = String(week);
       const result = weekResult(state.owners, week);
       const status = result === "…" ? "results pending" : result;
+      const tdChip = (td) => {
+        if (!WUC.board) return WUC.escapeHtml(td || "—");
+        if (td === "Yes") return WUC.board.chip("YES", "final");
+        if (td === "No") return WUC.board.chip("NO", "canceled");
+        if (td === "N/A") return WUC.board.chip("N/A", "delayed");
+        return WUC.board.chip("OPEN", "delayed");
+      };
       const rows = state.owners.map((o) => {
         const cell = o.weeks[key] || { player: "", td: "" };
         const who = parlayOwnerLabel(o.name) || "—";
-        return `<li><span class="parlay-who">${WUC.escapeHtml(who)}</span><span class="parlay-player">${WUC.escapeHtml(cell.player || "—")}</span><span class="parlay-td">${WUC.escapeHtml(cell.td || "—")}</span></li>`;
+        const whoHtml = who.length > 12 || !WUC.board
+          ? `<span class="dep-plain">${WUC.escapeHtml(who)}</span>`
+          : WUC.board.flaps(who);
+        return `<li class="dep-row dep-tx-row"><div class="dep-when"><div class="dep-tx-flight"><span class="dep-k">Gate</span>${whoHtml}</div></div><div class="dep-tx-main"><span class="parlay-player">${WUC.escapeHtml(cell.player || "—")}</span></div><div class="dep-status">${tdChip(cell.td)}</div></li>`;
       }).join("");
+      const weekChip = !WUC.board ? "" : result === "HIT"
+        ? WUC.board.chip("HIT", "final")
+        : result === "MISS"
+          ? WUC.board.chip("MISS", "canceled")
+          : WUC.board.chip("OPEN", "delayed");
+      const flight = WUC.board ? WUC.board.flaps(String(week).padStart(2, "0")) : week;
       host.hidden = false;
-      host.innerHTML = `<p class="parlay-week-status"><span>Week ${week}</span><span>${WUC.escapeHtml(status)}</span></p><ol class="parlay-phone-list">${rows}</ol><p class="parlay-week-result">Week result <strong>${WUC.escapeHtml(result)}</strong></p>`;
+      host.innerHTML = `<div class="dep-board"><article class="dep-row dep-tx-row"><div class="dep-when"><div class="dep-tx-flight"><span class="dep-k">Flight</span>${flight}</div></div><div class="dep-tx-main"><p class="parlay-week-status"><span>Week ${week}</span><span>${WUC.escapeHtml(status)}</span></p></div><div class="dep-status">${weekChip}</div></article><ol class="parlay-phone-list">${rows}</ol></div><p class="parlay-week-result">Week result <strong>${WUC.escapeHtml(result)}</strong></p>`;
     }
 
     function render() {
       const published = WUC.provenanceText({ updated: state.updated });
-      document.getElementById("updatedLabel").textContent = published;
+      document.getElementById("updatedLabel").textContent = WUC.memberUpdated({ updated: state.updated });
       document.getElementById("noteLabel").textContent = state.note || "";
       const asOf = document.getElementById("parlayAsOf");
       if (asOf) asOf.textContent = published;

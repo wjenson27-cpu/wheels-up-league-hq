@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
 </head>
 <body class="ds">
   <div id="site-nav"></div>
@@ -18,13 +19,15 @@
     <header class="page-hero">
       <span class="eyebrow">Waiver bank</span>
       <h1>FAAB board</h1>
-      <p class="lede">Team budgets up top. Settled waiver claims ($1+) and trade FAAB below. Starting bank <strong>$<span id="startBudget">115</span></strong>. <span class="muted dev-note" id="updatedLabel"></span></p>
+      <p class="lede">Team budgets up top. Settled waiver claims ($1+) and trade FAAB below. Starting bank <strong>$<span id="startBudget">115</span></strong>.</p>
+      <p class="last-sync member-stamp" id="updatedLabel"></p>
       <p class="muted dev-note" id="faabNote"></p>
     </header>
 
     <section class="card" style="margin-bottom:1.25rem">
       <h2 style="font-size:1.05rem;margin:0 0 0.75rem">Team totals</h2>
-      <div class="trade-board" id="teamTotals"><p class="muted">Loading…</p></div>
+      <p class="scroll-cue" id="faabScrollCue" hidden>Swipe sideways to see Trade −/+ and Left.</p>
+      <div class="trade-board dep-faab" id="teamTotals"><p class="muted">Loading…</p></div>
     </section>
 
     <section class="card" style="margin-bottom:1.25rem">
@@ -41,6 +44,7 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       try {
@@ -48,7 +52,7 @@
         const data = await WUC.loadJSON("data/faab.json");
         const start = data.startingBudget || 115;
         document.getElementById("startBudget").textContent = start;
-        document.getElementById("updatedLabel").textContent = WUC.provenanceText({
+        document.getElementById("updatedLabel").textContent = WUC.memberUpdated({
           updated: data.updated,
           lastSynced: data.lastSynced
         });
@@ -63,37 +67,31 @@
           return (a.name || "").localeCompare(b.name || "");
         });
 
-        document.getElementById("teamTotals").innerHTML = `
-          <table class="trade-table" aria-label="FAAB team totals">
-            <thead>
-              <tr>
-                <th class="col-rank">#</th>
-                <th class="col-team">Team</th>
-                <th class="col-owner">Owner</th>
-                <th class="col-trades">Claims</th>
-                <th class="col-trades">Trade −/+</th>
-                <th class="col-trades">Left</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${teams.map((t, i) => {
-                const claims = t.spentClaims ?? 0;
-                const out = t.tradeOut ?? 0;
-                const inn = t.tradeIn ?? 0;
-                const tradeLabel = (out || inn) ? `−$${out} / +$${inn}` : "—";
-                const left = t.remaining != null ? t.remaining : (t.remainingKnown ?? (start - claims - out + inn));
-                const leftLabel = t.remaining != null ? left : `${left}*`;
-                return `<tr class="${i < 3 ? "hot" : ""}">
-                  <td class="col-rank">${i + 1}</td>
-                  <td class="col-team">${t.id ? WUC.teamLinkHtml(t.id, { size: "sm" }) : WUC.escapeHtml(WUC.displayText(t.name || "—"))}</td>
-                  <td class="col-owner">${WUC.escapeHtml(WUC.publicOwner(t.owner, t.id, "—"))}</td>
-                  <td class="col-trades">$${claims}</td>
-                  <td class="col-trades">${tradeLabel}</td>
-                  <td class="col-trades">$${leftLabel}</td>
-                </tr>`;
-              }).join("")}
-            </tbody>
-          </table>`;
+        const totalsHost = document.getElementById("teamTotals");
+        totalsHost.innerHTML = WUC.board.boardWrap(teams.map((t, i) => {
+          const claims = t.spentClaims ?? 0;
+          const out = t.tradeOut ?? 0;
+          const inn = t.tradeIn ?? 0;
+          const tradeLabel = (out || inn) ? `−$${out} / +$${inn}` : "—";
+          const left = t.remaining != null ? t.remaining : (t.remainingKnown ?? (start - claims - out + inn));
+          const leftLabel = t.remaining != null ? left : `${left}*`;
+          const who = t.id ? WUC.teamLinkHtml(t.id, { size: "sm" }) : WUC.escapeHtml(WUC.displayText(t.name || "—"));
+          const owner = WUC.escapeHtml(WUC.publicOwner(t.owner, t.id, "—"));
+          return WUC.board.strip({
+            flight: String(i + 1),
+            flightLabel: "Flight",
+            gate: `$${leftLabel}`,
+            gateLabel: "Left",
+            body: `${who}<p class="dep-summary">${owner} · Claims $${claims} · Trade −/+ ${WUC.escapeHtml(tradeLabel)}</p>`,
+            chip: `$${leftLabel}`,
+            kind: "final"
+          });
+        }).join(""), "FAAB team totals");
+        const cue = document.getElementById("faabScrollCue");
+        if (cue) {
+          const overflow = totalsHost.scrollWidth > totalsHost.clientWidth + 1;
+          cue.hidden = !overflow;
+        }
 
         const claims = WUC.publicClaims(data.claims)
           .filter((c) => (c.amount || 0) > 0)
@@ -102,35 +100,23 @@
             return String(b.date || "").localeCompare(String(a.date || ""));
           });
 
-        document.getElementById("claimBoard").innerHTML = claims.length ? `
-          <table class="trade-table" aria-label="FAAB claims">
-            <thead>
-              <tr>
-                <th class="col-rank">#</th>
-                <th class="col-team">Claim</th>
-                <th class="col-trades">Bid</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${claims.map((c, i) => {
-                const team = c.team || "Unassigned";
-                const drop = c.dropped ? ` <span class="muted">(−${WUC.escapeHtml(c.dropped)})</span>` : "";
-                const teamLine = c.teamId
-                  ? WUC.teamLinkHtml(c.teamId, { size: "sm" })
-                  : WUC.escapeHtml(WUC.displayText(team));
-                const when = c.date ? WUC.formatDate(c.date) : "";
-                const meta = when ? `${teamLine} <span class="muted">· ${when}</span>` : teamLine;
-                return `<tr class="${i < 3 ? "hot" : ""}">
-                  <td class="col-rank">${i + 1}</td>
-                  <td class="col-team">
-                    <div>${WUC.escapeHtml(c.player || "—")}${drop}</div>
-                    <div class="claim-team muted" style="font-weight:500;margin-top:0.2rem;font-size:0.82rem">${meta}</div>
-                  </td>
-                  <td class="col-trades">$${c.amount}</td>
-                </tr>`;
-              }).join("")}
-            </tbody>
-          </table>` : `<p class="muted">No FAAB claims loaded yet.</p>`;
+        document.getElementById("claimBoard").innerHTML = claims.length ? WUC.board.boardWrap(claims.map((c, i) => {
+          const team = c.team || "Unassigned";
+          const drop = c.dropped ? ` <span class="muted">(−${WUC.escapeHtml(c.dropped)})</span>` : "";
+          const teamLine = c.teamId
+            ? WUC.teamLinkHtml(c.teamId, { size: "sm" })
+            : WUC.escapeHtml(WUC.displayText(team));
+          const when = c.date ? WUC.formatDate(c.date) : "";
+          return WUC.board.strip({
+            flight: String(i + 1),
+            flightLabel: "Flight",
+            gate: `$${c.amount}`,
+            gateLabel: "Bid",
+            body: `<div class="dep-val">${WUC.escapeHtml(c.player || "—")}${drop}</div><p class="dep-summary">${teamLine}${when ? ` · ${when}` : ""}</p>`,
+            chip: "POSTED",
+            kind: "ontime"
+          });
+        }).join(""), "FAAB claims") : `<p class="muted">No FAAB claims loaded yet.</p>`;
 
         const trades = WUC.publicFaabTrades(data.trades)
           .filter((t) => (t.amount || 0) > 0)
@@ -139,34 +125,23 @@
             return String(b.date || "").localeCompare(String(a.date || ""));
           });
 
-        document.getElementById("tradeBoard").innerHTML = trades.length ? `
-          <table class="trade-table" aria-label="Trade FAAB">
-            <thead>
-              <tr>
-                <th class="col-rank">#</th>
-                <th class="col-team">From → To</th>
-                <th class="col-owner">For</th>
-                <th class="col-owner">Date</th>
-                <th class="col-trades">FAAB</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${trades.map((t, i) => {
-                const forWhat = (t.for || []).length
-                  ? (t.for || []).map(WUC.escapeHtml).join(", ")
-                  : "—";
-                const lane = `${WUC.escapeHtml(WUC.displayText(t.fromTeam || "?"))} → ${WUC.escapeHtml(WUC.displayText(t.toTeam || "?"))}`;
-                const off = t.official === false ? ` <span class="muted">(handshake)</span>` : "";
-                return `<tr class="${i < 3 ? "hot" : ""}">
-                  <td class="col-rank">${i + 1}</td>
-                  <td class="col-team">${lane}${off}</td>
-                  <td class="col-owner">${forWhat}</td>
-                  <td class="col-owner">${t.date ? WUC.formatDate(t.date) : "—"}</td>
-                  <td class="col-trades">$${t.amount}</td>
-                </tr>`;
-              }).join("")}
-            </tbody>
-          </table>` : `<p class="muted">No trade FAAB yet.</p>`;
+        document.getElementById("tradeBoard").innerHTML = trades.length ? WUC.board.boardWrap(trades.map((t) => {
+          const forWhat = (t.for || []).length
+            ? (t.for || []).map(WUC.escapeHtml).join(", ")
+            : "—";
+          const lane = `${WUC.escapeHtml(WUC.displayText(t.fromTeam || "?"))} → ${WUC.escapeHtml(WUC.displayText(t.toTeam || "?"))}`;
+          const off = t.official === false;
+          return WUC.board.strip({
+            flight: t.date ? WUC.formatDate(t.date) : "—",
+            flightLabel: "Flight",
+            plainFlight: true,
+            gate: `$${t.amount}`,
+            gateLabel: "FAAB",
+            body: `<div class="dep-val">${lane}</div><p class="dep-summary">${forWhat}</p>`,
+            chip: off ? "HANDSHAKE" : "POSTED",
+            kind: off ? "delayed" : "final"
+          });
+        }).join(""), "Trade FAAB") : `<p class="muted">No trade FAAB yet.</p>`;
       } catch (e) {
         console.error(e);
         document.getElementById("teamTotals").innerHTML = `<p class="muted">Couldn’t load FAAB board.</p>`;

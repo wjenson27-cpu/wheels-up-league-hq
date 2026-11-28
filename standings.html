@@ -172,7 +172,11 @@
             asOf: coverWeek && coverWeek.asOf,
             updated: coverWeek && coverWeek.updated
           });
-          prov.innerHTML = `${WUC.escapeHtml(weekBit)}<span class="dev-note">${WUC.escapeHtml(stamp)}</span>`;
+          const member = WUC.memberUpdated({
+            asOf: coverWeek && coverWeek.asOf,
+            updated: coverWeek && coverWeek.updated
+          });
+          prov.innerHTML = `${WUC.escapeHtml(weekBit)}<span class="member-stamp">${WUC.escapeHtml(member)}</span>`;
         }
 
         const finalWeeks = weeks.filter(WUC.weekIsFinal);

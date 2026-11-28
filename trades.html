@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
 </head>
 <body class="ds">
   <div id="site-nav"></div>
@@ -18,7 +19,8 @@
     <header class="page-hero">
       <span class="eyebrow">Deal sheet</span>
       <h1>Trade scoreboard</h1>
-      <p class="lede">Completed deals only. <span class="muted dev-note" id="updatedLabel"></span></p>
+      <p class="lede">Completed deals only.</p>
+      <p class="last-sync member-stamp" id="updatedLabel"></p>
     </header>
 
     <h2 style="font-size:1.05rem;margin:0 0 0.75rem">Completed</h2>
@@ -31,6 +33,12 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
+  <script type="module">
+    import { tradeWeekNumber } from "./js/live-refresh.js";
+    window.WUC = window.WUC || {};
+    window.WUC.tradeWeek = tradeWeekNumber;
+  </script>
   <script>
     function teamLabel(label) {
       return WUC.teamLinkHtml(label, { size: "sm" });
@@ -45,18 +53,25 @@
       const teamB = teamLabel(rawB);
       const teamAText = WUC.escapeHtml(WUC.officialName(rawA));
       const teamBText = WUC.escapeHtml(WUC.officialName(rawB));
-      const badge = t.official === false ? `<span class="sample-badge">handshake</span>` : "";
       const date = t.date ? WUC.formatDate(t.date) : "—";
-      const week = t.week ? ` · Week ${WUC.escapeHtml(t.week)}` : "";
-      return `
-        <article class="card" style="margin-bottom:0.75rem">
-          <h3 style="margin:0 0 0.35rem;display:flex;flex-wrap:wrap;align-items:center;gap:0.35rem 0.5rem">${teamA} <span aria-hidden="true">↔</span> ${teamB}
-            ${badge}</h3>
-          <p class="muted" style="margin:0 0 0.5rem;font-size:0.8rem">${date}${week}</p>
+      const weekNum = WUC.tradeWeek ? WUC.tradeWeek(t.date, t.week) : t.week;
+      const week = weekNum ? `W${WUC.escapeHtml(String(weekNum))}` : "—";
+      const handshake = t.official === false;
+      let summary = WUC.displayText(t.summary || t.notes || "");
+      if (weekNum) summary = summary.replace(/^\s*Week\s+\d+/i, `Week ${weekNum}`);
+      return WUC.board.strip({
+        flight: week,
+        flightLabel: "Flight",
+        gate: date,
+        gateLabel: "Gate",
+        plainGate: true,
+        body: `<h3 style="margin:0 0 0.35rem;display:flex;flex-wrap:wrap;align-items:center;gap:0.35rem 0.5rem">${teamA} <span aria-hidden="true">↔</span> ${teamB}</h3>
           <p><strong>${teamAText} sends:</strong> ${a || "—"}</p>
           <p><strong>${teamBText} sends:</strong> ${b || "—"}</p>
-          <p class="muted mb-0">${WUC.escapeHtml(WUC.displayText(t.summary || t.notes || ""))}</p>
-        </article>`;
+          <p class="dep-summary">${WUC.escapeHtml(summary)}</p>`,
+        chip: handshake ? "HANDSHAKE" : "POSTED",
+        kind: handshake ? "delayed" : "final"
+      });
     }
 
     function blockCard(b) {
@@ -67,13 +82,17 @@
       const listed = players.length
         ? players.map((p) => WUC.escapeHtml(p)).join(", ")
         : WUC.escapeHtml(b.player || b.assets || "");
-      return `
-        <article class="card" style="margin-bottom:0.75rem">
-          <h3 style="margin:0 0 0.35rem;display:flex;flex-wrap:wrap;align-items:center;gap:0.35rem 0.5rem">${teamLabel(b.teamId || b.team || "Team")}
-            <span class="sample-badge">block</span></h3>
+      return WUC.board.strip({
+        flight: "BLK",
+        flightLabel: "Flight",
+        gate: "OPEN",
+        gateLabel: "Gate",
+        body: `<h3 style="margin:0 0 0.35rem">${teamLabel(b.teamId || b.team || "Team")}</h3>
           <p class="mb-0">${listed ? `<strong>Listed:</strong> ${listed}` : ""}
-            ${note ? `${listed ? " — " : ""}<span class="muted">${WUC.escapeHtml(note)}</span>` : ""}</p>
-        </article>`;
+            ${note ? `${listed ? " — " : ""}<span class="muted">${WUC.escapeHtml(note)}</span>` : ""}</p>`,
+        chip: "BLOCK",
+        kind: "delayed"
+      });
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
@@ -82,9 +101,7 @@
         const teamsFile = await WUC.loadJSON("data/teams.json");
         WUC.indexTeams((teamsFile && teamsFile.teams) || []);
         const data = await WUC.loadJSON("data/trades.json?v=" + Date.now());
-        if (data.updated) {
-          document.getElementById("updatedLabel").textContent = "Updated " + data.updated;
-        }
+        document.getElementById("updatedLabel").textContent = WUC.memberUpdated({ updated: data.updated });
         const completed = WUC.completedTrades(data);
         const blocks = (data.blocks || []).map(blockCard).filter(Boolean);
 
@@ -94,9 +111,9 @@
 
         const done = document.getElementById("tradeCompleted");
         done.removeAttribute("aria-busy");
-        done.innerHTML = completed.length ? completed.map(card).join("") : empty;
+        done.innerHTML = completed.length ? WUC.board.boardWrap(completed.map(card).join(""), "Completed deals") : empty;
         document.getElementById("tradeBlocks").innerHTML =
-          blocks.length ? blocks.join("") : `<p class="muted">No trade-block listings on file.</p>`;
+          blocks.length ? WUC.board.boardWrap(blocks.join(""), "On the block") : `<p class="muted">No trade-block listings on file.</p>`;
       } catch (e) {
         const done = document.getElementById("tradeCompleted");
         done.removeAttribute("aria-busy");

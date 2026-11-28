@@ -95,9 +95,59 @@ export function sameEpochMinute(aMs, bMs) {
   return a === b;
 }
 
+const STAMP_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/* Pacific clock already on the stamp. Nothing here invents a time. */
+export function absolutePtLabel(stamp) {
+  if (typeof stamp !== "string") return "";
+  const m = stamp.trim().match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?\s*(PT|PDT|PST)$/i);
+  if (!m) return "";
+  let hour = Number(m[4]);
+  let ap = (m[7] || "").toUpperCase();
+  if (!ap) {
+    ap = hour >= 12 ? "PM" : "AM";
+    hour = hour % 12 || 12;
+  }
+  const month = STAMP_MONTHS[Number(m[2]) - 1] || m[2];
+  return `${month} ${Number(m[3])}, ${hour}:${m[5]} ${ap} PT`;
+}
+
+const TRADE_WEEK1_THURSDAY = "2026-09-10";
+
+/* Thu–Wed scoring window. Wednesday is the last day of that window, and the
+   waiver run that morning is for the next slate. A Wednesday trade therefore
+   belongs to the next fantasy week, not the week that is ending. */
+export function tradeWeekNumber(dateValue, fallback) {
+  const iso = String(dateValue || "").trim().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) {
+    const n = Number(fallback);
+    return Number.isFinite(n) && n > 0 ? n : null;
+  }
+  const start = Date.parse(`${TRADE_WEEK1_THURSDAY}T00:00:00Z`);
+  const day = Date.parse(`${iso}T00:00:00Z`);
+  const days = Math.round((day - start) / 86400000);
+  let week = 1 + Math.floor(days / 7);
+  const weekday = new Date(day).getUTCDay();
+  if (weekday === 3) week += 1;
+  return week;
+}
+
 export function updatedLabel(ageMs) {
   const min = Math.floor(Math.max(0, ageMs) / 60000);
-  return `updated ${min} min ago`;
+  if (min < 1) return "just now";
+  if (min === 1) return "1 min ago";
+  if (min < 60) return `${min} min ago`;
+  const hours = Math.floor(min / 60);
+  if (hours < 24) return hours === 1 ? "1 hour ago" : `${hours} hours ago`;
+  const days = Math.max(1, Math.round(min / 1440));
+  return days === 1 ? "1 day ago" : `${days} days ago`;
+}
+
+function memberAgeLabel(stamp, ageMs, parsed, now) {
+  if (parsed && parsed.dateOnly && now <= parsed.end) return "updated today";
+  const rel = updatedLabel(ageMs);
+  const abs = absolutePtLabel(stamp);
+  return abs ? `${rel} · ${abs}` : rel;
 }
 
 export function evaluateFreshness({ stamp, now, missing }) {
@@ -106,7 +156,7 @@ export function evaluateFreshness({ stamp, now, missing }) {
   let ageMs = null;
   if (parsed) {
     ageMs = Math.max(0, now - parsed.end);
-    label = parsed.dateOnly && now <= parsed.end ? "updated today" : updatedLabel(ageMs);
+    label = memberAgeLabel(stamp, ageMs, parsed, now);
   } else if (!missing) {
     label = "updated time unavailable";
   }

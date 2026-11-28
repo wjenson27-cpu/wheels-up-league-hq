@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
 </head>
 <body class="ds">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -26,26 +27,26 @@
         <a class="btn btn-primary" href="matchups.html">View this week's matchups</a>
         <a class="btn btn-ghost" href="https://www.fantrax.com/fantasy/league/hms8onqvmsb3ulsx/home" target="_blank" rel="noopener">Fantrax</a>
       </div>
-      <p class="last-sync dev-note" id="homeFresh">Data as of — PT.</p>
+      <p class="last-sync member-stamp" id="homeFresh"></p>
     </section>
 
     <div class="home-stack">
       <article class="card">
         <h2>This week's featured matchup</h2>
         <div id="featuredMatchup" aria-busy="true"><p class="muted">Loading…</p></div>
-        <p class="mt-1"><a href="matchups.html">View this week's matchups</a></p>
+        <p class="mt-1"><a class="tap-link" href="matchups.html">View this week's matchups</a></p>
       </article>
 
       <article class="card">
         <h2>Standings</h2>
         <div id="standingsSnap" aria-busy="true"><p class="muted">Loading…</p></div>
-        <p class="mt-1"><a href="standings.html">View standings</a></p>
+        <p class="mt-1"><a class="tap-link" href="standings.html">View standings</a></p>
       </article>
 
       <article class="card">
         <h2>Awards</h2>
         <p class="muted mb-0">Kitty, Survivor, and Last Ride, from the awards file.</p>
-        <p class="mt-1"><a href="awards.html">View awards</a></p>
+        <p class="mt-1"><a class="tap-link" href="awards.html">View awards</a></p>
       </article>
 
       <article class="card" id="survivorCard">
@@ -56,20 +57,20 @@
       <article class="card">
         <h2>TD Parlay</h2>
         <p class="muted mb-0">Posted picks and results. Edits on that page stay in this browser.</p>
-        <p class="mt-1"><a href="td-parlay.html">View the TD parlay</a></p>
+        <p class="mt-1"><a class="tap-link" href="td-parlay.html">View the TD parlay</a></p>
       </article>
 
       <section class="card">
         <h2>Power rankings</h2>
         <ul class="board-list" id="topBoard"></ul>
-        <p class="mt-1"><a href="rankings.html">View power rankings</a></p>
+        <p class="mt-1"><a class="tap-link" href="rankings.html">View power rankings</a></p>
       </section>
 
       <article class="card">
         <h2>Completed deals</h2>
         <p class="muted mb-0">Completed deals in the trade file. A handshake is a completed deal marked unofficial.</p>
         <div id="tradeBoard" class="trade-board" aria-busy="true"><p class="muted">Loading…</p></div>
-        <p class="mt-1"><a href="trades.html">View completed deals</a></p>
+        <p class="mt-1"><a class="tap-link" href="trades.html">View completed deals</a></p>
       </article>
     </div>
   </main>
@@ -77,6 +78,7 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       const softError = (msg, retryId) =>
@@ -111,17 +113,16 @@
         const tx = val(6);
         const seasonWeeks = val(7) || [];
         const liveMatchups = val(8);
-        if (teamsData) WUC.indexTeams(teamsData.teams || []);
-        const liveTeams = teamsData
-          ? WUC.applyFaab(WUC.liveStandings(teamsData.teams || [], seasonWeeks), faab)
+        const rawTeams = (teamsData && teamsData.teams) || [];
+        if (teamsData) WUC.indexTeams(rawTeams);
+        const tableTeams = teamsData
+          ? WUC.applyFaab(WUC.standingsSource(rawTeams, seasonWeeks), faab)
           : [];
+        const liveTeams = tableTeams;
         if (liveTeams.length) WUC.indexTeams(liveTeams);
 
         const fresh = document.getElementById("homeFresh");
-        if (fresh) {
-          const stamp = liveMatchups && liveMatchups.asOf;
-          fresh.textContent = stamp ? `Data as of ${stamp}.` : "Data as of — PT.";
-        }
+        if (fresh) fresh.textContent = WUC.memberUpdated({ asOf: liveMatchups && liveMatchups.asOf });
         paintFeatured(liveMatchups);
         paintSurvivor(awards);
 
@@ -150,30 +151,17 @@
             board.removeAttribute("aria-busy");
             board.innerHTML = `<p class="muted mb-0">No deals yet — board is clear.</p>`;
           } else {
-            const rows = ranked.map((t, i) => {
-              const n = counts[t.id];
-              const place = i + 1;
-              const hot = place <= 3 && n > 0 ? " hot" : "";
-              return `<tr class="${hot.trim()}">
-                <td class="col-rank">${place}</td>
-                <td class="col-team">${WUC.teamLinkHtml(t.id, { size: "sm" })}</td>
-                <td class="col-owner">${WUC.escapeHtml(WUC.publicOwner(t.owner, t.id, "—"))}</td>
-                <td class="col-trades">${n}</td>
-              </tr>`;
-            }).join("");
-
+            const rows = ranked.map((t, i) => WUC.board.strip({
+              flight: String(i + 1),
+              flightLabel: "Flight",
+              gate: String(counts[t.id]),
+              gateLabel: "Deals",
+              body: `${WUC.teamLinkHtml(t.id, { size: "sm" })}<p class="dep-summary">${WUC.escapeHtml(WUC.publicOwner(t.owner, t.id, "—"))}</p>`,
+              chip: counts[t.id] > 0 ? "POSTED" : "—",
+              kind: i < 3 && counts[t.id] > 0 ? "final" : "ontime"
+            })).join("");
             board.removeAttribute("aria-busy");
-            board.innerHTML = `<table class="trade-table" aria-label="Trade leaderboard">
-              <thead>
-                <tr>
-                  <th class="col-rank">#</th>
-                  <th class="col-team">Team</th>
-                  <th class="col-owner">Owner</th>
-                  <th class="col-trades">Trades</th>
-                </tr>
-              </thead>
-              <tbody>${rows}</tbody>
-            </table>`;
+            board.innerHTML = WUC.board.boardWrap(rows, "Trade leaderboard");
           }
         }
 
@@ -187,7 +175,7 @@
             if (live && live.record) bits.push(WUC.recordLabel(live));
             if (live && WUC.pointsFor(live) != null) bits.push(`${WUC.formatPts(WUC.pointsFor(live))} PF`);
             if (r.opponent) bits.push(r.opponent);
-            return `<li class="board-row"><span class="board-rank">${WUC.escapeHtml(r.rank)}</span><div>${WUC.teamLinkHtml(r.teamId, { size: "sm" })}<div class="muted board-meta">${WUC.escapeHtml(WUC.displayText(bits.join(" · ")))}</div></div></li>`;
+            return `<li class="board-row dep-row dep-tx-row"><div class="dep-when"><div class="dep-tx-flight"><span class="dep-k">Flight</span><span class="board-rank">${WUC.board.flaps(r.rank)}</span></div></div><div class="dep-tx-main">${WUC.teamLinkHtml(r.teamId, { size: "sm" })}<div class="muted board-meta dep-summary">${WUC.escapeHtml(WUC.displayText(bits.join(" · ")))}</div></div></li>`;
           }).join("");
         } else {
           const top = document.getElementById("topBoard");
@@ -205,7 +193,7 @@
           const snap = document.getElementById("standingsSnap");
           if (snap) {
             snap.removeAttribute("aria-busy");
-            snap.innerHTML = WUC.renderStandingsRows(liveTeams.filter((t) => t.played), "official", { compact: true, limit: 5 });
+            snap.innerHTML = WUC.board.standings(liveTeams.filter((t) => t.played), "official", { compact: true, limit: 5, legend: false });
           }
         }
       } catch (e) {
@@ -223,6 +211,12 @@
       }
     });
 
+    function featuredTag(status) {
+      if (status === "final") return { label: "FINAL", kind: "final" };
+      if (status === "live") return { label: "SNAPSHOT", kind: "delayed" };
+      return { label: "NOT POSTED", kind: "delayed" };
+    }
+
     function paintFeatured(live) {
       const host = document.getElementById("featuredMatchup");
       if (!host) return;
@@ -233,15 +227,31 @@
         host.innerHTML = `<p class="muted mb-0">This week's featured matchup isn’t in the saved file.</p>`;
         return;
       }
-      const side = (s) => {
+      const tag = featuredTag(game.status);
+      const slot = games.indexOf(game);
+      const side = (s, which, win) => {
         const name = s.teamId === "ttab" ? "TTAB" : (s.teamId === "eddies" ? "Eagleridge Eddie's" : (s.name || "—"));
         const score = s.score == null ? "—" : WUC.formatPts(s.score);
-        const tag = game.status === "final"
-          ? `<span class="muted">FINAL</span>`
-          : `<span class="dev-note">SNAPSHOT</span>`;
-        return `<p class="home-side">${WUC.teamLinkHtml(s.teamId, { size: "sm", text: name })} <strong class="home-score">${WUC.escapeHtml(String(score))}</strong> ${tag}</p>`;
+        return `<div class="dep-side dep-side-${which}${win ? " is-win" : ""}">
+          <div class="dep-who">${WUC.teamLinkHtml(s.teamId, { size: "sm", text: name })}</div>
+          <div class="dep-score">${WUC.board.scoreReadout(score, win ? "is-win" : "")}</div>
+        </div>`;
       };
-      host.innerHTML = `${side(game.sideA)}${side(game.sideB)}<p class="muted mb-0 dev-note">Data as of ${WUC.escapeHtml(live.asOf || "— PT")}.</p>`;
+      const aScore = Number(game.sideA.score);
+      const bScore = Number(game.sideB.score);
+      const final = game.status === "final";
+      const aWin = final && Number.isFinite(aScore) && Number.isFinite(bScore) && aScore > bScore;
+      const bWin = final && Number.isFinite(aScore) && Number.isFinite(bScore) && bScore > aScore;
+      host.innerHTML = `<div class="dep-board dep-schedule-games is-stacked">${WUC.board.gameHead()}
+        <article class="dep-row dep-game-line">
+          <div class="dep-codes">
+            <div class="dep-flight">${WUC.board.flaps(WUC.board.flightCode(live.week, slot))}</div>
+            <div class="dep-gate">${WUC.board.flaps(WUC.board.gateCode(slot))}</div>
+          </div>
+          <div class="dep-dest"><div class="dep-pair">${side(game.sideA, "a", aWin)}${side(game.sideB, "b", bWin)}</div></div>
+          <div class="dep-status">${WUC.board.chip(tag.label, tag.kind)}</div>
+        </article>
+      </div>`;
     }
 
     function paintSurvivor(awards) {
@@ -257,7 +267,15 @@
         }
         const name = WUC.officialName(latest.teamId, latest.team || "—");
         const score = latest.score == null ? "" : ` · ${WUC.formatPts(latest.score)} pts`;
-        host.innerHTML = `<p class="mb-0">Week ${WUC.escapeHtml(String(latest.week))} · ${WUC.escapeHtml(name)}${WUC.escapeHtml(score)}</p><p class="muted mb-0">Posted in the awards file. <a href="awards.html">View awards</a></p>`;
+        host.innerHTML = WUC.board.strip({
+          flight: String(latest.week).padStart(2, "0"),
+          flightLabel: "Flight",
+          gate: "BUS",
+          gateLabel: "Gate",
+          body: `<p class="dep-summary">Week ${WUC.escapeHtml(String(latest.week))} · ${WUC.escapeHtml(name)}${WUC.escapeHtml(score)}</p><p class="mb-0"><a class="tap-link" href="awards.html">View awards</a></p>`,
+          chip: "FINAL",
+          kind: "final"
+        });
       } catch (err) {
         console.error(err);
         host.innerHTML = `<p class="muted mb-0">Survivor didn’t load. The rest of the page is still here.</p>`;

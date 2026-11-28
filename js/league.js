@@ -348,6 +348,44 @@
     return list;
   }
 
+  /* A posted week that is not final is still in progress.
+     When every posted week is final, the team file is the official board. */
+  function weekInProgress(weeks) {
+    return (weeks || []).some((week) => {
+      const games = week && week.matchups;
+      return Array.isArray(games) && games.length > 0 && !weekIsFinal(week);
+    });
+  }
+
+  function standingsSource(rawTeams, weeks) {
+    const live = liveStandings(rawTeams, weeks);
+    if (weekInProgress(weeks)) return live;
+    const byId = {};
+    live.forEach((team) => { if (team && team.id) byId[team.id] = team; });
+    return (rawTeams || []).filter((team) => team && team.id).map((raw) => {
+      const base = byId[raw.id] || publishTeam(Object.assign({}, raw));
+      const pfRaw = raw.pointsFor != null && raw.pointsFor !== "" ? Number(raw.pointsFor) : (raw.pf != null && raw.pf !== "" ? Number(raw.pf) : null);
+      const paRaw = raw.pointsAgainst != null && raw.pointsAgainst !== "" ? Number(raw.pointsAgainst) : (raw.pa != null && raw.pa !== "" ? Number(raw.pa) : null);
+      const wins = raw.wins != null && raw.wins !== "" ? Number(raw.wins) : base.wins;
+      const losses = raw.losses != null && raw.losses !== "" ? Number(raw.losses) : base.losses;
+      const ties = raw.ties != null && raw.ties !== "" ? Number(raw.ties) : base.ties;
+      const counted = [wins, losses, ties].every((n) => Number.isFinite(Number(n)));
+      const played = counted ? Number(wins) + Number(losses) + Number(ties) : base.played;
+      return Object.assign({}, base, {
+        wins: played ? wins : base.wins,
+        losses: played ? losses : base.losses,
+        ties: played ? ties : base.ties,
+        pointsFor: Number.isFinite(pfRaw) ? pfRaw : base.pointsFor,
+        pointsAgainst: Number.isFinite(paRaw) ? paRaw : base.pointsAgainst,
+        pf: Number.isFinite(pfRaw) ? pfRaw : base.pf,
+        pa: Number.isFinite(paRaw) ? paRaw : base.pa,
+        record: raw.record || base.record,
+        played: played || base.played,
+        standingsRank: raw.standingsRank != null ? raw.standingsRank : base.standingsRank
+      });
+    });
+  }
+
   /* Latest published power board. pendingPublish hides the whole file, or one row. */
   function publishedPowerRanks(data) {
     const byId = {};
@@ -1134,6 +1172,8 @@
     recordLabel,
     sortStandings,
     liveStandings,
+    standingsSource,
+    weekInProgress,
     publishedPowerRanks,
     applyFaab,
     isPublicClaim,

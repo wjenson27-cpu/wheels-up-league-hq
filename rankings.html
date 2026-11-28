@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
   <style>
     .rank-line {
       margin: 0.15rem 0 0.4rem;
@@ -41,6 +42,7 @@
       <span class="eyebrow" id="rankEyebrow">Season board</span>
       <h1>Season power rankings</h1>
       <p class="lede" id="rankLede">The posted board loads from the rankings file.</p>
+      <p class="last-sync member-stamp" id="rankStamp"></p>
     </header>
 
     <ol class="rank-list" id="rankList"><li class="muted">Loading…</li></ol>
@@ -49,6 +51,7 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       try {
@@ -73,8 +76,9 @@
         const week = data.week || 1;
         document.getElementById("rankEyebrow").textContent = `Week ${week} · ${data.season || ""}`.trim();
         const lede = WUC.displayText(data.subtitle || "1–14 with blurbs.");
-        document.getElementById("rankLede").innerHTML =
-          `${WUC.escapeHtml(lede)} <span class="dim dev-note">${WUC.escapeHtml(WUC.provenanceText({ updated: data.updated }))}</span>`;
+        document.getElementById("rankLede").textContent = lede;
+        const stamp = document.getElementById("rankStamp");
+        if (stamp) stamp.textContent = WUC.memberUpdated({ updated: data.updated });
 
         
         function formatBlurb(text) {
@@ -103,14 +107,15 @@
           if (r.playersLeft != null) bits.push(`${r.playersLeft} left`);
           if (r.customW1 != null) bits.push(`W1 HQ ${Number(r.customW1).toFixed(0)}`);
           const line = bits.join(" · ");
+          const flight = WUC.board.flightCode(week, Number(r.rank) - 1);
           return `
-          <li class="rank-row${r.rank <= 3 ? " top3" : ""}" style="--team-color:${(WUC.teamColors && WUC.teamColors[r.teamId] && WUC.teamColors[r.teamId].color) || '#69BE28'}">
-            <div class="rank-num">${r.rank}</div>
+          <li class="rank-row dep-row${r.rank <= 3 ? " top3" : ""}" style="--team-color:${(WUC.teamColors && WUC.teamColors[r.teamId] && WUC.teamColors[r.teamId].color) || '#69BE28'}">
+            <div class="rank-num">${WUC.board.flaps(r.rank)}</div>
             ${WUC.teamMark(r.teamId, { size: "md" })}
             <div>
               <div class="rank-meta">${WUC.escapeHtml(WUC.publicOwner(r.owner, r.teamId, ""))}</div>
               <h2 class="rank-team">${r.teamId ? `<a class="team-link" href="team.html?id=${encodeURIComponent(r.teamId)}">${WUC.escapeHtml(WUC.officialName(r.teamId, r.team))}</a>` : WUC.escapeHtml(WUC.displayText(r.team))}${recordHtml}</h2>
-              <div class="rank-line">${WUC.escapeHtml(line)}</div>
+              <div class="rank-line"><span class="dep-k" style="display:inline;margin-right:6px">Flight</span>${WUC.board.flaps(flight)} · ${WUC.escapeHtml(line)}</div>
               <p class="rank-blurb">${formatBlurb(r.blurb)}</p>
             </div>
           </li>`;

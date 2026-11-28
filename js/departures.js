@@ -87,12 +87,14 @@
     const options = opts || {};
     const weeks = options.weeks || [];
     const playoff = options.playoff || null;
+    const compact = Boolean(options.compact);
     const ranked = WUC.sortStandings(teams, mode, playoff);
     if (!ranked.length) return `<p class="muted mb-0">No clubs in the team file yet.</p>`;
+    const shown = options.limit ? ranked.slice(0, options.limit) : ranked;
     const official = WUC.sortStandings(teams, "official");
     const cut = spots();
     const rows = [];
-    ranked.forEach((team, index) => {
+    shown.forEach((team, index) => {
       const pf = WUC.pointsFor(team);
       const pa = WUC.pointsAgainst(team);
       const diff = pf != null && pa != null ? pf - pa : null;
@@ -113,6 +115,13 @@
       const name = WUC.officialName(team.id);
       const pfText = pf == null ? "—" : WUC.formatPts(pf);
       const paText = pa == null ? "—" : WUC.formatPts(pa);
+      const extra = compact ? "" : `
+        <td class="dep-stat dep-x col-pa" data-k="pa"><span class="dep-val">${plainNum(paText)}</span></td>
+        <td class="dep-stat dep-x" data-k="diff"><span class="dep-val">${plainNum(WUC.formatDiff(diff), diffClass(diff))}</span></td>
+        <td class="dep-stat dep-x" data-k="faab"><span class="dep-val">${plainNum(faab)}</span></td>
+        <td class="dep-stat dep-x" data-k="streak"><span class="dep-val">${flaps(streak || "—")}</span></td>
+        <td class="dep-stat col-playoff" data-k="playoff" title="${esc(oddsTitle)}"><span class="dep-val">${flaps(oddsLabel)}</span></td>`;
+      const more = compact ? "" : `<td class="dep-break" aria-hidden="true"></td><td class="dep-more-cell"><button type="button" class="dep-more-btn" aria-expanded="false">More</button></td>`;
       rows.push(`<tr class="dep-row dep-stand-row${canceled ? " is-canceled" : ""}" data-seed="${seed == null ? "" : seed}">
         <td class="dep-rank col-rank" data-k="rank"><span class="dep-val">${flaps(index + 1)}</span></td>
         <td class="dep-team col-team" data-k="team">
@@ -126,30 +135,26 @@
         </td>
         <td class="dep-stat col-record" data-k="record"><span class="dep-val">${flaps(record)}</span></td>
         <td class="dep-stat col-num dep-pf" data-k="pf"><span class="dep-val">${flaps(pfText)}</span></td>
-        <td class="dep-stat dep-x col-pa" data-k="pa"><span class="dep-val">${plainNum(paText)}</span></td>
-        <td class="dep-stat dep-x" data-k="diff"><span class="dep-val">${plainNum(WUC.formatDiff(diff), diffClass(diff))}</span></td>
-        <td class="dep-stat dep-x" data-k="faab"><span class="dep-val">${plainNum(faab)}</span></td>
-        <td class="dep-stat dep-x" data-k="streak"><span class="dep-val">${flaps(streak || "—")}</span></td>
-        <td class="dep-stat col-playoff" data-k="playoff" title="${esc(oddsTitle)}"><span class="dep-val">${flaps(oddsLabel)}</span></td>
+        ${extra}
         <td class="dep-status">${status ? chip(status.label, status.kind) : ""}</td>
-        <td class="dep-break" aria-hidden="true"></td>
-        <td class="dep-more-cell"><button type="button" class="dep-more-btn" aria-expanded="false">More</button></td>
+        ${more}
       </tr>`);
-      if (mode === "official" && seed != null && nextSeed != null && seed <= cut && nextSeed > cut) {
+      if (!compact && mode === "official" && seed != null && nextSeed != null && seed <= cut && nextSeed > cut) {
         rows.push(`<tr class="dep-cut-row"><td colspan="10"><div class="dep-cut" role="separator"><span>Playoff line</span></div></td></tr>`);
       }
     });
     const lineNote = mode === "official"
       ? `The dashed line sits after seed ${cut} in this record order.`
       : "The playoff line is drawn in record order. Status still uses that seed.";
-    return `<table class="trade-table standings-table dep-board dep-standings" aria-label="League standings">
-      <colgroup>
-        <col class="dep-c-rank"><col class="dep-c-team"><col class="dep-c-sm"><col class="dep-c-num">
+    const legend = options.legend === false ? "" : `<p class="dep-legend">CLINCHED and CANCELED come from the playoff odds. ON TIME is a seed in the top ${cut}. DELAYED is seed ${cut + 1} or lower. ${lineNote}</p>`;
+    const cols = compact
+      ? `<col class="dep-c-rank"><col class="dep-c-team"><col class="dep-c-sm"><col class="dep-c-num"><col class="dep-c-status">`
+      : `<col class="dep-c-rank"><col class="dep-c-team"><col class="dep-c-sm"><col class="dep-c-num">
         <col class="dep-c-num"><col class="dep-c-diff"><col class="dep-c-sm"><col class="dep-c-sm">
-        <col class="dep-c-play"><col class="dep-c-status">
-      </colgroup>
-      <thead><tr class="dep-stand-head">
-        <th class="h-rank col-rank">#</th>
+        <col class="dep-c-play"><col class="dep-c-status">`;
+    const head = compact
+      ? `<th class="h-rank col-rank">#</th><th class="h-team col-team">Team</th><th class="h-record col-record">W-L</th><th class="h-pf col-num">PF</th><th class="h-status">Status</th>`
+      : `<th class="h-rank col-rank">#</th>
         <th class="h-team col-team">Team</th>
         <th class="h-record col-record">W-L</th>
         <th class="h-pf col-num">PF</th>
@@ -158,11 +163,35 @@
         <th class="h-faab">FAAB</th>
         <th class="h-streak">Streak</th>
         <th class="h-playoff col-playoff">Playoff %</th>
-        <th class="h-status">Status</th>
-      </tr></thead>
+        <th class="h-status">Status</th>`;
+    return `<table class="trade-table standings-table dep-board dep-standings${compact ? " is-compact" : ""}" aria-label="League standings">
+      <colgroup>${cols}</colgroup>
+      <thead><tr class="dep-stand-head">${head}</tr></thead>
       <tbody>${rows.join("")}</tbody>
     </table>
-      <p class="dep-legend">CLINCHED and CANCELED come from the playoff odds. ON TIME is a seed in the top ${cut}. DELAYED is seed ${cut + 1} or lower. ${lineNote}</p>`;
+      ${legend}`;
+  }
+
+  /* One departures strip: flight, gate, body, status chip. Same tiles as the transaction feed. */
+  function strip(item) {
+    const row = item || {};
+    const flight = row.flight == null || row.flight === ""
+      ? ""
+      : `<div class="dep-tx-flight"><span class="dep-k">${esc(row.flightLabel || "Flight")}</span>${row.plainFlight ? `<span class="dep-plain">${esc(row.flight)}</span>` : flaps(row.flight)}</div>`;
+    const gate = row.gate == null || row.gate === ""
+      ? ""
+      : `<div class="dep-tx-gate"><span class="dep-k">${esc(row.gateLabel || "Gate")}</span>${row.plainGate ? `<span class="dep-plain">${esc(row.gate)}</span>` : flaps(row.gate)}</div>`;
+    const status = row.chip ? `<div class="dep-status">${chip(row.chip, row.kind || "ontime")}</div>` : "";
+    return `<article class="dep-row dep-tx-row${row.canceled ? " is-canceled" : ""}">
+      <div class="dep-when">${flight}${gate}</div>
+      <div class="dep-tx-main">${row.body || ""}</div>
+      ${status}
+    </article>`;
+  }
+
+  function boardWrap(html, label) {
+    const name = label ? ` aria-label="${esc(label)}"` : "";
+    return `<div class="dep-board" role="list"${name}>${html || ""}</div>`;
   }
 
   function sideLine(nameHtml, scoreText, win, which) {
@@ -346,6 +375,8 @@
     weekBoard,
     schedulePage,
     transactions,
+    strip,
+    boardWrap,
     statusKind,
     scoreReadout,
     gameHead
