@@ -199,7 +199,7 @@
 .team-card a {
   display: inline-flex;
   align-items: center;
-  min-height: 40px;
+  min-height: 44px;
   max-width: 100%;
 }
 
@@ -207,8 +207,8 @@
   display: inline-flex;
   align-items: center;
   max-width: 100%;
-  min-width: 40px;
-  min-height: 40px;
+  min-width: 44px;
+  min-height: 44px;
   color: #FFFFFF;
 }
 
@@ -879,5 +879,151 @@ table.dep-standings .dep-name {
     flex-wrap: nowrap;
     overflow: hidden;
   }
+
+  /* A featured row inside a half-width card stays stacked. The wide
+     flight/gate/two-sides strip needs the full page. */
+  .dep-schedule-games.is-stacked .dep-game-head {
+    display: flex;
+    grid-template-columns: none;
+  }
+  .dep-schedule-games.is-stacked .dep-game-line {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "codes status"
+      "dest dest";
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+    padding: 8px 10px;
+  }
+  .dep-schedule-games.is-stacked .dep-codes,
+  .dep-schedule-games.is-stacked .dep-dest,
+  .dep-schedule-games.is-stacked .dep-pair {
+    display: flex;
+  }
+  .dep-schedule-games.is-stacked .dep-codes { flex-wrap: nowrap; gap: 10px 14px; }
+  .dep-schedule-games.is-stacked .dep-dest { grid-area: dest; }
+  .dep-schedule-games.is-stacked .dep-pair { flex-direction: column; gap: 4px; }
+  .dep-schedule-games.is-stacked .dep-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    min-height: 44px;
+  }
+  .dep-schedule-games.is-stacked .team-inline > span:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
 }
+
+/* Member stamp. Dev notes stay hidden in the design-system sheet. */
+.member-stamp {
+  display: block;
+  margin: 8px 0 0;
+  color: #AFC0D6;
+  font-family: Archivo, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+html[data-brand="wu-hq"] .scroll-cue:not([hidden]) {
+  display: block;
+  margin: 0 0 8px;
+  color: #E9B44C;
+  font-family: Archivo, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+/* FAAB totals reflow: Left and Trade sit on the tile, not past the edge. */
+.dep-faab .dep-tx-row { align-items: center; }
+.dep-faab .dep-summary { margin: 4px 0 0; }
+.dep-faab .dep-plain,
+.dep-faab .flap-tiles { max-width: 100%; }
+
+html[data-brand="wu-hq"] .card.dep-tile,
+html[data-brand="wu-hq"] .dep-tile,
+html[data-brand="wu-hq"] .recap-card,
+html[data-brand="wu-hq"] .yearly-card,
+html[data-brand="wu-hq"] .award-spotlight,
+html[data-brand="wu-hq"] .move-card,
+html[data-brand="wu-hq"] .career-card,
+html[data-brand="wu-hq"] .rank-row.dep-row {
+  background: #0E2A4A;
+  border: 1px solid #1E3A5F;
+  border-radius: 10px;
+  color: #FFFFFF;
+}
+
+.recap-card .matchup {
+  background: #07182C;
+  border: 1px solid #1E3A5F;
+  border-radius: 10px;
+  border-top: 1px solid #1E3A5F;
+  padding: 10px 12px;
+  margin-top: 8px;
+}
+
+#scoreChart,
+.vbars {
+  max-width: 100%;
+  min-width: 0;
+}
+.vbars { overflow: hidden; }
+.vbar-pts,
+.vbar-wk {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Archives stay on the same navy tiles. Gold is only the trophy accent. */
+body.archive-board {
+  font-family: Archivo, system-ui, sans-serif !important;
+  background: #061428 !important;
+  color: #FFFFFF !important;
+}
+body.archive-board header.archive-banner {
+  background: #0E2A4A !important;
+  border-bottom: 1px solid #1E3A5F !important;
+}
+body.archive-board header.archive-banner .sub { color: #E9B44C !important; }
+body.archive-board .card,
+body.archive-board .ring,
+body.archive-board .pod,
+body.archive-board .stat,
+body.archive-board details {
+  background: #0E2A4A !important;
+  border: 1px solid #1E3A5F !important;
+  border-radius: 10px;
+  color: #FFFFFF;
+}
+body.archive-board .card { border-left: 3px solid #E9B44C !important; }
+body.archive-board h2.sec,
+body.archive-board .ring .yr,
+body.archive-board .stat b,
+body.archive-board .yrline h3 { color: #E9B44C !important; }
+body.archive-board table { color: #FFFFFF; }
+body.archive-board th { color: #AFC0D6 !important; letter-spacing: 0.06em; }
+body.archive-board nav.archive-tabs { background: #061428 !important; }
+body.archive-board nav.archive-tabs button {
+  min-height: 44px;
+  background: #0E2A4A !important;
+  border: 1.5px solid #1E3A5F !important;
+  color: #AFC0D6 !important;
+  font-family: Archivo, system-ui, sans-serif;
+}
+body.archive-board nav.archive-tabs button.active {
+  background: #E9B44C !important;
+  border-color: #E9B44C !important;
+  color: #1A1408 !important;
+}
+body.archive-board .chip.gold { color: #E9B44C !important; border-color: #E9B44C !important; }
+body.archive-board tr.g td { background: #1A1408; color: #FDE68A; }
+body.archive-board a.hq-link { min-height: 44px; }
 

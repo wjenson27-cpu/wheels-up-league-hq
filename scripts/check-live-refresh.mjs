@@ -19,7 +19,8 @@ import {
   sameEpochMinute,
   shouldRefresh,
   sourceFiles,
-  updatedLabel
+  updatedLabel,
+  tradeWeekNumber
 } from "../js/live-refresh.js";
 
 const root = join(fileURLToPath(new URL("..", import.meta.url)));
@@ -140,14 +141,21 @@ const age45 = evaluateFreshness({ stamp: "2026-10-29 5:15 PM PT", now: thursday,
 const age44 = evaluateFreshness({ stamp: "2026-10-29 5:16 PM PT", now: thursday, missing: false });
 assert(age46.stale && age46.ageMs === 46 * 60000, `46 min should be stale, got ${age46.ageMs}`);
 assert(!age45.stale && age45.ageMs === STALE_AFTER_MS, "45 min exactly is not older than 45");
-assert(!age44.stale && age44.label === "updated 44 min ago", `44 min label ${age44.label}`);
+assert(!age44.stale && age44.label === "44 min ago · Oct 29, 5:16 PM PT", `44 min label ${age44.label}`);
 assert(age46.reasonText.includes("PT"), "stale reason should name PT");
-assert(updatedLabel(0) === "updated 0 min ago", "zero minutes label");
+assert(updatedLabel(0) === "just now", "zero minutes label");
+assert(tradeWeekNumber("2026-09-10") === 1, "opening Thursday is week 1");
+assert(tradeWeekNumber("2026-09-16") === 2, "first Wednesday waiver is week 2, not week 1");
+assert(tradeWeekNumber("2026-11-24") === 11, "Tuesday Nov 24 stays in week 11");
+assert(tradeWeekNumber("2026-11-25") === 12, "Wednesday Nov 25 is week 12, not the prior week");
+assert(tradeWeekNumber("2026-11-26") === 12, "Thursday Nov 26 is week 12");
+assert(tradeWeekNumber("2026-12-02") === 13, "a future Wednesday is the next slate, not the week that is ending");
+assert(tradeWeekNumber("", 4) === 4, "a missing date keeps the stored week");
 
 // Historical W8 Friday-morning stamp — stale-rule fixtures must not ride the live week roll.
 const fridayMorningAsOf = "2026-10-30 9:17 AM PT";
 const fridayOld = evaluateFreshness({ stamp: fridayMorningAsOf, now: friday, missing: false });
-assert(!fridayOld.stale && /^updated \d+ min ago$/.test(fridayOld.label), `Friday should keep an age without STALE (${fridayOld.label})`);
+assert(!fridayOld.stale && fridayOld.label === "8 hours ago · Oct 30, 9:17 AM PT", `Friday should keep an age without STALE (${fridayOld.label})`);
 const sundayOld = evaluateFreshness({ stamp: fridayMorningAsOf, now: sunday, missing: false });
 assert(sundayOld.stale && sundayOld.ageMs > STALE_AFTER_MS, "Sunday afternoon should mark the Friday morning file STALE");
 
@@ -167,7 +175,7 @@ for (const rel of weekFiles) {
   assert(parsed, `${rel} asOf ${data.asOf} did not parse`);
   const verdict = evaluateFreshness({ stamp: data.asOf, now: sunday, missing: false });
   assert(verdict.stale, `${rel} should be stale on Sun Nov 1 2026`);
-  assert(/^updated \d+ min ago$/.test(verdict.label), `${rel} label ${verdict.label}`);
+  assert(/^\d+ days ago$/.test(verdict.label), `${rel} label ${verdict.label}`);
   assert(data.week != null && Array.isArray(data.matchups), `${rel} lost its week or matchups shape`);
 }
 

@@ -129,7 +129,8 @@ try {
       return { text, asOf, ago, reason };
     });
     if (!/as of 2026-10-30 9:17 AM PT/.test(live.asOf)) throw new Error(`as-of changed: ${live.asOf}`);
-    if (!/^updated \d+ min ago$/.test(live.ago.trim())) throw new Error(`age label: ${live.ago}`);
+    if (!/(just now|\d+ min ago|hour ago|hours ago|day ago|days ago)/.test(live.ago)) throw new Error(`age label: ${live.ago}`);
+    if (!/\bPT\b/.test(live.ago)) throw new Error(`age label missing PT: ${live.ago}`);
     if (!/STALE/.test(live.text) || !/45 min/.test(live.reason) || !/PT/.test(live.reason)) {
       throw new Error(`stale badge missing: ${live.reason}`);
     }
@@ -152,7 +153,7 @@ try {
     ago: (document.getElementById("updatedAgo") || {}).textContent || "",
     stale: (document.getElementById("staleRow") || {}).getAttribute("data-stale") || ""
   }));
-  if (!/^updated \d+ min ago$/.test(freshInfo.ago.trim())) throw new Error(`fresh age label: ${freshInfo.ago}`);
+  if (!/(just now|\d+ min ago|hour ago|hours ago|day ago|days ago|updated today)/.test(freshInfo.ago)) throw new Error(`fresh age label: ${freshInfo.ago}`);
   const weekday = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", weekday: "short" }).format(new Date());
   const gameDay = weekday === "Thu" || weekday === "Sun" || weekday === "Mon";
   if (!gameDay && freshInfo.stale === "yes") throw new Error("STALE showed outside Thu/Sun/Mon PT");

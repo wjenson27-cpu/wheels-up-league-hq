@@ -267,6 +267,34 @@
     return { kind: "unknown", text: v };
   }
 
+  const STAMP_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  function prettyDateOnly(text) {
+    const m = String(text || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return text;
+    const month = STAMP_MONTHS[Number(m[2]) - 1] || m[2];
+    return `${month} ${Number(m[3])}, ${m[1]}`;
+  }
+
+  function prettyPtClock(text) {
+    const m = String(text || "").trim().match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}):(\d{2})(?::\d{2})?\s*(AM|PM)?\s*(PT|PDT|PST)$/i);
+    if (!m) return text;
+    const month = STAMP_MONTHS[Number(m[2]) - 1] || m[2];
+    return `${month} ${Number(m[3])}, ${m[4]}:${m[5]} ${(m[6] || "").toUpperCase()} PT`.replace(/\s+/g, " ").trim();
+  }
+
+  /* Short line for members. A stored clock keeps its time. A date-only stamp stays a date. */
+  function memberUpdated(source) {
+    const src = source || {};
+    const stamps = [src.asOf, src.updated, src.lastSynced].map(classifyStamp).filter(Boolean);
+    const clock = stamps.find((stamp) => stamp.kind === "clock");
+    if (clock) return `Updated ${prettyPtClock(clock.text)}`;
+    const date = stamps.find((stamp) => stamp.kind === "date");
+    if (date) return `Updated ${prettyDateOnly(date.text)}`;
+    if (stamps[0]) return `Updated ${stamps[0].text}`;
+    return "";
+  }
+
   function provenanceText(source) {
     const src = source || {};
     const asOf = classifyStamp(src.asOf);
@@ -328,6 +356,7 @@
     get teamColors() { return teamColors || {}; },
     escapeHtml,
     classifyStamp,
+    memberUpdated,
     provenanceText,
     formatDate,
     podcastUrl,

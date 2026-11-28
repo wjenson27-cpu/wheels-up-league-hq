@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/design-system-tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
   <style>
     .recap-card { margin-bottom: 1.25rem; }
     .recap-card h2 { margin: 0 0 0.35rem; font-size: 1.2rem; }
@@ -40,7 +41,8 @@
     <header class="page-hero">
       <span class="eyebrow">After the dust settles</span>
       <h1>League recap</h1>
-      <p class="lede">Tuesday drops — every matchup, heroes, goats, and smack. <span class="muted" id="updatedLabel"></span></p>
+      <p class="lede">Tuesday drops — every matchup, heroes, goats, and smack.</p>
+      <p class="last-sync member-stamp" id="updatedLabel"></p>
     </header>
     <div id="recapList"><p class="empty-recap">Week 1 games are Sunday 9/13. First recap lands Tuesday 9/15.</p></div>
   </main>
@@ -48,14 +50,12 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
+  <script src="js/departures.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       try {
         const data = await WUC.loadJSON("data/recaps.json");
-        if (data.updated) {
-          document.getElementById("updatedLabel").textContent =
-            `Updated ${WUC.formatDate(data.updated)}.`;
-        }
+        document.getElementById("updatedLabel").textContent = WUC.memberUpdated({ updated: data.updated, asOf: data.asOf });
         const list = (data.recaps || []).slice().sort((a, b) => (b.week || 0) - (a.week || 0));
         if (!list.length) return;
         // Recap prose is published as approved. Do not run it through
@@ -87,8 +87,8 @@
           const closer = r.closer ? `<p class="recap-meta" style="margin-top:1rem">${show(r.closer)}</p>` : "";
           const sample = r.sample ? `<span class="chip" style="margin-left:0.5rem">SAMPLE</span>` : "";
           return `
-            <article class="card recap-card">
-              <h2>${show(r.title || `Week ${r.week}`)}${sample}</h2>
+            <article class="card recap-card dep-tile">
+              <h2>${WUC.board ? WUC.board.flaps(String(r.week).padStart(2, "0")) : ""} ${show(r.title || `Week ${r.week}`)}${sample}</h2>
               <p class="recap-meta">${show(r.dateLabel || "")}</p>
               <p class="recap-open">${show(r.coldOpen || "")}</p>
               ${mus}

@@ -1130,6 +1130,7 @@ async function checkPages() {
                 firstText: first ? first.innerText : "",
                 barLabel: bar ? (bar.getAttribute("aria-label") || "") : "",
                 asOf: ((document.getElementById("asOf") || {}).textContent || ""),
+                ago: ((document.getElementById("updatedAgo") || {}).textContent || ""),
                 formula: ((document.getElementById("formulaText") || {}).textContent || ""),
                 overflow
               };
@@ -1174,8 +1175,11 @@ async function checkPages() {
             if (/\b(pending|bids?|claims?)\b/i.test(info.text)) errors.push("page mentions a bid, claim, or pending item");
             if (!/^as of .+\bPT$/.test(info.asOf.trim())) errors.push(`as-of line is "${info.asOf}"`);
             if (live.asOf && info.asOf.trim() !== `as of ${live.asOf}`) errors.push(`as-of line is "${info.asOf}"`);
-            if (!/updated \d+ min ago/.test(info.text) && !/updated today/.test(info.text)) {
-              errors.push("live page is missing the updated-age line");
+            if (!/(just now|\d+ min ago|hour ago|hours ago|day ago|days ago|updated today)/.test(info.ago || "")) {
+              errors.push(`live page age line is "${info.ago}"`);
+            }
+            if (live.asOf && /\d:\d{2}/.test(live.asOf) && !/\bPT\b/.test(info.ago || "")) {
+              errors.push(`age line is missing the Pacific time: "${info.ago}"`);
             }
             if (!/normal approximation/.test(info.formula) || !/nearest 5%/.test(info.formula)) errors.push("formula is not on the page");
             if (info.overflow > 1) errors.push(`page overflows by ${info.overflow}px`);

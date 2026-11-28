@@ -391,13 +391,17 @@ html[data-brand="wu-hq"] .brand {
   text-decoration: none;
 }
 html[data-brand="wu-hq"] a.team-link:hover { color: var(--ds-kicker); }
-html[data-brand="wu-hq"] .card > p a,
+html[data-brand="wu-hq"] .card a:not(.btn):not(.team-link),
+html[data-brand="wu-hq"] .home-stack a:not(.btn):not(.team-link),
 html[data-brand="wu-hq"] .mt-1 a,
 html[data-brand="wu-hq"] .page-hero a:not(.btn),
-html[data-brand="wu-hq"] .site-footer a {
+html[data-brand="wu-hq"] .site-footer a,
+html[data-brand="wu-hq"] a.tap-link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  padding-top: 8px;
+  padding-bottom: 8px;
   color: var(--ds-link);
   font-weight: 600;
   text-decoration: underline;
@@ -820,11 +824,11 @@ html[data-brand="wu-hq"] iframe { max-width: 100%; }
 /* Pipeline and dev notes. Scripts still fill these nodes. Members do not see them.
    Does not match FAAB table cells (Trade −/+ and Left stay .col-trades). */
 html[data-brand="wu-hq"] .dev-note,
-html[data-brand="wu-hq"] .scroll-cue,
 html[data-brand="wu-hq"] .live-stale-row,
 html[data-brand="wu-hq"] .live-formula-meta,
 html[data-brand="wu-hq"] .live-nowin,
 html[data-brand="wu-hq"] #faabNote {
   display: none !important;
 }
+html[data-brand="wu-hq"] .scroll-cue[hidden] { display: none !important; }
 html[data-brand="wu-hq"] .podcast-embed-wrap iframe { width: 100%; }
