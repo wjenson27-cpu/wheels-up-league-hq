@@ -1,6 +1,6 @@
 {
- "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-28 6:16 AM PT)",
- "asOf": "2026-11-28T06:16:00-08:00",
+ "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-29 8:55 AM PT)",
+ "asOf": "2026-11-29T08:55:00-08:00",
  "week": 12,
  "period": "Nov 25 - Dec 2, 2026",
  "columnsNote": "counts read as done/inProgress/yetToPlay; minutesRemaining; Fantrax win % omitted (not explained on page). First listed team = away, second = home (order-inferred).",
@@ -9,7 +9,7 @@
    {
     "team": "Pocket Agents",
     "score": 66,
-    "proj": 194.3,
+    "proj": 197.16,
     "done": 5,
     "inProgress": 0,
     "yet": 9,
@@ -18,7 +18,7 @@
    {
     "team": "Eagle Ridge Eddies",
     "score": 44,
-    "proj": 194.02,
+    "proj": 194.42,
     "done": 4,
     "inProgress": 0,
     "yet": 10,
@@ -29,7 +29,7 @@
    {
     "team": "Little Ass Boys",
     "score": 73,
-    "proj": 200.42,
+    "proj": 200.13,
     "done": 6,
     "inProgress": 0,
     "yet": 8,
@@ -38,7 +38,7 @@
    {
     "team": "Saltese Slamm",
     "score": 32.5,
-    "proj": 168.9,
+    "proj": 168.28,
     "done": 2,
     "inProgress": 0,
     "yet": 12,
@@ -49,7 +49,7 @@
    {
     "team": "Morningside Muff Divers",
     "score": 59.5,
-    "proj": 191.16,
+    "proj": 182.06,
     "done": 4,
     "inProgress": 0,
     "yet": 10,
@@ -58,7 +58,7 @@
    {
     "team": "The Hypersecretors",
     "score": 68.5,
-    "proj": 189.1,
+    "proj": 188.85,
     "done": 5,
     "inProgress": 0,
     "yet": 9,
@@ -69,7 +69,7 @@
    {
     "team": "Mrs. Doubtpfizer",
     "score": 115.5,
-    "proj": 264.26,
+    "proj": 263.48,
     "done": 5,
     "inProgress": 0,
     "yet": 9,
@@ -78,7 +78,7 @@
    {
     "team": "Drummond Dongers",
     "score": 53,
-    "proj": 215.47,
+    "proj": 215.26,
     "done": 4,
     "inProgress": 0,
     "yet": 10,
@@ -89,7 +89,7 @@
    {
     "team": "Newman Lake Sleep Paralysis Demons",
     "score": 78,
-    "proj": 217.47,
+    "proj": 210.5,
     "done": 4,
     "inProgress": 0,
     "yet": 10,
@@ -98,7 +98,7 @@
    {
     "team": "Indian Trail Slumlords",
     "score": 122,
-    "proj": 245.22,
+    "proj": 244.47,
     "done": 4,
     "inProgress": 0,
     "yet": 10,
@@ -109,7 +109,7 @@
    {
     "team": "Substation",
     "score": 11,
-    "proj": 190.59,
+    "proj": 188.09,
     "done": 1,
     "inProgress": 0,
     "yet": 13,
@@ -118,7 +118,7 @@
    {
     "team": "Valley Old Goats",
     "score": 58,
-    "proj": 195.71,
+    "proj": 196.21,
     "done": 5,
     "inProgress": 0,
     "yet": 9,
@@ -129,7 +129,7 @@
    {
     "team": "Ultron",
     "score": 150.5,
-    "proj": 226.68,
+    "proj": 226.41,
     "done": 9,
     "inProgress": 0,
     "yet": 5,
@@ -138,7 +138,7 @@
    {
     "team": "TTAB",
     "score": 256,
-    "proj": 304.06,
+    "proj": 304.03,
     "done": 10,
     "inProgress": 0,
     "yet": 4,
