@@ -1,6 +1,6 @@
 {
- "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-29 8:55 AM PT)",
- "asOf": "2026-11-29T08:55:00-08:00",
+ "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-29 11:59 AM PT)",
+ "asOf": "2026-11-29T11:59:00-08:00",
  "week": 12,
  "period": "Nov 25 - Dec 2, 2026",
  "columnsNote": "counts read as done/inProgress/yetToPlay; minutesRemaining; Fantrax win % omitted (not explained on page). First listed team = away, second = home (order-inferred).",
@@ -8,141 +8,141 @@
   [
    {
     "team": "Pocket Agents",
-    "score": 66,
-    "proj": 197.16,
+    "score": 81,
+    "proj": 193.49,
     "done": 5,
-    "inProgress": 0,
-    "yet": 9,
-    "min": 540
+    "inProgress": 3,
+    "yet": 6,
+    "min": 427
    },
    {
     "team": "Eagle Ridge Eddies",
-    "score": 44,
-    "proj": 194.42,
+    "score": 87,
+    "proj": 176.1,
     "done": 4,
-    "inProgress": 0,
-    "yet": 10,
-    "min": 600
+    "inProgress": 7,
+    "yet": 3,
+    "min": 366
    }
   ],
   [
    {
     "team": "Little Ass Boys",
-    "score": 73,
-    "proj": 200.13,
+    "score": 119,
+    "proj": 211.27,
     "done": 6,
-    "inProgress": 0,
-    "yet": 8,
-    "min": 480
+    "inProgress": 4,
+    "yet": 4,
+    "min": 335
    },
    {
     "team": "Saltese Slamm",
-    "score": 32.5,
-    "proj": 168.28,
+    "score": 122.5,
+    "proj": 183.95,
     "done": 2,
-    "inProgress": 0,
-    "yet": 12,
-    "min": 720
+    "inProgress": 11,
+    "yet": 1,
+    "min": 331
    }
   ],
   [
    {
     "team": "Morningside Muff Divers",
-    "score": 59.5,
-    "proj": 182.06,
+    "score": 131.5,
+    "proj": 207.82,
     "done": 4,
-    "inProgress": 0,
-    "yet": 10,
-    "min": 600
+    "inProgress": 7,
+    "yet": 3,
+    "min": 349
    },
    {
     "team": "The Hypersecretors",
-    "score": 68.5,
-    "proj": 188.85,
+    "score": 183.5,
+    "proj": 237.54,
     "done": 5,
-    "inProgress": 0,
-    "yet": 9,
-    "min": 540
+    "inProgress": 7,
+    "yet": 2,
+    "min": 288
    }
   ],
   [
    {
     "team": "Mrs. Doubtpfizer",
-    "score": 115.5,
-    "proj": 263.48,
+    "score": 141.5,
+    "proj": 255.38,
     "done": 5,
-    "inProgress": 0,
-    "yet": 9,
-    "min": 540
+    "inProgress": 4,
+    "yet": 5,
+    "min": 400
    },
    {
     "team": "Drummond Dongers",
-    "score": 53,
-    "proj": 215.26,
+    "score": 141.5,
+    "proj": 241.35,
     "done": 4,
-    "inProgress": 0,
-    "yet": 10,
-    "min": 600
+    "inProgress": 6,
+    "yet": 4,
+    "min": 374
    }
   ],
   [
    {
     "team": "Newman Lake Sleep Paralysis Demons",
-    "score": 78,
-    "proj": 210.5,
+    "score": 165.5,
+    "proj": 228.82,
     "done": 4,
-    "inProgress": 0,
-    "yet": 10,
-    "min": 600
+    "inProgress": 9,
+    "yet": 1,
+    "min": 267
    },
    {
     "team": "Indian Trail Slumlords",
-    "score": 122,
-    "proj": 244.47,
+    "score": 171,
+    "proj": 256.16,
     "done": 4,
-    "inProgress": 0,
-    "yet": 10,
-    "min": 600
+    "inProgress": 5,
+    "yet": 5,
+    "min": 409
    }
   ],
   [
    {
     "team": "Substation",
-    "score": 11,
-    "proj": 188.09,
+    "score": 52,
+    "proj": 168.22,
     "done": 1,
-    "inProgress": 0,
-    "yet": 13,
-    "min": 780
+    "inProgress": 7,
+    "yet": 6,
+    "min": 501
    },
    {
     "team": "Valley Old Goats",
-    "score": 58,
-    "proj": 196.21,
+    "score": 69,
+    "proj": 175.44,
     "done": 5,
-    "inProgress": 0,
-    "yet": 9,
-    "min": 540
+    "inProgress": 3,
+    "yet": 6,
+    "min": 425
    }
   ],
   [
    {
     "team": "Ultron",
-    "score": 150.5,
-    "proj": 226.41,
+    "score": 194.5,
+    "proj": 225.65,
     "done": 9,
-    "inProgress": 0,
-    "yet": 5,
-    "min": 300
+    "inProgress": 5,
+    "yet": 0,
+    "min": 114
    },
    {
     "team": "TTAB",
-    "score": 256,
-    "proj": 304.03,
+    "score": 278,
+    "proj": 307.93,
     "done": 10,
-    "inProgress": 0,
-    "yet": 4,
-    "min": 240
+    "inProgress": 3,
+    "yet": 1,
+    "min": 138
    }
   ]
  ]

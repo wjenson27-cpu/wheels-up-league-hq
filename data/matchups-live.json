@@ -6,7 +6,7 @@
   "weekEnd": "2026-12-02",
   "windowLabel": "Nov 26 – Dec 2, 2026",
   "timezone": "PT",
-  "asOf": "2026-11-29 8:55 AM PT",
+  "asOf": "2026-11-29 11:59 AM PT",
   "status": "live",
   "formula": {
     "id": "normal-approx-v1",
@@ -38,12 +38,12 @@
         "logo": "img/logos/ultron.jpg",
         "record": "6-5",
         "lineupSet": true,
-        "score": 150.5,
-        "projection": 226.41,
-        "playersLeft": 5,
+        "score": 194.5,
+        "projection": 225.65,
+        "playersLeft": 0,
         "playersDone": 9,
-        "playersInProgress": 0,
-        "minutesRemaining": 300
+        "playersInProgress": 5,
+        "minutesRemaining": 114
       },
       "sideB": {
         "teamId": "ttab",
@@ -52,18 +52,18 @@
         "logo": "img/logos/ttab.jpg",
         "record": "6-5",
         "lineupSet": true,
-        "score": 256,
-        "projection": 304.03,
-        "playersLeft": 4,
+        "score": 278,
+        "projection": 307.93,
+        "playersLeft": 1,
         "playersDone": 10,
-        "playersInProgress": 0,
-        "minutesRemaining": 240
+        "playersInProgress": 3,
+        "minutesRemaining": 138
       },
       "winProb": {
         "sideA": 0.05,
         "sideB": 0.95,
-        "mu": -77.6,
-        "sigma": 24,
+        "mu": -82.3,
+        "sigma": 8,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -80,12 +80,12 @@
         "logo": "img/logos/substation.jpg",
         "record": "6-5",
         "lineupSet": true,
-        "score": 11,
-        "projection": 188.09,
-        "playersLeft": 13,
+        "score": 52,
+        "projection": 168.22,
+        "playersLeft": 6,
         "playersDone": 1,
-        "playersInProgress": 0,
-        "minutesRemaining": 780
+        "playersInProgress": 7,
+        "minutesRemaining": 501
       },
       "sideB": {
         "teamId": "goats",
@@ -94,18 +94,18 @@
         "logo": "img/logos/goats.jpg",
         "record": "7-4",
         "lineupSet": true,
-        "score": 58,
-        "projection": 196.21,
-        "playersLeft": 9,
+        "score": 69,
+        "projection": 175.44,
+        "playersLeft": 6,
         "playersDone": 5,
-        "playersInProgress": 0,
-        "minutesRemaining": 540
+        "playersInProgress": 3,
+        "minutesRemaining": 425
       },
       "winProb": {
         "sideA": 0.4,
         "sideB": 0.6,
-        "mu": -8.1,
-        "sigma": 37.5,
+        "mu": -7.2,
+        "sigma": 27.7,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -122,12 +122,12 @@
         "logo": "img/logos/pocket.jpg",
         "record": "6-5",
         "lineupSet": true,
-        "score": 66,
-        "projection": 197.16,
-        "playersLeft": 9,
+        "score": 81,
+        "projection": 193.49,
+        "playersLeft": 6,
         "playersDone": 5,
-        "playersInProgress": 0,
-        "minutesRemaining": 540
+        "playersInProgress": 3,
+        "minutesRemaining": 427
       },
       "sideB": {
         "teamId": "eddies",
@@ -136,18 +136,18 @@
         "logo": "img/logos/eddies.jpg",
         "record": "9-2",
         "lineupSet": true,
-        "score": 44,
-        "projection": 194.42,
-        "playersLeft": 10,
+        "score": 87,
+        "projection": 176.1,
+        "playersLeft": 3,
         "playersDone": 4,
-        "playersInProgress": 0,
-        "minutesRemaining": 600
+        "playersInProgress": 7,
+        "minutesRemaining": 366
       },
       "winProb": {
-        "sideA": 0.55,
-        "sideB": 0.45,
-        "mu": 2.7,
-        "sigma": 34.9,
+        "sideA": 0.75,
+        "sideB": 0.25,
+        "mu": 17.4,
+        "sigma": 24,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -164,12 +164,12 @@
         "logo": "img/logos/doubtpfizer.jpg",
         "record": "6-5",
         "lineupSet": true,
-        "score": 115.5,
-        "projection": 263.48,
-        "playersLeft": 9,
+        "score": 141.5,
+        "projection": 255.38,
+        "playersLeft": 5,
         "playersDone": 5,
-        "playersInProgress": 0,
-        "minutesRemaining": 540
+        "playersInProgress": 4,
+        "minutesRemaining": 400
       },
       "sideB": {
         "teamId": "dongers",
@@ -178,18 +178,18 @@
         "logo": "img/logos/dongers.jpg",
         "record": "4-7",
         "lineupSet": true,
-        "score": 53,
-        "projection": 215.26,
-        "playersLeft": 10,
+        "score": 141.5,
+        "projection": 241.35,
+        "playersLeft": 4,
         "playersDone": 4,
-        "playersInProgress": 0,
-        "minutesRemaining": 600
+        "playersInProgress": 6,
+        "minutesRemaining": 374
       },
       "winProb": {
-        "sideA": 0.9,
-        "sideB": 0.1,
-        "mu": 48.2,
-        "sigma": 34.9,
+        "sideA": 0.7,
+        "sideB": 0.3,
+        "mu": 14,
+        "sigma": 24,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -206,12 +206,12 @@
         "logo": "img/logos/lab.jpg",
         "record": "5-6",
         "lineupSet": true,
-        "score": 73,
-        "projection": 200.13,
-        "playersLeft": 8,
+        "score": 119,
+        "projection": 211.27,
+        "playersLeft": 4,
         "playersDone": 6,
-        "playersInProgress": 0,
-        "minutesRemaining": 480
+        "playersInProgress": 4,
+        "minutesRemaining": 335
       },
       "sideB": {
         "teamId": "saltese",
@@ -220,18 +220,18 @@
         "logo": "img/logos/saltese.jpg",
         "record": "4-7",
         "lineupSet": true,
-        "score": 32.5,
-        "projection": 168.28,
-        "playersLeft": 12,
+        "score": 122.5,
+        "projection": 183.95,
+        "playersLeft": 1,
         "playersDone": 2,
-        "playersInProgress": 0,
-        "minutesRemaining": 720
+        "playersInProgress": 11,
+        "minutesRemaining": 331
       },
       "winProb": {
-        "sideA": 0.8,
-        "sideB": 0.2,
-        "mu": 31.8,
-        "sigma": 35.8,
+        "sideA": 0.95,
+        "sideB": 0.05,
+        "mu": 27.3,
+        "sigma": 17.9,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -248,12 +248,12 @@
         "logo": "img/logos/morningside.jpg",
         "record": "3-8",
         "lineupSet": true,
-        "score": 59.5,
-        "projection": 182.06,
-        "playersLeft": 10,
+        "score": 131.5,
+        "projection": 207.82,
+        "playersLeft": 3,
         "playersDone": 4,
-        "playersInProgress": 0,
-        "minutesRemaining": 600
+        "playersInProgress": 7,
+        "minutesRemaining": 349
       },
       "sideB": {
         "teamId": "hyper",
@@ -262,18 +262,18 @@
         "logo": "img/logos/hyper.jpg",
         "record": "5-6",
         "lineupSet": true,
-        "score": 68.5,
-        "projection": 188.85,
-        "playersLeft": 9,
+        "score": 183.5,
+        "projection": 237.54,
+        "playersLeft": 2,
         "playersDone": 5,
-        "playersInProgress": 0,
-        "minutesRemaining": 540
+        "playersInProgress": 7,
+        "minutesRemaining": 288
       },
       "winProb": {
-        "sideA": 0.4,
-        "sideB": 0.6,
-        "mu": -6.8,
-        "sigma": 34.9,
+        "sideA": 0.05,
+        "sideB": 0.95,
+        "mu": -29.7,
+        "sigma": 17.9,
         "decided": false,
         "playersLeftKnown": true
       }
@@ -290,12 +290,12 @@
         "logo": "img/logos/newman.jpg",
         "record": "5-6",
         "lineupSet": true,
-        "score": 78,
-        "projection": 210.5,
-        "playersLeft": 10,
+        "score": 165.5,
+        "projection": 228.82,
+        "playersLeft": 1,
         "playersDone": 4,
-        "playersInProgress": 0,
-        "minutesRemaining": 600
+        "playersInProgress": 9,
+        "minutesRemaining": 267
       },
       "sideB": {
         "teamId": "slumlords",
@@ -304,18 +304,18 @@
         "logo": "img/logos/slumlords.jpg",
         "record": "5-6",
         "lineupSet": true,
-        "score": 122,
-        "projection": 244.47,
-        "playersLeft": 10,
+        "score": 171,
+        "projection": 256.16,
+        "playersLeft": 5,
         "playersDone": 4,
-        "playersInProgress": 0,
-        "minutesRemaining": 600
+        "playersInProgress": 5,
+        "minutesRemaining": 409
       },
       "winProb": {
-        "sideA": 0.15,
-        "sideB": 0.85,
-        "mu": -34,
-        "sigma": 35.8,
+        "sideA": 0.1,
+        "sideB": 0.9,
+        "mu": -27.3,
+        "sigma": 19.6,
         "decided": false,
         "playersLeftKnown": true
       }
