@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-11-28 4:10 PM PT",
+  "asOf": "2026-11-29 5:56 AM PT",
   "faabLeft": 66,
   "startingQB": "Jared Goff",
   "roster": {
@@ -51,7 +51,7 @@
     "Saquon Barkley — Q (active)",
     "Cooper DeJean — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 4:10 PM PT (/workspace/fantrax-raw-2026-11-28-pm.json)",
+  "source": "Fantrax roster sync 2026-11-29 5:56 AM PT (/workspace/fantrax-raw-2026-11-29-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
     "Saquon Barkley — Q (active)",
@@ -63,6 +63,6 @@
     "Saquon Barkley — Q (active)",
     "Cooper DeJean — Q (active)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 4:10 PM PT"
+  "updated": "2026-11-29",
+  "lastSynced": "2026-11-29 5:56 AM PT"
 }

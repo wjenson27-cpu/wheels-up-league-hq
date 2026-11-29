@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-11-28 4:10 PM PT",
+  "asOf": "2026-11-29 5:56 AM PT",
   "faabLeft": 2,
   "startingQB": "Josh Allen",
   "roster": {
@@ -51,7 +51,7 @@
     "Kenneth Walker III — O (IR slot)",
     "Blake Cashman — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 4:10 PM PT (/workspace/fantrax-raw-2026-11-28-pm.json)",
+  "source": "Fantrax roster sync 2026-11-29 5:56 AM PT (/workspace/fantrax-raw-2026-11-29-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [
     "Blake Cashman — Q (active)"
@@ -63,6 +63,6 @@
     "Kenneth Walker III — O (IR slot)",
     "Blake Cashman — Q (active)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 4:10 PM PT"
+  "updated": "2026-11-29",
+  "lastSynced": "2026-11-29 5:56 AM PT"
 }

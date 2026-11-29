@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-11-28 4:10 PM PT",
+  "asOf": "2026-11-29 5:56 AM PT",
   "faabLeft": 4,
   "startingQB": "Kirk Cousins",
   "roster": {
@@ -50,7 +50,7 @@
   "injuryFlags": [
     "DeMarcco Hellams — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 4:10 PM PT (/workspace/fantrax-raw-2026-11-28-pm.json)",
+  "source": "Fantrax roster sync 2026-11-29 5:56 AM PT (/workspace/fantrax-raw-2026-11-29-am.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -58,6 +58,6 @@
   "flags": [
     "DeMarcco Hellams — O (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 4:10 PM PT"
+  "updated": "2026-11-29",
+  "lastSynced": "2026-11-29 5:56 AM PT"
 }
