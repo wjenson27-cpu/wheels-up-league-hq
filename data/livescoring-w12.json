@@ -1,6 +1,6 @@
 {
- "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-29 11:59 AM PT)",
- "asOf": "2026-11-29T11:59:00-08:00",
+ "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-11-29 4:00 PM PT)",
+ "asOf": "2026-11-29T16:00:00-08:00",
  "week": 12,
  "period": "Nov 25 - Dec 2, 2026",
  "columnsNote": "counts read as done/inProgress/yetToPlay; minutesRemaining; Fantrax win % omitted (not explained on page). First listed team = away, second = home (order-inferred).",
@@ -8,141 +8,141 @@
   [
    {
     "team": "Pocket Agents",
-    "score": 81,
-    "proj": 193.49,
-    "done": 5,
-    "inProgress": 3,
-    "yet": 6,
-    "min": 427
+    "score": 147.5,
+    "proj": 187.83,
+    "done": 8,
+    "inProgress": 4,
+    "yet": 2,
+    "min": 150
    },
    {
     "team": "Eagle Ridge Eddies",
-    "score": 87,
-    "proj": 176.1,
-    "done": 4,
-    "inProgress": 7,
-    "yet": 3,
-    "min": 366
+    "score": 163,
+    "proj": 170.24,
+    "done": 11,
+    "inProgress": 3,
+    "yet": 0,
+    "min": 34
    }
   ],
   [
    {
     "team": "Little Ass Boys",
-    "score": 119,
-    "proj": 211.27,
-    "done": 6,
-    "inProgress": 4,
-    "yet": 4,
-    "min": 335
+    "score": 168,
+    "proj": 201.91,
+    "done": 10,
+    "inProgress": 2,
+    "yet": 2,
+    "min": 140
    },
    {
     "team": "Saltese Slamm",
-    "score": 122.5,
-    "proj": 183.95,
-    "done": 2,
-    "inProgress": 11,
+    "score": 198.5,
+    "proj": 206.18,
+    "done": 13,
+    "inProgress": 0,
     "yet": 1,
-    "min": 331
+    "min": 60
    }
   ],
   [
    {
     "team": "Morningside Muff Divers",
-    "score": 131.5,
-    "proj": 207.82,
-    "done": 4,
-    "inProgress": 7,
-    "yet": 3,
-    "min": 349
+    "score": 193.5,
+    "proj": 214.88,
+    "done": 11,
+    "inProgress": 2,
+    "yet": 1,
+    "min": 88
    },
    {
     "team": "The Hypersecretors",
-    "score": 183.5,
-    "proj": 237.54,
-    "done": 5,
-    "inProgress": 7,
-    "yet": 2,
-    "min": 288
+    "score": 260.5,
+    "proj": 263.16,
+    "done": 12,
+    "inProgress": 2,
+    "yet": 0,
+    "min": 20
    }
   ],
   [
    {
     "team": "Mrs. Doubtpfizer",
-    "score": 141.5,
-    "proj": 255.38,
-    "done": 5,
-    "inProgress": 4,
-    "yet": 5,
-    "min": 400
+    "score": 243.5,
+    "proj": 284.68,
+    "done": 9,
+    "inProgress": 3,
+    "yet": 2,
+    "min": 144
    },
    {
     "team": "Drummond Dongers",
-    "score": 141.5,
-    "proj": 241.35,
-    "done": 4,
-    "inProgress": 6,
-    "yet": 4,
-    "min": 374
+    "score": 267.5,
+    "proj": 276.79,
+    "done": 10,
+    "inProgress": 4,
+    "yet": 0,
+    "min": 28
    }
   ],
   [
    {
     "team": "Newman Lake Sleep Paralysis Demons",
-    "score": 165.5,
-    "proj": 228.82,
-    "done": 4,
-    "inProgress": 9,
+    "score": 246,
+    "proj": 251.65,
+    "done": 13,
+    "inProgress": 0,
     "yet": 1,
-    "min": 267
+    "min": 60
    },
    {
     "team": "Indian Trail Slumlords",
-    "score": 171,
-    "proj": 256.16,
-    "done": 4,
-    "inProgress": 5,
-    "yet": 5,
-    "min": 409
+    "score": 212,
+    "proj": 252.74,
+    "done": 9,
+    "inProgress": 2,
+    "yet": 3,
+    "min": 200
    }
   ],
   [
    {
     "team": "Substation",
-    "score": 52,
-    "proj": 168.22,
-    "done": 1,
-    "inProgress": 7,
-    "yet": 6,
-    "min": 501
+    "score": 88,
+    "proj": 157.22,
+    "done": 8,
+    "inProgress": 1,
+    "yet": 5,
+    "min": 314
    },
    {
     "team": "Valley Old Goats",
-    "score": 69,
-    "proj": 175.44,
-    "done": 5,
+    "score": 125,
+    "proj": 187,
+    "done": 8,
     "inProgress": 3,
-    "yet": 6,
-    "min": 425
+    "yet": 3,
+    "min": 202
    }
   ],
   [
    {
     "team": "Ultron",
-    "score": 194.5,
-    "proj": 225.65,
-    "done": 9,
-    "inProgress": 5,
+    "score": 230.5,
+    "proj": 230.5,
+    "done": 14,
+    "inProgress": 0,
     "yet": 0,
-    "min": 114
+    "min": 0
    },
    {
-    "team": "TTAB",
-    "score": 278,
-    "proj": 307.93,
-    "done": 10,
-    "inProgress": 3,
-    "yet": 1,
-    "min": 138
+    "team": "Towner Top Aga Bottom",
+    "score": 319.5,
+    "proj": 321.34,
+    "done": 13,
+    "inProgress": 1,
+    "yet": 0,
+    "min": 6
    }
   ]
  ]
