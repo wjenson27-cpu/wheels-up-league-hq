@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-11-30 5:59 AM PT",
+  "asOf": "2026-11-30 4:14 PM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -50,17 +50,17 @@
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
-    "Malik Washington — Q (reserve)",
-    "Omar Cooper Jr. — O (IR slot)",
+    "Malik Washington — O (reserve)",
+    "Omar Cooper Jr. — Q (IR slot)",
     "Quinnen Williams — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-11-30 5:59 AM PT (/workspace/fantrax-raw-2026-11-30-am.json)",
+  "source": "Fantrax roster sync 2026-11-30 4:14 PM PT (/workspace/fantrax-raw-2026-11-30-pm.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
-    "Malik Washington — Q (reserve)",
+    "Malik Washington — O (reserve)",
     "Quinnen Williams — Q (active)"
   ],
   "pendingClaim": null,
@@ -69,10 +69,10 @@
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
-    "Malik Washington — Q (reserve)",
-    "Omar Cooper Jr. — O (IR slot)",
+    "Malik Washington — O (reserve)",
+    "Omar Cooper Jr. — Q (IR slot)",
     "Quinnen Williams — Q (active)"
   ],
   "updated": "2026-11-30",
-  "lastSynced": "2026-11-30 5:59 AM PT"
+  "lastSynced": "2026-11-30 4:14 PM PT"
 }
