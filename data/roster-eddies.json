@@ -2,27 +2,26 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-11-30 4:14 PM PT",
+  "asOf": "2026-12-01 5:56 AM PT",
   "faabLeft": 25,
-  "startingQB": "J.J. McCarthy",
+  "startingQB": "Brock Purdy",
   "roster": {
     "QB": [
-      "J.J. McCarthy"
+      "Brock Purdy"
     ],
     "RB": [
-      "Breece Hall",
       "Zach Charbonnet",
-      "Dylan Sampson"
+      "Dylan Sampson",
+      "Breece Hall"
     ],
     "WR": [
       "Malik Nabers",
-      "Chimere Dike",
-      "Garrett Wilson",
       "Jalen Coker",
-      "Josh Downs"
+      "Chimere Dike",
+      "Josh Downs",
+      "Garrett Wilson"
     ],
     "TE": [
-      "Dallas Goedert",
       "AJ Barner"
     ],
     "DL": [
@@ -31,8 +30,8 @@
     "LB": [
       "Fred Warner",
       "Jordyn Brooks",
-      "Frankie Luvu",
       "Cedric Gray",
+      "Frankie Luvu",
       "Trenton Simpson"
     ],
     "DB": [
@@ -41,31 +40,31 @@
       "Kyle Hamilton"
     ],
     "IR": [
-      "Brock Purdy",
       "De'Zhaun Stribling",
-      "Brock Bowers"
+      "Brock Bowers",
+      "Dallas Goedert"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Dallas Goedert — Q (active)",
-    "Brock Purdy — Q (IR slot)",
+    "Brock Purdy — Q (active)",
     "De'Zhaun Stribling — IR (IR slot)",
-    "Brock Bowers — Q (IR slot)"
+    "Brock Bowers — Q (IR slot)",
+    "Dallas Goedert — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-30 4:14 PM PT (/workspace/fantrax-raw-2026-11-30-pm.json)",
+  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Dallas Goedert — Q (active)"
+    "Brock Purdy — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Dallas Goedert — Q (active)",
-    "Brock Purdy — Q (IR slot)",
+    "Brock Purdy — Q (active)",
     "De'Zhaun Stribling — IR (IR slot)",
-    "Brock Bowers — Q (IR slot)"
+    "Brock Bowers — Q (IR slot)",
+    "Dallas Goedert — Q (IR slot)"
   ],
-  "updated": "2026-11-30",
-  "lastSynced": "2026-11-30 4:14 PM PT"
+  "updated": "2026-12-01",
+  "lastSynced": "2026-12-01 5:56 AM PT"
 }

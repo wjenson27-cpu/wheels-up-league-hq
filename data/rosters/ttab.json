@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-11-30 4:14 PM PT",
+  "asOf": "2026-12-01 5:56 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -17,22 +17,19 @@
       "Christian Watson",
       "Stefon Diggs",
       "DeVonta Smith",
-      "Jameson Williams",
-      "Ryan Flournoy",
-      "Malik Washington"
+      "Jameson Williams"
     ],
     "TE": [
       "Mark Andrews"
     ],
-    "DL": [
-      "Quinnen Williams"
-    ],
+    "DL": [],
     "LB": [
       "Micah McFadden",
       "Demario Davis",
       "Patrick Queen",
       "Divine Deablo",
-      "Harold Perkins"
+      "Harold Perkins",
+      "Dorian Williams"
     ],
     "DB": [
       "Brian Branch",
@@ -42,7 +39,7 @@
     ],
     "IR": [
       "Omar Cooper Jr.",
-      "Dorian Williams"
+      "Quinnen Williams"
     ]
   },
   "notes": "",
@@ -50,18 +47,15 @@
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
-    "Malik Washington — O (reserve)",
     "Omar Cooper Jr. — Q (IR slot)",
-    "Quinnen Williams — Q (active)"
+    "Quinnen Williams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-30 4:14 PM PT (/workspace/fantrax-raw-2026-11-30-pm.json)",
+  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Malik Washington — O (reserve)",
-    "Quinnen Williams — Q (active)"
+    "DeVonta Smith — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -69,10 +63,9 @@
     "Caleb Williams — Q (active)",
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
-    "Malik Washington — O (reserve)",
     "Omar Cooper Jr. — Q (IR slot)",
-    "Quinnen Williams — Q (active)"
+    "Quinnen Williams — Q (IR slot)"
   ],
-  "updated": "2026-11-30",
-  "lastSynced": "2026-11-30 4:14 PM PT"
+  "updated": "2026-12-01",
+  "lastSynced": "2026-12-01 5:56 AM PT"
 }

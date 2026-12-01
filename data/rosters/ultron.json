@@ -2,11 +2,12 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-11-30 4:14 PM PT",
+  "asOf": "2026-12-01 5:56 AM PT",
   "faabLeft": 4,
-  "startingQB": "Kirk Cousins",
+  "startingQB": "Sam Darnold",
   "roster": {
     "QB": [
+      "Sam Darnold",
       "Kirk Cousins"
     ],
     "RB": [
@@ -17,54 +18,48 @@
       "Amon-Ra St. Brown",
       "Luther Burden",
       "George Pickens",
-      "Rashee Rice",
-      "Antonio Williams"
+      "Rashee Rice"
     ],
     "TE": [
       "Pat Freiermuth"
     ],
     "DL": [
-      "Myles Garrett",
       "Dallas Turner"
     ],
     "LB": [
       "Foyesade Oluokun",
-      "CJ Allen",
       "Nick Bolton",
       "Kendal Daniels",
-      "Jack Gibbens",
-      "Mack Wilson"
+      "Mack Wilson",
+      "CJ Allen"
     ],
     "DB": [
-      "Cameron Lewis",
+      "Ronnie Hickman",
       "Josh Metellus",
-      "Ronnie Hickman"
+      "Cameron Lewis"
     ],
     "IR": [
-      "Sam Darnold",
-      "Darren Waller",
+      "Antonio Williams",
+      "Myles Garrett",
       "DeMarcco Hellams"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Antonio Williams — Q (reserve)",
-    "Myles Garrett — Q (active)",
+    "Antonio Williams — Q (IR slot)",
+    "Myles Garrett — Q (IR slot)",
     "DeMarcco Hellams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-30 4:14 PM PT (/workspace/fantrax-raw-2026-11-30-pm.json)",
+  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
-  "lineupFlags": [
-    "Antonio Williams — Q (reserve)",
-    "Myles Garrett — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Antonio Williams — Q (reserve)",
-    "Myles Garrett — Q (active)",
+    "Antonio Williams — Q (IR slot)",
+    "Myles Garrett — Q (IR slot)",
     "DeMarcco Hellams — Q (IR slot)"
   ],
-  "updated": "2026-11-30",
-  "lastSynced": "2026-11-30 4:14 PM PT"
+  "updated": "2026-12-01",
+  "lastSynced": "2026-12-01 5:56 AM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "doubtpfizer",
   "teamName": "Mrs. Doubtpfizer",
   "owner": "Kyle",
-  "asOf": "2026-11-30 4:14 PM PT",
+  "asOf": "2026-12-01 5:56 AM PT",
   "faabLeft": 64,
   "startingQB": "Dak Prescott",
   "roster": {
@@ -22,9 +22,8 @@
       "Rome Odunze"
     ],
     "TE": [
-      "Colston Loveland",
-      "Hunter Henry",
-      "Kyle Pitts"
+      "Kyle Pitts",
+      "Hunter Henry"
     ],
     "DL": [
       "Byron Young"
@@ -41,25 +40,24 @@
       "Antonio Johnson"
     ],
     "IR": [
-      "TreVeyon Henderson"
+      "TreVeyon Henderson",
+      "Colston Loveland"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Colston Loveland — O (active)",
-    "TreVeyon Henderson — IR (IR slot)"
+    "TreVeyon Henderson — IR (IR slot)",
+    "Colston Loveland — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-30 4:14 PM PT (/workspace/fantrax-raw-2026-11-30-pm.json)",
+  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
   "fantraxTeamId": "xg1akj6omsb3ulv5",
-  "lineupFlags": [
-    "Colston Loveland — O (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Colston Loveland — O (active)",
-    "TreVeyon Henderson — IR (IR slot)"
+    "TreVeyon Henderson — IR (IR slot)",
+    "Colston Loveland — O (IR slot)"
   ],
-  "updated": "2026-11-30",
-  "lastSynced": "2026-11-30 4:14 PM PT"
+  "updated": "2026-12-01",
+  "lastSynced": "2026-12-01 5:56 AM PT"
 }
