@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-01 5:56 AM PT",
+  "asOf": "2026-12-01 4:08 PM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -37,8 +37,8 @@
     ],
     "DB": [
       "Kevin Byard",
-      "Nohl Williams",
-      "Amik Robertson"
+      "Amik Robertson",
+      "Nohl Williams"
     ],
     "IR": [
       "Josh Jacobs",
@@ -48,19 +48,19 @@
   "notes": "",
   "injuryFlags": [
     "Josh Jacobs — Q (IR slot)",
-    "Amik Robertson — Q (reserve)"
+    "Amik Robertson — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
+  "source": "Fantrax roster sync 2026-12-01 4:08 PM PT (/workspace/fantrax-raw-2026-12-01-pm.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
-    "Amik Robertson — Q (reserve)"
+    "Amik Robertson — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Josh Jacobs — Q (IR slot)",
-    "Amik Robertson — Q (reserve)"
+    "Amik Robertson — Q (active)"
   ],
   "updated": "2026-12-01",
-  "lastSynced": "2026-12-01 5:56 AM PT"
+  "lastSynced": "2026-12-01 4:08 PM PT"
 }

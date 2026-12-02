@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-01 5:56 AM PT",
+  "asOf": "2026-12-01 4:08 PM PT",
   "faabLeft": 66,
   "startingQB": "Jared Goff",
   "roster": {
@@ -10,7 +10,6 @@
       "Jared Goff"
     ],
     "RB": [
-      "Saquon Barkley",
       "Jonah Coleman"
     ],
     "WR": [
@@ -36,35 +35,34 @@
     ],
     "DB": [
       "Tony Adams",
-      "Cooper DeJean",
+      "Brandon Jones",
       "Dane Belton",
       "Amani Hooker"
     ],
     "IR": [
+      "Saquon Barkley",
       "Woody Marks",
-      "Brandon Jones"
+      "Cooper DeJean"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Saquon Barkley — Q (active)",
+    "Saquon Barkley — Q (IR slot)",
     "Will Anderson Jr. — Q (active)",
-    "Cooper DeJean — Q (active)"
+    "Cooper DeJean — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-01 5:56 AM PT (/workspace/fantrax-raw-2026-12-01-am.json)",
+  "source": "Fantrax roster sync 2026-12-01 4:08 PM PT (/workspace/fantrax-raw-2026-12-01-pm.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "Saquon Barkley — Q (active)",
-    "Will Anderson Jr. — Q (active)",
-    "Cooper DeJean — Q (active)"
+    "Will Anderson Jr. — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Saquon Barkley — Q (active)",
+    "Saquon Barkley — Q (IR slot)",
     "Will Anderson Jr. — Q (active)",
-    "Cooper DeJean — Q (active)"
+    "Cooper DeJean — Q (IR slot)"
   ],
   "updated": "2026-12-01",
-  "lastSynced": "2026-12-01 5:56 AM PT"
+  "lastSynced": "2026-12-01 4:08 PM PT"
 }
