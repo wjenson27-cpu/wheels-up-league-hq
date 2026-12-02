@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-01 4:08 PM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 66,
   "startingQB": "Jared Goff",
   "roster": {
@@ -36,8 +36,7 @@
     "DB": [
       "Tony Adams",
       "Brandon Jones",
-      "Dane Belton",
-      "Amani Hooker"
+      "Dane Belton"
     ],
     "IR": [
       "Saquon Barkley",
@@ -51,7 +50,7 @@
     "Will Anderson Jr. — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-01 4:08 PM PT (/workspace/fantrax-raw-2026-12-01-pm.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
     "Will Anderson Jr. — Q (active)"
@@ -63,6 +62,6 @@
     "Will Anderson Jr. — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
-  "updated": "2026-12-01",
-  "lastSynced": "2026-12-01 4:08 PM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

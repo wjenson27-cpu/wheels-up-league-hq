@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-01 4:08 PM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 0,
   "startingQB": "Jacoby Brissett",
   "roster": {
@@ -48,7 +48,7 @@
   "injuryFlags": [
     "Drake Maye — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-01 4:08 PM PT (/workspace/fantrax-raw-2026-12-01-pm.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -56,6 +56,6 @@
   "flags": [
     "Drake Maye — O (IR slot)"
   ],
-  "updated": "2026-12-01",
-  "lastSynced": "2026-12-01 4:08 PM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }
