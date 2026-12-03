@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-02 4:17 PM PT",
+  "asOf": "2026-12-03 5:52 AM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -53,10 +53,9 @@
     "Cameron Skattebo — Q (IR slot)",
     "Derrick Moore — Q (active)",
     "Malcolm Rodriguez — Q (reserve)",
-    "Jack Campbell — IR (IR slot)",
-    "Devin White — Q (IR slot)"
+    "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 4:17 PM PT (/workspace/fantrax-raw-2026-12-02-pm.json)",
+  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
     "KC Concepcion — Q (active)",
@@ -74,9 +73,8 @@
     "Cameron Skattebo — Q (IR slot)",
     "Derrick Moore — Q (active)",
     "Malcolm Rodriguez — Q (reserve)",
-    "Jack Campbell — IR (IR slot)",
-    "Devin White — Q (IR slot)"
+    "Jack Campbell — IR (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 4:17 PM PT"
+  "updated": "2026-12-03",
+  "lastSynced": "2026-12-03 5:52 AM PT"
 }

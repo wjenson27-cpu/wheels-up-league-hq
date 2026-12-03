@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-02 4:17 PM PT",
+  "asOf": "2026-12-03 5:52 AM PT",
   "faabLeft": 54,
   "startingQB": "Jared Goff",
   "roster": {
@@ -48,28 +48,25 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Tyler Higbee — Q (reserve)",
     "Will Shipley — Q (reserve)",
     "Saquon Barkley — Q (IR slot)",
     "Will Anderson Jr. — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 4:17 PM PT (/workspace/fantrax-raw-2026-12-02-pm.json)",
+  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "Tyler Higbee — Q (reserve)",
     "Will Shipley — Q (reserve)",
     "Will Anderson Jr. — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Tyler Higbee — Q (reserve)",
     "Will Shipley — Q (reserve)",
     "Saquon Barkley — Q (IR slot)",
     "Will Anderson Jr. — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 4:17 PM PT"
+  "updated": "2026-12-03",
+  "lastSynced": "2026-12-03 5:52 AM PT"
 }

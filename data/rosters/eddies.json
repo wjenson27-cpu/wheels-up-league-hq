@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-02 4:17 PM PT",
+  "asOf": "2026-12-03 5:52 AM PT",
   "faabLeft": 22,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -18,8 +18,8 @@
       "Malik Nabers",
       "Jalen Coker",
       "Chimere Dike",
-      "Josh Downs",
       "Makai Lemon",
+      "Josh Downs",
       "Garrett Wilson"
     ],
     "TE": [
@@ -55,7 +55,7 @@
     "Brock Bowers — Q (IR slot)",
     "Dallas Goedert — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 4:17 PM PT (/workspace/fantrax-raw-2026-12-02-pm.json)",
+  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
     "Brock Purdy — Q (active)",
@@ -72,6 +72,6 @@
     "Brock Bowers — Q (IR slot)",
     "Dallas Goedert — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 4:17 PM PT"
+  "updated": "2026-12-03",
+  "lastSynced": "2026-12-03 5:52 AM PT"
 }
