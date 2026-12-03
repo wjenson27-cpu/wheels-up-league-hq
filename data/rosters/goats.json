@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-02 5:48 AM PT",
+  "asOf": "2026-12-02 4:17 PM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -15,11 +15,12 @@
       "Bucky Irving",
       "Corey Kiner",
       "Justice Hill",
-      "Samaje Perine"
+      "Samaje Perine",
+      "Sean Tucker"
     ],
     "WR": [
       "DK Metcalf",
-      "Tre Tucker",
+      "Jerry Jeudy",
       "Tank Dell"
     ],
     "TE": [
@@ -37,8 +38,7 @@
     ],
     "DB": [
       "Kevin Byard",
-      "Amik Robertson",
-      "Nohl Williams"
+      "Amik Robertson"
     ],
     "IR": [
       "Josh Jacobs",
@@ -47,20 +47,23 @@
   },
   "notes": "",
   "injuryFlags": [
+    "Jerry Jeudy — Q (reserve)",
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 4:17 PM PT (/workspace/fantrax-raw-2026-12-02-pm.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
+    "Jerry Jeudy — Q (reserve)",
     "Amik Robertson — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Jerry Jeudy — Q (reserve)",
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
   "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "lastSynced": "2026-12-02 4:17 PM PT"
 }

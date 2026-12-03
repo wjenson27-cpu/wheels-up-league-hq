@@ -2,8 +2,8 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 2,
+  "asOf": "2026-12-02 4:17 PM PT",
+  "faabLeft": 1,
   "startingQB": "C.J. Stroud",
   "roster": {
     "QB": [
@@ -15,14 +15,15 @@
       "Aaron Jones",
       "D'Andre Swift",
       "Chris Rodriguez Jr.",
-      "Bhayshul Tuten",
       "Rico Dowdle",
+      "RJ Harvey",
       "Kyle Monangai"
     ],
-    "WR": [],
+    "WR": [
+      "Xavier Gipson"
+    ],
     "TE": [
-      "Tucker Kraft",
-      "Dalton Schultz"
+      "Tucker Kraft"
     ],
     "DL": [
       "Chop Robinson"
@@ -30,39 +31,46 @@
     "LB": [
       "Eric Wilson",
       "Henry To'oTo'o",
-      "Jaden Dugger",
       "Jamien Sherwood"
     ],
     "DB": [
       "Emmanuel McNeil-Warren",
-      "Jonas Sanker"
+      "Jonas Sanker",
+      "Ji'Ayir Brown",
+      "Keisean Nixon"
     ],
     "IR": [
+      "Bhayshul Tuten",
       "Jonathon Brooks",
-      "RJ Harvey",
       "Zack Baun"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Bhayshul Tuten — Q (reserve)",
+    "David Montgomery — Q (active)",
+    "RJ Harvey — IR (reserve)",
+    "Bhayshul Tuten — Q (IR slot)",
     "Jonathon Brooks — IR (IR slot)",
-    "RJ Harvey — IR (IR slot)",
+    "Ji'Ayir Brown — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 4:17 PM PT (/workspace/fantrax-raw-2026-12-02-pm.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "Bhayshul Tuten — Q (reserve)"
+    "David Montgomery — Q (active)",
+    "RJ Harvey — IR (reserve)",
+    "Ji'Ayir Brown — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Bhayshul Tuten — Q (reserve)",
+    "David Montgomery — Q (active)",
+    "RJ Harvey — IR (reserve)",
+    "Bhayshul Tuten — Q (IR slot)",
     "Jonathon Brooks — IR (IR slot)",
-    "RJ Harvey — IR (IR slot)",
+    "Ji'Ayir Brown — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
   "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "lastSynced": "2026-12-02 4:17 PM PT"
 }
