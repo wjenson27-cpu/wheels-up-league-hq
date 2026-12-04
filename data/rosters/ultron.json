@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Sam Darnold",
   "roster": {
@@ -21,18 +21,18 @@
       "Rashee Rice"
     ],
     "TE": [
-      "Greg Dulcich",
-      "Pat Freiermuth"
+      "Greg Dulcich"
     ],
     "DL": [
+      "Myles Garrett",
       "Dallas Turner"
     ],
     "LB": [
       "Foyesade Oluokun",
       "Nick Bolton",
       "Kendal Daniels",
-      "Mack Wilson",
-      "CJ Allen"
+      "CJ Allen",
+      "Mack Wilson"
     ],
     "DB": [
       "Ronnie Hickman",
@@ -41,29 +41,34 @@
       "Jalen Thompson"
     ],
     "IR": [
+      "Pat Freiermuth",
       "Antonio Williams",
-      "Myles Garrett",
       "DeMarcco Hellams"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Greg Dulcich — Q (active)",
+    "Pat Freiermuth — Q (IR slot)",
     "Antonio Williams — O (IR slot)",
+    "Kendal Daniels — Q (active)",
     "DeMarcco Hellams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
   "lineupFlags": [
-    "Greg Dulcich — Q (active)"
+    "Greg Dulcich — Q (active)",
+    "Kendal Daniels — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Greg Dulcich — Q (active)",
+    "Pat Freiermuth — Q (IR slot)",
     "Antonio Williams — O (IR slot)",
+    "Kendal Daniels — Q (active)",
     "DeMarcco Hellams — Q (IR slot)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }

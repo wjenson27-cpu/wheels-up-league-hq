@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 1,
   "startingQB": "Josh Allen",
   "roster": {
@@ -54,7 +54,7 @@
     "Jacob Rodriguez — Q (active)",
     "Blake Cashman — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [
     "Micah Parsons — Q (active)",
@@ -70,5 +70,5 @@
     "Blake Cashman — Q (IR slot)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }

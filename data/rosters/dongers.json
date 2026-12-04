@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -13,12 +13,12 @@
       "Tony Pollard"
     ],
     "WR": [
-      "Ladd McConkey",
+      "KaVontae Turpin",
       "D.J. Moore",
       "Chris Olave",
       "Jaxon Smith-Njigba",
-      "Parker Washington",
-      "KaVontae Turpin"
+      "Ladd McConkey",
+      "Parker Washington"
     ],
     "TE": [
       "T.J. Hockenson",
@@ -35,42 +35,38 @@
     "DB": [
       "Nick Cross",
       "Xavier McKinney",
+      "Chuck Clark",
       "Jevon Holland",
       "Jalen Ramsey"
     ],
-    "IR": [
-      "Chuck Clark"
-    ]
+    "IR": []
   },
   "notes": "",
   "injuryFlags": [
-    "Joe Burrow — Q (active)",
+    "KaVontae Turpin — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)",
     "Christian Elliss — Q (active)",
-    "Jevon Holland — Q (active)"
+    "David Bailey — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "Joe Burrow — Q (active)",
+    "KaVontae Turpin — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)",
     "Christian Elliss — Q (active)",
-    "Jevon Holland — Q (active)"
+    "David Bailey — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Joe Burrow — Q (active)",
+    "KaVontae Turpin — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)",
     "Christian Elliss — Q (active)",
-    "Jevon Holland — Q (active)"
+    "David Bailey — Q (reserve)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }

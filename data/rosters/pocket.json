@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 54,
   "startingQB": "Jared Goff",
   "roster": {
@@ -20,9 +20,9 @@
       "Jaylen Waddle"
     ],
     "TE": [
-      "Chigoziem Okonkwo",
-      "Trey McBride",
       "Tyler Higbee",
+      "Trey McBride",
+      "Chigoziem Okonkwo",
       "Dalton Kincaid"
     ],
     "DL": [
@@ -50,23 +50,23 @@
   "injuryFlags": [
     "Will Shipley — Q (reserve)",
     "Saquon Barkley — Q (IR slot)",
-    "Will Anderson Jr. — Q (active)",
+    "Ernest Jones — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
     "Will Shipley — Q (reserve)",
-    "Will Anderson Jr. — Q (active)"
+    "Ernest Jones — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Will Shipley — Q (reserve)",
     "Saquon Barkley — Q (IR slot)",
-    "Will Anderson Jr. — Q (active)",
+    "Ernest Jones — Q (active)",
     "Cooper DeJean — Q (IR slot)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }

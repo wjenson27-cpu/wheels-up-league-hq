@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -47,23 +47,26 @@
   },
   "notes": "",
   "injuryFlags": [
+    "DK Metcalf — Q (active)",
     "Jerry Jeudy — Q (reserve)",
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
+    "DK Metcalf — Q (active)",
     "Jerry Jeudy — Q (reserve)",
     "Amik Robertson — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "DK Metcalf — Q (active)",
     "Jerry Jeudy — Q (reserve)",
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }

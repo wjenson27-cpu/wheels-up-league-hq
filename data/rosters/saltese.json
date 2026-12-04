@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-03 5:52 AM PT",
+  "asOf": "2026-12-03 4:17 PM PT",
   "faabLeft": 1,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -10,13 +10,13 @@
       "C.J. Stroud"
     ],
     "RB": [
-      "David Montgomery",
+      "RJ Harvey",
       "Tyler Allgeier",
       "Aaron Jones",
       "D'Andre Swift",
+      "David Montgomery",
       "Chris Rodriguez Jr.",
       "Rico Dowdle",
-      "RJ Harvey",
       "Kyle Monangai"
     ],
     "WR": [
@@ -47,28 +47,31 @@
   },
   "notes": "",
   "injuryFlags": [
-    "David Montgomery — Q (active)",
-    "RJ Harvey — IR (reserve)",
+    "RJ Harvey — IR (active)",
+    "David Montgomery — Q (reserve)",
     "Bhayshul Tuten — Q (IR slot)",
     "Ji'Ayir Brown — Q (active)",
+    "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 5:52 AM PT (/workspace/fantrax-raw-2026-12-03-am.json)",
+  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "David Montgomery — Q (active)",
-    "RJ Harvey — IR (reserve)",
-    "Ji'Ayir Brown — Q (active)"
+    "RJ Harvey — IR (active)",
+    "David Montgomery — Q (reserve)",
+    "Ji'Ayir Brown — Q (active)",
+    "Keisean Nixon — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "David Montgomery — Q (active)",
-    "RJ Harvey — IR (reserve)",
+    "RJ Harvey — IR (active)",
+    "David Montgomery — Q (reserve)",
     "Bhayshul Tuten — Q (IR slot)",
     "Ji'Ayir Brown — Q (active)",
+    "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
   "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 5:52 AM PT"
+  "lastSynced": "2026-12-03 4:17 PM PT"
 }
