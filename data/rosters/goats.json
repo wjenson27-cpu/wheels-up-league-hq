@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-03 4:17 PM PT",
+  "asOf": "2026-12-04 6:02 AM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -52,7 +52,7 @@
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
+  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
     "DK Metcalf — Q (active)",
@@ -67,6 +67,6 @@
     "Josh Jacobs — Q (IR slot)",
     "Amik Robertson — Q (active)"
   ],
-  "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 4:17 PM PT"
+  "updated": "2026-12-04",
+  "lastSynced": "2026-12-04 6:02 AM PT"
 }

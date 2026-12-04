@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-03 4:17 PM PT",
+  "asOf": "2026-12-04 6:02 AM PT",
   "faabLeft": 1,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -26,7 +26,8 @@
       "Tucker Kraft"
     ],
     "DL": [
-      "Chop Robinson"
+      "Chop Robinson",
+      "Nik Bonitto"
     ],
     "LB": [
       "Eric Wilson",
@@ -36,7 +37,6 @@
     "DB": [
       "Emmanuel McNeil-Warren",
       "Jonas Sanker",
-      "Ji'Ayir Brown",
       "Keisean Nixon"
     ],
     "IR": [
@@ -50,16 +50,14 @@
     "RJ Harvey — IR (active)",
     "David Montgomery — Q (reserve)",
     "Bhayshul Tuten — Q (IR slot)",
-    "Ji'Ayir Brown — Q (active)",
     "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-03 4:17 PM PT (/workspace/fantrax-raw-2026-12-03-pm.json)",
+  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
     "RJ Harvey — IR (active)",
     "David Montgomery — Q (reserve)",
-    "Ji'Ayir Brown — Q (active)",
     "Keisean Nixon — Q (active)"
   ],
   "pendingClaim": null,
@@ -68,10 +66,9 @@
     "RJ Harvey — IR (active)",
     "David Montgomery — Q (reserve)",
     "Bhayshul Tuten — Q (IR slot)",
-    "Ji'Ayir Brown — Q (active)",
     "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-03",
-  "lastSynced": "2026-12-03 4:17 PM PT"
+  "updated": "2026-12-04",
+  "lastSynced": "2026-12-04 6:02 AM PT"
 }
