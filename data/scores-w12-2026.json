@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01",
-  "asOf": "2026-12-01",
+  "updated": "2026-12-04",
+  "asOf": "2026-12-04",
   "week": 12,
   "season": 2026,
   "weekStatus": "final",
   "complete": true,
   "source": "Fantrax",
-  "note": "Week 12 FINAL from Fantrax standings page Tue Dec 1 7:23 AM PT (MNF complete; all 14 scores and official PF/PA recounted from the Standings page). Kitty Mrs. Doubtpfizer 334.5; survivor-low The Eddies 176 (alive pool).",
+  "note": "Week 12 FINAL from Fantrax standings page Tue Dec 1 7:23 AM PT (MNF complete; all 14 scores and official PF/PA recounted from the Standings page), with The Eddies' score corrected to 179 from the Fantrax box score and standings results Fri Dec 4 ~4:24 PM PT (was 176). Kitty Mrs. Doubtpfizer 334.5; survivor-low The Eddies 179 (alive pool).",
   "kitty": {
     "team": "Doubtpfizer",
     "teamFull": "Mrs. Doubtpfizer",
@@ -16,7 +16,7 @@
   "survivorLowest": {
     "team": "Eagleridge Eddie's",
     "teamId": "eddies",
-    "score": 176
+    "score": 179
   },
   "matchups": [
     {
@@ -40,11 +40,11 @@
     {
       "home": "Eagleridge Eddie's",
       "away": "Pocket Agents",
-      "homeScore": 176,
+      "homeScore": 179,
       "awayScore": 219.5,
       "winner": "Pocket Agents",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 12 final · box score and standings results Fri Dec 4 ~4:24 PM PT (Eddies was 176 on Dec 1)"
     },
     {
       "home": "Drummond Dongers",
