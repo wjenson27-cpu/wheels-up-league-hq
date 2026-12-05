@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-04 4:13 PM PT",
+  "asOf": "2026-12-05 5:55 AM PT",
   "faabLeft": 22,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -41,20 +41,20 @@
       "Kyle Hamilton"
     ],
     "IR": [
+      "Tank Bigsby",
       "Brock Bowers",
-      "Dallas Goedert",
-      "Chimere Dike"
+      "Dallas Goedert"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Brock Purdy — Q (active)",
     "Malik Nabers — Q (active)",
+    "Tank Bigsby — IR (IR slot)",
     "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — O (IR slot)",
-    "Chimere Dike — O (IR slot)"
+    "Dallas Goedert — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
+  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
     "Brock Purdy — Q (active)",
@@ -65,10 +65,10 @@
   "flags": [
     "Brock Purdy — Q (active)",
     "Malik Nabers — Q (active)",
+    "Tank Bigsby — IR (IR slot)",
     "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — O (IR slot)",
-    "Chimere Dike — O (IR slot)"
+    "Dallas Goedert — O (IR slot)"
   ],
-  "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 4:13 PM PT"
+  "updated": "2026-12-05",
+  "lastSynced": "2026-12-05 5:55 AM PT"
 }

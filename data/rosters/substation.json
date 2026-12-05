@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-04 4:13 PM PT",
+  "asOf": "2026-12-05 5:55 AM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -51,7 +51,7 @@
     "Jack Campbell — IR (IR slot)",
     "Malcolm Rodriguez — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
+  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
     "Tyrone Tracy — IR (reserve)"
@@ -64,6 +64,6 @@
     "Jack Campbell — IR (IR slot)",
     "Malcolm Rodriguez — O (IR slot)"
   ],
-  "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 4:13 PM PT"
+  "updated": "2026-12-05",
+  "lastSynced": "2026-12-05 5:55 AM PT"
 }
