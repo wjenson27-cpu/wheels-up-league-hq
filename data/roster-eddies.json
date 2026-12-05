@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 22,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -15,11 +15,10 @@
       "Breece Hall"
     ],
     "WR": [
-      "Malik Nabers",
+      "Makai Lemon",
       "Jalen Coker",
       "Josh Downs",
-      "Makai Lemon",
-      "Chimere Dike",
+      "Malik Nabers",
       "Garrett Wilson"
     ],
     "TE": [
@@ -38,40 +37,38 @@
     "DB": [
       "Quentin Lake",
       "Evan Williams",
+      "Ar'Darius Washington",
       "Kyle Hamilton"
     ],
     "IR": [
-      "De'Zhaun Stribling",
       "Brock Bowers",
-      "Dallas Goedert"
+      "Dallas Goedert",
+      "Chimere Dike"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Brock Purdy — Q (active)",
     "Malik Nabers — Q (active)",
-    "Chimere Dike — Q (reserve)",
-    "De'Zhaun Stribling — IR (IR slot)",
     "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — Q (IR slot)"
+    "Dallas Goedert — O (IR slot)",
+    "Chimere Dike — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
     "Brock Purdy — Q (active)",
-    "Malik Nabers — Q (active)",
-    "Chimere Dike — Q (reserve)"
+    "Malik Nabers — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Brock Purdy — Q (active)",
     "Malik Nabers — Q (active)",
-    "Chimere Dike — Q (reserve)",
-    "De'Zhaun Stribling — IR (IR slot)",
     "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — Q (IR slot)"
+    "Dallas Goedert — O (IR slot)",
+    "Chimere Dike — O (IR slot)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

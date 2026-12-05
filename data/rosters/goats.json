@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -10,17 +10,17 @@
       "Patrick Mahomes"
     ],
     "RB": [
-      "Derrick Henry",
+      "Josh Jacobs",
       "Chase Brown",
       "Bucky Irving",
       "Corey Kiner",
+      "Derrick Henry",
       "Justice Hill",
       "Samaje Perine",
       "Sean Tucker"
     ],
     "WR": [
       "DK Metcalf",
-      "Jerry Jeudy",
       "Tank Dell"
     ],
     "TE": [
@@ -38,35 +38,32 @@
     ],
     "DB": [
       "Kevin Byard",
-      "Amik Robertson"
+      "Amani Hooker"
     ],
     "IR": [
-      "Josh Jacobs",
-      "Alvin Kamara"
+      "Jerry Jeudy",
+      "Amik Robertson"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "DK Metcalf — Q (active)",
-    "Jerry Jeudy — Q (reserve)",
-    "Josh Jacobs — Q (IR slot)",
-    "Amik Robertson — Q (active)"
+    "Josh Jacobs — Q (active)",
+    "Tank Dell — Q (reserve)",
+    "Amik Robertson — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
-    "DK Metcalf — Q (active)",
-    "Jerry Jeudy — Q (reserve)",
-    "Amik Robertson — Q (active)"
+    "Josh Jacobs — Q (active)",
+    "Tank Dell — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "DK Metcalf — Q (active)",
-    "Jerry Jeudy — Q (reserve)",
-    "Josh Jacobs — Q (IR slot)",
-    "Amik Robertson — Q (active)"
+    "Josh Jacobs — Q (active)",
+    "Tank Dell — Q (reserve)",
+    "Amik Robertson — O (IR slot)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 1,
   "startingQB": "Josh Allen",
   "roster": {
@@ -51,16 +51,12 @@
     "Justin Herbert — Q (reserve)",
     "Seth McGowan — Q (IR slot)",
     "Brian Robinson Jr. — IR (IR slot)",
-    "Micah Parsons — Q (active)",
-    "Jacob Rodriguez — Q (active)",
-    "Blake Cashman — Q (IR slot)"
+    "Blake Cashman — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [
-    "Justin Herbert — Q (reserve)",
-    "Micah Parsons — Q (active)",
-    "Jacob Rodriguez — Q (active)"
+    "Justin Herbert — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -68,10 +64,8 @@
     "Justin Herbert — Q (reserve)",
     "Seth McGowan — Q (IR slot)",
     "Brian Robinson Jr. — IR (IR slot)",
-    "Micah Parsons — Q (active)",
-    "Jacob Rodriguez — Q (active)",
-    "Blake Cashman — Q (IR slot)"
+    "Blake Cashman — O (IR slot)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

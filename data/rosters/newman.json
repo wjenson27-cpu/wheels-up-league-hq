@@ -2,7 +2,7 @@
   "teamId": "newman",
   "teamName": "Newman Lake Sleep Paralysis Demons",
   "owner": "Ryan",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 3,
   "startingQB": "Jordan Love",
   "roster": {
@@ -54,17 +54,15 @@
     "Davante Adams — IR (IR slot)",
     "A.J. Brown — IR (IR slot)",
     "Zaire Franklin — Q (active)",
-    "Wade Woodaz — Q (reserve)",
-    "Jake Hansen — Q (IR slot)"
+    "Jake Hansen — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "kwaohsfwmsb3ulv4",
   "lineupFlags": [
     "Matthew Golden — Q (active)",
     "Tee Higgins — Q (active)",
     "Myles Price — Q (active)",
-    "Zaire Franklin — Q (active)",
-    "Wade Woodaz — Q (reserve)"
+    "Zaire Franklin — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -75,9 +73,8 @@
     "Davante Adams — IR (IR slot)",
     "A.J. Brown — IR (IR slot)",
     "Zaire Franklin — Q (active)",
-    "Wade Woodaz — Q (reserve)",
-    "Jake Hansen — Q (IR slot)"
+    "Jake Hansen — O (IR slot)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

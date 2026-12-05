@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 54,
   "startingQB": "Jared Goff",
   "roster": {
@@ -48,25 +48,18 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Will Shipley — Q (reserve)",
-    "Saquon Barkley — Q (IR slot)",
-    "Ernest Jones — Q (active)",
-    "Cooper DeJean — Q (IR slot)"
+    "Ernest Jones — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "Will Shipley — Q (reserve)",
     "Ernest Jones — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Will Shipley — Q (reserve)",
-    "Saquon Barkley — Q (IR slot)",
-    "Ernest Jones — Q (active)",
-    "Cooper DeJean — Q (IR slot)"
+    "Ernest Jones — Q (active)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

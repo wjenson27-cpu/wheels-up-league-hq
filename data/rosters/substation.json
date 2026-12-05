@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -10,6 +10,8 @@
       "Trevor Lawrence"
     ],
     "RB": [
+      "Ameer Abdullah",
+      "Devin Singletary",
       "Tyrone Tracy"
     ],
     "WR": [
@@ -23,61 +25,45 @@
     "TE": [
       "Mike Gesicki"
     ],
-    "DL": [
-      "Derrick Moore"
-    ],
+    "DL": [],
     "LB": [
       "Carson Schwesinger",
       "Kaden Elliss",
       "Dre Greenlaw",
-      "Malcolm Rodriguez"
+      "Devin White"
     ],
     "DB": [
       "Jalen Pitre",
       "Tykee Smith",
       "Julian Love",
-      "Jeremy Chinn",
-      "D.J. Reed"
+      "Jeremy Chinn"
     ],
     "IR": [
       "Cameron Skattebo",
       "Jack Campbell",
-      "Devin White"
+      "Malcolm Rodriguez"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "KC Concepcion — Q (active)",
-    "Jakobi Meyers — Q (active)",
     "Tyrone Tracy — IR (reserve)",
-    "Cameron Skattebo — Q (IR slot)",
-    "Derrick Moore — Q (active)",
-    "Dre Greenlaw — Q (active)",
-    "Malcolm Rodriguez — Q (reserve)",
-    "Jack Campbell — IR (IR slot)"
+    "Cameron Skattebo — O (IR slot)",
+    "Jack Campbell — IR (IR slot)",
+    "Malcolm Rodriguez — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
-    "KC Concepcion — Q (active)",
-    "Jakobi Meyers — Q (active)",
-    "Tyrone Tracy — IR (reserve)",
-    "Derrick Moore — Q (active)",
-    "Dre Greenlaw — Q (active)",
-    "Malcolm Rodriguez — Q (reserve)"
+    "Tyrone Tracy — IR (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "KC Concepcion — Q (active)",
-    "Jakobi Meyers — Q (active)",
     "Tyrone Tracy — IR (reserve)",
-    "Cameron Skattebo — Q (IR slot)",
-    "Derrick Moore — Q (active)",
-    "Dre Greenlaw — Q (active)",
-    "Malcolm Rodriguez — Q (reserve)",
-    "Jack Campbell — IR (IR slot)"
+    "Cameron Skattebo — O (IR slot)",
+    "Jack Campbell — IR (IR slot)",
+    "Malcolm Rodriguez — O (IR slot)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }

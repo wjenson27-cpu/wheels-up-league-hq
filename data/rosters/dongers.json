@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-04 6:02 AM PT",
+  "asOf": "2026-12-04 4:13 PM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -13,11 +13,10 @@
       "Tony Pollard"
     ],
     "WR": [
-      "KaVontae Turpin",
       "D.J. Moore",
+      "Ladd McConkey",
       "Chris Olave",
       "Jaxon Smith-Njigba",
-      "Ladd McConkey",
       "Parker Washington"
     ],
     "TE": [
@@ -29,8 +28,8 @@
       "David Bailey"
     ],
     "LB": [
-      "Christian Elliss",
-      "Isaiah McDuffie"
+      "Isaiah McDuffie",
+      "Christian Elliss"
     ],
     "DB": [
       "Nick Cross",
@@ -39,34 +38,38 @@
       "Jevon Holland",
       "Jalen Ramsey"
     ],
-    "IR": []
+    "IR": [
+      "KaVontae Turpin"
+    ]
   },
   "notes": "",
   "injuryFlags": [
-    "KaVontae Turpin — Q (active)",
-    "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
+    "Joe Burrow — Q (active)",
+    "Parker Washington — O (reserve)",
+    "Brenton Strange — O (reserve)",
+    "KaVontae Turpin — O (IR slot)",
     "Christian Elliss — Q (active)",
     "David Bailey — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-04 6:02 AM PT (/workspace/fantrax-raw-2026-12-04-am.json)",
+  "source": "Fantrax roster sync 2026-12-04 4:13 PM PT (/workspace/fantrax-raw-2026-12-04-pm.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "KaVontae Turpin — Q (active)",
-    "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
+    "Joe Burrow — Q (active)",
+    "Parker Washington — O (reserve)",
+    "Brenton Strange — O (reserve)",
     "Christian Elliss — Q (active)",
     "David Bailey — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "KaVontae Turpin — Q (active)",
-    "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
+    "Joe Burrow — Q (active)",
+    "Parker Washington — O (reserve)",
+    "Brenton Strange — O (reserve)",
+    "KaVontae Turpin — O (IR slot)",
     "Christian Elliss — Q (active)",
     "David Bailey — Q (reserve)"
   ],
   "updated": "2026-12-04",
-  "lastSynced": "2026-12-04 6:02 AM PT"
+  "lastSynced": "2026-12-04 4:13 PM PT"
 }
