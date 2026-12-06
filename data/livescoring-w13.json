@@ -1,0 +1,149 @@
+{
+ "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-12-06 8:42 AM PT)",
+ "asOf": "2026-12-06T08:42:00-08:00",
+ "week": 13,
+ "period": "Dec 3 - Dec 9, 2026",
+ "columnsNote": "counts read as done/inProgress/yetToPlay; minutesRemaining; Fantrax win % omitted (not explained on page). First listed team = away, second = home (order-inferred).",
+ "matchups": [
+  [
+   {
+    "team": "The Hypersecretors",
+    "score": 21,
+    "proj": 197.04,
+    "done": 1,
+    "inProgress": 0,
+    "yet": 13,
+    "min": 780
+   },
+   {
+    "team": "Eagle Ridge Eddies",
+    "score": 80,
+    "proj": 238.07,
+    "done": 3,
+    "inProgress": 0,
+    "yet": 11,
+    "min": 660
+   }
+  ],
+  [
+   {
+    "team": "Little Ass Boys",
+    "score": 38,
+    "proj": 185.28,
+    "done": 3,
+    "inProgress": 0,
+    "yet": 11,
+    "min": 660
+   },
+   {
+    "team": "Indian Trail Slumlords",
+    "score": 13,
+    "proj": 216.11,
+    "done": 1,
+    "inProgress": 0,
+    "yet": 13,
+    "min": 780
+   }
+  ],
+  [
+   {
+    "team": "Morningside Muff Divers",
+    "score": 10,
+    "proj": 164.85,
+    "done": 1,
+    "inProgress": 0,
+    "yet": 13,
+    "min": 780
+   },
+   {
+    "team": "Pocket Agents",
+    "score": 7,
+    "proj": 213.52,
+    "done": 1,
+    "inProgress": 0,
+    "yet": 13,
+    "min": 780
+   }
+  ],
+  [
+   {
+    "team": "Newman Lake Sleep Paralysis Demons",
+    "score": 0,
+    "proj": 162.4,
+    "done": 0,
+    "inProgress": 0,
+    "yet": 14,
+    "min": 840
+   },
+   {
+    "team": "Towner Top Aga Bottom",
+    "score": 0,
+    "proj": 181.22,
+    "done": 0,
+    "inProgress": 0,
+    "yet": 14,
+    "min": 840
+   }
+  ],
+  [
+   {
+    "team": "Substation",
+    "score": 0,
+    "proj": 173.38,
+    "done": 0,
+    "inProgress": 0,
+    "yet": 14,
+    "min": 840
+   },
+   {
+    "team": "Mrs. Doubtpfizer",
+    "score": 33,
+    "proj": 220.71,
+    "done": 2,
+    "inProgress": 0,
+    "yet": 12,
+    "min": 720
+   }
+  ],
+  [
+   {
+    "team": "Ultron",
+    "score": 42,
+    "proj": 203.69,
+    "done": 3,
+    "inProgress": 0,
+    "yet": 11,
+    "min": 660
+   },
+   {
+    "team": "Saltese Slamm",
+    "score": 0,
+    "proj": 153.08,
+    "done": 0,
+    "inProgress": 0,
+    "yet": 14,
+    "min": 840
+   }
+  ],
+  [
+   {
+    "team": "Valley Old Goats",
+    "score": 16,
+    "proj": 203.45,
+    "done": 1,
+    "inProgress": 0,
+    "yet": 13,
+    "min": 780
+   },
+   {
+    "team": "Drummond Dongers",
+    "score": 0,
+    "proj": 202.22,
+    "done": 0,
+    "inProgress": 0,
+    "yet": 14,
+    "min": 840
+   }
+  ]
+ ]
+}
