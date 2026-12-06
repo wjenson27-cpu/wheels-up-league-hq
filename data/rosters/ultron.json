@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Sam Darnold",
   "roster": {
@@ -21,7 +21,8 @@
       "Rashee Rice"
     ],
     "TE": [
-      "Greg Dulcich"
+      "Greg Dulcich",
+      "Hunter Henry"
     ],
     "DL": [
       "Myles Garrett",
@@ -37,8 +38,7 @@
     "DB": [
       "Ronnie Hickman",
       "Josh Metellus",
-      "Jammie Robinson",
-      "Jalen Thompson"
+      "Jammie Robinson"
     ],
     "IR": [
       "Pat Freiermuth",
@@ -53,7 +53,7 @@
     "Myles Garrett — Q (active)",
     "DeMarcco Hellams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
   "lineupFlags": [
     "Myles Garrett — Q (active)"
@@ -67,5 +67,5 @@
     "DeMarcco Hellams — Q (IR slot)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }

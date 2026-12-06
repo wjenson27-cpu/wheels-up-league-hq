@@ -2,7 +2,7 @@
   "teamId": "newman",
   "teamName": "Newman Lake Sleep Paralysis Demons",
   "owner": "Ryan",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 3,
   "startingQB": "Jordan Love",
   "roster": {
@@ -18,6 +18,7 @@
       "Malachi Fields",
       "Tee Higgins",
       "Myles Price",
+      "Keenan Allen",
       "Zay Flowers"
     ],
     "TE": [
@@ -32,7 +33,6 @@
       "Tyrel Dodson",
       "Zaire Franklin",
       "Jeremiah Trotter",
-      "Kenneth Murray",
       "Wade Woodaz",
       "Roquan Smith"
     ],
@@ -56,7 +56,7 @@
     "Zaire Franklin — Q (active)",
     "Jake Hansen — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "kwaohsfwmsb3ulv4",
   "lineupFlags": [
     "Matthew Golden — Q (active)",
@@ -76,5 +76,5 @@
     "Jake Hansen — O (IR slot)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }

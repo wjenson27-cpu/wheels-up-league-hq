@@ -2,7 +2,7 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 33,
   "startingQB": "Jayden Daniels",
   "roster": {
@@ -51,15 +51,15 @@
     "Carnell Tate — Q (active)",
     "Matthew Stafford — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (active)"
+    "Demetrius Knight — O (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
     "Mike Evans — Q (active)",
     "Carnell Tate — Q (active)",
     "Matthew Stafford — Q (reserve)",
-    "Demetrius Knight — Q (active)"
+    "Demetrius Knight — O (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -68,8 +68,8 @@
     "Carnell Tate — Q (active)",
     "Matthew Stafford — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (active)"
+    "Demetrius Knight — O (active)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -46,20 +46,16 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Harold Fannin — Q (active)",
     "Drake Maye — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
-  "lineupFlags": [
-    "Harold Fannin — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Harold Fannin — Q (active)",
     "Drake Maye — O (IR slot)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }

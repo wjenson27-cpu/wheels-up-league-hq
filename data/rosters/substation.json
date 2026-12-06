@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -11,7 +11,6 @@
     ],
     "RB": [
       "Ameer Abdullah",
-      "Devin Singletary",
       "Tyrone Tracy"
     ],
     "WR": [
@@ -25,7 +24,9 @@
     "TE": [
       "Mike Gesicki"
     ],
-    "DL": [],
+    "DL": [
+      "Jalen Redmond"
+    ],
     "LB": [
       "Carson Schwesinger",
       "Kaden Elliss",
@@ -49,9 +50,9 @@
     "Tyrone Tracy — IR (reserve)",
     "Cameron Skattebo — O (IR slot)",
     "Jack Campbell — IR (IR slot)",
-    "Malcolm Rodriguez — O (IR slot)"
+    "Malcolm Rodriguez — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
     "Tyrone Tracy — IR (reserve)"
@@ -62,8 +63,8 @@
     "Tyrone Tracy — IR (reserve)",
     "Cameron Skattebo — O (IR slot)",
     "Jack Campbell — IR (IR slot)",
-    "Malcolm Rodriguez — O (IR slot)"
+    "Malcolm Rodriguez — IR (IR slot)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }

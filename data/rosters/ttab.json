@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-05 5:55 AM PT",
+  "asOf": "2026-12-05 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -26,23 +26,23 @@
       "Mark Andrews"
     ],
     "DL": [
-      "Josh Hines-Allen"
+      "Quinnen Williams"
     ],
     "LB": [
       "Micah McFadden",
+      "Harold Perkins",
       "Patrick Queen",
       "Dorian Williams",
-      "Demario Davis",
-      "Harold Perkins"
+      "Demario Davis"
     ],
     "DB": [
-      "Brian Branch",
+      "Caleb Downs",
       "Dillon Thieneman",
-      "Caleb Downs"
+      "Ji'Ayir Brown"
     ],
     "IR": [
       "Omar Cooper Jr.",
-      "Quinnen Williams",
+      "Brian Branch",
       "Divine Deablo"
     ]
   },
@@ -51,16 +51,14 @@
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
     "Omar Cooper Jr. — Q (IR slot)",
-    "Brian Branch — Q (active)",
-    "Quinnen Williams — Q (IR slot)",
-    "Divine Deablo — Q (IR slot)"
+    "Brian Branch — Q (IR slot)",
+    "Divine Deablo — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-05 5:55 AM PT (/workspace/fantrax-raw-2026-12-05-am.json)",
+  "source": "Fantrax roster sync 2026-12-05 4:17 PM PT (/workspace/fantrax-raw-2026-12-05-pm.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
     "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Brian Branch — Q (active)"
+    "DeVonta Smith — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -68,10 +66,9 @@
     "Christian Watson — Q (active)",
     "DeVonta Smith — Q (active)",
     "Omar Cooper Jr. — Q (IR slot)",
-    "Brian Branch — Q (active)",
-    "Quinnen Williams — Q (IR slot)",
-    "Divine Deablo — Q (IR slot)"
+    "Brian Branch — Q (IR slot)",
+    "Divine Deablo — IR (IR slot)"
   ],
   "updated": "2026-12-05",
-  "lastSynced": "2026-12-05 5:55 AM PT"
+  "lastSynced": "2026-12-05 4:17 PM PT"
 }
