@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-06 5:55 AM PT",
+  "asOf": "2026-12-06 4:20 PM PT",
   "faabLeft": 1,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -10,12 +10,12 @@
       "C.J. Stroud"
     ],
     "RB": [
-      "RJ Harvey",
+      "Chris Rodriguez Jr.",
       "Tyler Allgeier",
       "Aaron Jones",
       "D'Andre Swift",
+      "RJ Harvey",
       "David Montgomery",
-      "Chris Rodriguez Jr.",
       "Rico Dowdle",
       "Kyle Monangai"
     ],
@@ -47,25 +47,18 @@
   },
   "notes": "",
   "injuryFlags": [
-    "RJ Harvey — Q (active)",
     "Bhayshul Tuten — O (IR slot)",
-    "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-06 5:55 AM PT (/workspace/fantrax-raw-2026-12-06-am.json)",
+  "source": "Fantrax roster sync 2026-12-06 4:20 PM PT (/workspace/fantrax-raw-2026-12-06-pm.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
-  "lineupFlags": [
-    "RJ Harvey — Q (active)",
-    "Keisean Nixon — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "RJ Harvey — Q (active)",
     "Bhayshul Tuten — O (IR slot)",
-    "Keisean Nixon — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
   "updated": "2026-12-06",
-  "lastSynced": "2026-12-06 5:55 AM PT"
+  "lastSynced": "2026-12-06 4:20 PM PT"
 }
