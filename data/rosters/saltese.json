@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-06 4:20 PM PT",
+  "asOf": "2026-12-07 5:53 AM PT",
   "faabLeft": 1,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -47,18 +47,22 @@
   },
   "notes": "",
   "injuryFlags": [
+    "Rico Dowdle — Q (reserve)",
     "Bhayshul Tuten — O (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-06 4:20 PM PT (/workspace/fantrax-raw-2026-12-06-pm.json)",
+  "source": "Fantrax roster sync 2026-12-07 5:53 AM PT (/workspace/fantrax-raw-2026-12-07-am.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Rico Dowdle — Q (reserve)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Rico Dowdle — Q (reserve)",
     "Bhayshul Tuten — O (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-06",
-  "lastSynced": "2026-12-06 4:20 PM PT"
+  "updated": "2026-12-07",
+  "lastSynced": "2026-12-07 5:53 AM PT"
 }
