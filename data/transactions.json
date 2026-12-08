@@ -30,6 +30,24 @@
     },
     {
       "date": "2026-12-07",
+      "team": "Eagleridge Eddie's",
+      "type": "TRADE",
+      "summary": "Eagleridge Eddie's sent Malik Nabers (WR), Kyle Hamilton (DB), Breece Hall (RB), $10 FAAB to Substation for Ja'Marr Chase (WR), Cameron Skattebo (RB)",
+      "time": "8:14 PM PT",
+      "player": "Malik Nabers",
+      "playerMeta": "WR-NYG",
+      "dropped": null,
+      "droppedMeta": null,
+      "bid": null,
+      "period": "Week 13",
+      "counterparty": "Substation",
+      "received": [
+        "Ja'Marr Chase (WR)",
+        "Cameron Skattebo (RB)"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "team": "Ultron",
       "type": "DROP",
       "summary": "Dropped Greg Dulcich (TE-MIA)",
