@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-07 4:20 AM PT",
+  "asOf": "2026-12-07 4:17 PM PT",
   "faabLeft": 0,
   "startingQB": "Sam Darnold",
   "roster": {
@@ -50,7 +50,7 @@
     "Antonio Williams — O (IR slot)",
     "Myles Garrett — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-07 4:20 AM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
+  "source": "Fantrax roster sync 2026-12-07 4:17 PM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
   "lineupFlags": [
     "Myles Garrett — Q (active)"
@@ -62,5 +62,5 @@
     "Myles Garrett — Q (active)"
   ],
   "updated": "2026-12-07",
-  "lastSynced": "2026-12-07 4:20 AM PT"
+  "lastSynced": "2026-12-07 4:17 PM PT"
 }

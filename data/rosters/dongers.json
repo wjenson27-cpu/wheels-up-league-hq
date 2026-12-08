@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-07 4:20 AM PT",
+  "asOf": "2026-12-07 4:17 PM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -50,7 +50,7 @@
     "Christian Elliss — Q (active)",
     "David Bailey — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-07 4:20 AM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
+  "source": "Fantrax roster sync 2026-12-07 4:17 PM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
     "Parker Washington — Q (reserve)",
@@ -68,5 +68,5 @@
     "David Bailey — Q (reserve)"
   ],
   "updated": "2026-12-07",
-  "lastSynced": "2026-12-07 4:20 AM PT"
+  "lastSynced": "2026-12-07 4:17 PM PT"
 }
