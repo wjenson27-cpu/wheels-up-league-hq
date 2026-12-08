@@ -2,7 +2,7 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-07 4:17 PM PT",
+  "asOf": "2026-12-08 5:58 AM PT",
   "faabLeft": 3,
   "startingQB": "Baker Mayfield",
   "roster": {
@@ -55,7 +55,7 @@
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-07 4:17 PM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
+  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
   "lineupFlags": [
     "Ollie Gordon — Q (active)",
@@ -72,6 +72,6 @@
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — Q (IR slot)"
   ],
-  "updated": "2026-12-07",
-  "lastSynced": "2026-12-07 4:17 PM PT"
+  "updated": "2026-12-08",
+  "lastSynced": "2026-12-08 5:58 AM PT"
 }

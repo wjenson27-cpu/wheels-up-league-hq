@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-07 4:17 PM PT",
+  "asOf": "2026-12-08 5:58 AM PT",
   "faabLeft": 54,
   "startingQB": "Jared Goff",
   "roster": {
@@ -48,12 +48,12 @@
   },
   "notes": "",
   "injuryFlags": [],
-  "source": "Fantrax roster sync 2026-12-07 4:17 PM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
+  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [],
-  "updated": "2026-12-07",
-  "lastSynced": "2026-12-07 4:17 PM PT"
+  "updated": "2026-12-08",
+  "lastSynced": "2026-12-08 5:58 AM PT"
 }
