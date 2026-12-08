@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "schemaVersion": 2,
   "schema": {
     "weeklyKitty": "Array of weekly high-score (kitty) winners. One entry per completed week.",
@@ -127,14 +127,22 @@
       "winnerShort": "Doubtpfizer",
       "score": 334.5,
       "note": "Highest Week 12 final score"
+    },
+    {
+      "week": 13,
+      "status": "final",
+      "winnerTeamId": "eddies",
+      "winner": "Eagleridge Eddie's",
+      "winnerShort": "Eddies",
+      "score": 275.0,
+      "note": "Highest Week 13 final score"
     }
   ],
   "survivor": {
     "title": "League Survivor",
     "aliveTeamIds": [
       "doubtpfizer",
-      "hyper",
-      "pocket"
+      "hyper"
     ],
     "eliminations": [
       {
@@ -256,6 +264,16 @@
         "aliveBefore": 4,
         "aliveAfter": 3,
         "note": "Lowest Week 12 final score among teams still alive \u2014 off the bus"
+      },
+      {
+        "week": 13,
+        "status": "final",
+        "teamId": "pocket",
+        "team": "Pocket Agents",
+        "score": 207.5,
+        "aliveBefore": 3,
+        "aliveAfter": 2,
+        "note": "Lowest Week 13 final score among teams still alive \u2014 off the bus"
       }
     ],
     "lastRide": {
@@ -383,67 +401,67 @@
       "trackTop": 3,
       "teamId": "eddies",
       "team": "Eagleridge Eddie's",
-      "value": "9-3",
+      "value": "10-3",
       "leaders": [
         {
           "rank": 1,
           "teamId": "eddies",
           "team": "Eagleridge Eddie's",
           "teamShort": "Eddies",
-          "value": "9-3",
-          "valueLabel": "9-3 \u00b7 3002.5 PF"
+          "value": "10-3",
+          "valueLabel": "10-3 \u00b7 3277.5 PF"
         },
         {
           "rank": 2,
           "teamId": "goats",
           "team": "Valley Old Goats",
           "teamShort": "Goats",
-          "value": "8-4",
-          "valueLabel": "8-4 \u00b7 2765 PF"
+          "value": "9-4",
+          "valueLabel": "9-4 \u00b7 3007.5 PF"
         },
         {
           "rank": 3,
-          "teamId": "pocket",
-          "team": "Pocket Agents",
-          "teamShort": "Pocket",
-          "value": "7-5",
-          "valueLabel": "7-5 \u00b7 3193.5 PF"
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "teamShort": "Doubtpfizer",
+          "value": "8-5",
+          "valueLabel": "8-5 \u00b7 3417 PF"
         }
       ],
-      "note": "Live after Week 12 \u00b7 locks at season end"
+      "note": "Live after Week 13 \u00b7 locks at season end"
     },
     "topPoints": {
       "key": "topPoints",
       "label": "Top Points",
       "status": "live",
       "trackTop": 3,
-      "teamId": "pocket",
-      "team": "Pocket Agents",
-      "value": 3193.5,
+      "teamId": "doubtpfizer",
+      "team": "Mrs. Doubtpfizer",
+      "value": 3417,
       "leaders": [
         {
           "rank": 1,
-          "teamId": "pocket",
-          "team": "Pocket Agents",
-          "teamShort": "Pocket",
-          "value": 3193.5,
-          "valueLabel": "3193.5"
-        },
-        {
-          "rank": 2,
           "teamId": "doubtpfizer",
           "team": "Mrs. Doubtpfizer",
           "teamShort": "Doubtpfizer",
-          "value": 3191,
-          "valueLabel": "3191"
+          "value": 3417,
+          "valueLabel": "3417"
+        },
+        {
+          "rank": 2,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "teamShort": "Pocket",
+          "value": 3401,
+          "valueLabel": "3401"
         },
         {
           "rank": 3,
           "teamId": "eddies",
           "team": "Eagleridge Eddie's",
           "teamShort": "Eddies",
-          "value": 3002.5,
-          "valueLabel": "3002.5"
+          "value": 3277.5,
+          "valueLabel": "3277.5"
         }
       ],
       "note": "Live season PF \u00b7 locks at season end"
@@ -457,7 +475,7 @@
       "pos": "RB",
       "teamId": "slumlords",
       "team": "Indian Trail Slumlords",
-      "value": 397,
+      "value": 422,
       "leaders": [
         {
           "rank": 1,
@@ -466,8 +484,8 @@
           "teamId": "slumlords",
           "team": "Indian Trail Slumlords",
           "teamShort": "Slumlords",
-          "value": 397,
-          "valueLabel": "397"
+          "value": 422,
+          "valueLabel": "422"
         },
         {
           "rank": 2,
@@ -476,8 +494,8 @@
           "teamId": "dongers",
           "team": "Drummond Dongers",
           "teamShort": "Dongers",
-          "value": 357,
-          "valueLabel": "357"
+          "value": 372,
+          "valueLabel": "372"
         },
         {
           "rank": 3,
@@ -486,19 +504,19 @@
           "teamId": "dongers",
           "team": "Drummond Dongers",
           "teamShort": "Dongers",
-          "value": 356,
-          "valueLabel": "356"
+          "value": 361,
+          "valueLabel": "361"
         }
       ],
-      "note": "Live after Week 12 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end",
-      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, 2026-12-01 9:35 AM PT (America/Los_Angeles) after Week 12 finals"
+      "note": "Live after Week 13 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end",
+      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, Scoring Category Tracked, 2026-12-08 ~9:45 AM PT (America/Los_Angeles) after Week 13 finals"
     },
     "topDefensivePlayer": {
       "key": "topDefensivePlayer",
       "label": "Top Defensive Player",
       "status": "live",
       "trackTop": 3,
-      "player": "Nakobe Dean",
+      "player": "Alex Singleton",
       "pos": "LB",
       "teamId": "doubtpfizer",
       "team": "Mrs. Doubtpfizer",
@@ -506,7 +524,7 @@
       "leaders": [
         {
           "rank": 1,
-          "player": "Nakobe Dean",
+          "player": "Alex Singleton",
           "pos": "LB",
           "teamId": "doubtpfizer",
           "team": "Mrs. Doubtpfizer",
@@ -516,13 +534,13 @@
         },
         {
           "rank": 2,
-          "player": "Alex Singleton",
+          "player": "Nakobe Dean",
           "pos": "LB",
           "teamId": "doubtpfizer",
           "team": "Mrs. Doubtpfizer",
           "teamShort": "Doubtpfizer",
-          "value": 320,
-          "valueLabel": "320"
+          "value": 344,
+          "valueLabel": "344"
         },
         {
           "rank": 3,
@@ -531,12 +549,12 @@
           "teamId": "substation",
           "team": "Substation",
           "teamShort": "Substation",
-          "value": 313,
-          "valueLabel": "313"
+          "value": 319,
+          "valueLabel": "319"
         }
       ],
-      "note": "Live after Week 12 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end",
-      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, 2026-12-01 9:35 AM PT (America/Los_Angeles) after Week 12 finals"
+      "note": "Live after Week 13 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end \u00b7 Alex Singleton and Nakobe Dean tied at 344; Fantrax Def display order places Singleton 1st",
+      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, Scoring Category Tracked, 2026-12-08 ~9:45 AM PT (America/Los_Angeles) after Week 13 finals"
     }
   },
   "weekScores": {
@@ -1402,6 +1420,78 @@
         "teamId": "substation",
         "team": "Substation",
         "score": 172.0
+      }
+    ],
+    "13": [
+      {
+        "teamId": "eddies",
+        "team": "Eagleridge Eddie's",
+        "score": 275.0
+      },
+      {
+        "teamId": "hyper",
+        "team": "The Hypersecretors",
+        "score": 266.0
+      },
+      {
+        "teamId": "lab",
+        "team": "Little Ass Boys",
+        "score": 246.5
+      },
+      {
+        "teamId": "goats",
+        "team": "Valley Old Goats",
+        "score": 238.5
+      },
+      {
+        "teamId": "slumlords",
+        "team": "Indian Trail Slumlords",
+        "score": 237.5
+      },
+      {
+        "teamId": "doubtpfizer",
+        "team": "Mrs. Doubtpfizer",
+        "score": 226.0
+      },
+      {
+        "teamId": "morningside",
+        "team": "Morningside Muff Divers",
+        "score": 219.0
+      },
+      {
+        "teamId": "newman",
+        "team": "Newman Lake Sleep Paralysis Demons",
+        "score": 219.0
+      },
+      {
+        "teamId": "dongers",
+        "team": "Drummond Dongers",
+        "score": 217.5
+      },
+      {
+        "teamId": "ttab",
+        "team": "Towner Top Aga Bottom",
+        "score": 216.0
+      },
+      {
+        "teamId": "substation",
+        "team": "Substation",
+        "score": 215.0
+      },
+      {
+        "teamId": "pocket",
+        "team": "Pocket Agents",
+        "score": 207.5
+      },
+      {
+        "teamId": "saltese",
+        "team": "Saltese Slamm",
+        "score": 203.0
+      },
+      {
+        "teamId": "ultron",
+        "team": "Ultron",
+        "score": 148.0
       }
     ]
   },
