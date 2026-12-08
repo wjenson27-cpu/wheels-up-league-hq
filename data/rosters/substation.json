@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-07 5:53 AM PT",
+  "asOf": "2026-12-07 4:20 AM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -47,27 +47,24 @@
   },
   "notes": "",
   "injuryFlags": [
-    "J.K. Dobbins — INACTIVE (reserve)",
-    "Cameron Skattebo — O (IR slot)",
+    "Cameron Skattebo — Q (IR slot)",
     "Tyrone Tracy — IR (IR slot)",
     "Carson Schwesinger — O (active)",
     "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-07 5:53 AM PT (/workspace/fantrax-raw-2026-12-07-am.json)",
+  "source": "Fantrax roster sync 2026-12-07 4:20 AM PT (/workspace/fantrax-raw-2026-12-07-pm.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
-    "J.K. Dobbins — INACTIVE (reserve)",
     "Carson Schwesinger — O (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "J.K. Dobbins — INACTIVE (reserve)",
-    "Cameron Skattebo — O (IR slot)",
+    "Cameron Skattebo — Q (IR slot)",
     "Tyrone Tracy — IR (IR slot)",
     "Carson Schwesinger — O (active)",
     "Jack Campbell — IR (IR slot)"
   ],
   "updated": "2026-12-07",
-  "lastSynced": "2026-12-07 5:53 AM PT"
+  "lastSynced": "2026-12-07 4:20 AM PT"
 }
