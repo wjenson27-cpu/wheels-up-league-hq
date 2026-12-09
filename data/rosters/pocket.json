@@ -2,8 +2,8 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-08 5:58 AM PT",
-  "faabLeft": 54,
+  "asOf": "2026-12-09 5:54 AM PT",
+  "faabLeft": 44,
   "startingQB": "Jared Goff",
   "roster": {
     "QB": [
@@ -11,6 +11,7 @@
     ],
     "RB": [
       "Jonah Coleman",
+      "Tyler Allgeier",
       "Will Shipley"
     ],
     "WR": [
@@ -47,13 +48,19 @@
     ]
   },
   "notes": "",
-  "injuryFlags": [],
-  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
+  "injuryFlags": [
+    "CeeDee Lamb — Q (active)"
+  ],
+  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "CeeDee Lamb — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
-  "flags": [],
-  "updated": "2026-12-08",
-  "lastSynced": "2026-12-08 5:58 AM PT"
+  "flags": [
+    "CeeDee Lamb — Q (active)"
+  ],
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }

@@ -4,6 +4,22 @@
   "season": 2026,
   "trades": [
     {
+      "date": "2026-12-08",
+      "time": "9:32 PM PST",
+      "week": 13,
+      "status": "completed",
+      "official": true,
+      "teamA": "Pocket Agents",
+      "teamB": "Saltese Slamm",
+      "givesA": [
+        "$10 FAAB"
+      ],
+      "givesB": [
+        "Tyler Allgeier (RB)"
+      ],
+      "summary": "Week 13 — Pocket Agents sent $10 FAAB to Saltese Slamm for Tyler Allgeier (RB) (Dec 8 9:32 PM PST)."
+    },
+    {
       "date": "2026-12-07",
       "time": "8:14 PM PST",
       "week": 13,
@@ -1046,7 +1062,7 @@
   ],
   "leaderboard_note": "As of early HQ: Nate led all-2026 deal count (incl handshake). Fantrax official player/pick deals concentrated with Aga/Chase/Larry.",
   "pending_note": "Pending trades 0 (Fantrax 2026-12-01 5:56 AM PT roster sync). Eagle Ridge Eddies exclusion standing: no pending offers involving Eddies in public HQ.",
-  "fantrax_completed_view": "Newest official: Eagleridge↔Substation Malik Nabers+Kyle Hamilton+Breece Hall+$10 FAAB for Ja'Marr Chase+Cameron Skattebo (Dec 7 8:14 PM); Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM); Eagleridge↔TTAB Travis Etienne for Dallas Goedert (Nov 24 5:26 PM).",
+  "fantrax_completed_view": "Newest official: Pocket↔Saltese $10 FAAB for Tyler Allgeier (Dec 8 9:32 PM); Eagleridge↔Substation Malik Nabers+Kyle Hamilton+Breece Hall+$10 FAAB for Ja'Marr Chase+Cameron Skattebo (Dec 7 8:14 PM); Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM).",
   "hqComplete": true,
-  "lastSynced": "2026-12-08 5:58 AM PT"
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }

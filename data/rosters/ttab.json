@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-08 5:58 AM PT",
+  "asOf": "2026-12-09 5:54 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -37,8 +37,8 @@
     "DB": [
       "Brian Branch",
       "Dillon Thieneman",
-      "Caleb Downs",
-      "Ji'Ayir Brown"
+      "Ji'Ayir Brown",
+      "Caleb Downs"
     ],
     "IR": [
       "Omar Cooper Jr."
@@ -47,19 +47,22 @@
   "notes": "",
   "injuryFlags": [
     "Caleb Williams — Q (active)",
+    "Javonte Williams — Q (reserve)",
     "Omar Cooper Jr. — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
+  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
-    "Caleb Williams — Q (active)"
+    "Caleb Williams — Q (active)",
+    "Javonte Williams — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Caleb Williams — Q (active)",
+    "Javonte Williams — Q (reserve)",
     "Omar Cooper Jr. — Q (IR slot)"
   ],
-  "updated": "2026-12-08",
-  "lastSynced": "2026-12-08 5:58 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }

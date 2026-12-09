@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-08 5:58 AM PT",
+  "asOf": "2026-12-09 5:54 AM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -10,15 +10,15 @@
       "Patrick Mahomes"
     ],
     "RB": [
-      "Josh Jacobs",
+      "Derrick Henry",
       "Chase Brown",
       "Bucky Irving",
-      "Corey Kiner",
-      "Derrick Henry",
+      "Josh Jacobs",
       "Justice Hill",
       "Samaje Perine",
       "Sean Tucker",
-      "Emanuel Wilson"
+      "Emanuel Wilson",
+      "Corey Kiner"
     ],
     "WR": [
       "DK Metcalf"
@@ -50,7 +50,7 @@
   "injuryFlags": [
     "Amik Robertson — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
+  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -58,6 +58,6 @@
   "flags": [
     "Amik Robertson — Q (IR slot)"
   ],
-  "updated": "2026-12-08",
-  "lastSynced": "2026-12-08 5:58 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }

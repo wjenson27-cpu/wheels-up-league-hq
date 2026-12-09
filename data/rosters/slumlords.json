@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-08 5:58 AM PT",
+  "asOf": "2026-12-09 5:54 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -51,7 +51,7 @@
     "Drake Maye — O (IR slot)",
     "Gregory Rousseau — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-08 5:58 AM PT (/workspace/fantrax-raw-2026-12-08-am.json)",
+  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
     "Jahmyr Gibbs — Q (active)",
@@ -66,6 +66,6 @@
     "Drake Maye — O (IR slot)",
     "Gregory Rousseau — Q (active)"
   ],
-  "updated": "2026-12-08",
-  "lastSynced": "2026-12-08 5:58 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }
