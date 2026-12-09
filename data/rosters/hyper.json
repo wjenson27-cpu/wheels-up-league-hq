@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-09 5:54 AM PT",
+  "asOf": "2026-12-09 10:25 AM PT",
   "faabLeft": 1,
   "startingQB": "Josh Allen",
   "roster": {
@@ -18,7 +18,6 @@
     "WR": [
       "Drake London",
       "Emeka Egbuka",
-      "Konata Mumpfield",
       "Zavion Thomas",
       "Travis Hunter"
     ],
@@ -34,7 +33,8 @@
       "Jacob Rodriguez",
       "Ivan Pace",
       "Payton Wilson",
-      "Shemar James"
+      "Shemar James",
+      "Swayze Bozeman"
     ],
     "DB": [
       "Nick Emmanwori",
@@ -52,7 +52,7 @@
     "Brian Robinson Jr. — IR (IR slot)",
     "Blake Cashman — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -63,5 +63,5 @@
     "Blake Cashman — Q (IR slot)"
   ],
   "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 5:54 AM PT"
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

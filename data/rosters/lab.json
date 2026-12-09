@@ -2,13 +2,14 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-09 5:54 AM PT",
-  "faabLeft": 33,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 27,
   "startingQB": "Jayden Daniels",
   "roster": {
     "QB": [
       "Jayden Daniels",
-      "Matthew Stafford"
+      "Matthew Stafford",
+      "Fernando Mendoza"
     ],
     "RB": [
       "Jaylen Warren",
@@ -53,7 +54,7 @@
     "Jeremiyah Love — IR (IR slot)",
     "Demetrius Knight — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
     "Jayden Daniels — Q (active)",
@@ -70,5 +71,5 @@
     "Demetrius Knight — Q (IR slot)"
   ],
   "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 5:54 AM PT"
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

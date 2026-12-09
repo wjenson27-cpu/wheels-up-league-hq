@@ -2,8 +2,8 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-09 5:54 AM PT",
-  "faabLeft": 11,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 9,
   "startingQB": "C.J. Stroud",
   "roster": {
     "QB": [
@@ -14,18 +14,17 @@
       "RJ Harvey",
       "Aaron Jones",
       "D'Andre Swift",
-      "David Montgomery",
       "Rico Dowdle",
       "Kyle Monangai"
     ],
     "WR": [
-      "Xavier Gipson"
+      "Pat Bryant"
     ],
     "TE": [
       "Tucker Kraft"
     ],
     "DL": [
-      "Chop Robinson"
+      "Jalen Carter"
     ],
     "LB": [
       "Eric Wilson",
@@ -34,8 +33,9 @@
     ],
     "DB": [
       "Keisean Nixon",
-      "Jonas Sanker",
-      "Emmanuel McNeil-Warren"
+      "Andru Phillips",
+      "Michael Taaffe",
+      "Will Lee"
     ],
     "IR": [
       "Bhayshul Tuten",
@@ -48,7 +48,7 @@
     "Bhayshul Tuten — Q (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
     "Rico Dowdle — Q (reserve)"
@@ -61,5 +61,5 @@
     "Zack Baun — IR (IR slot)"
   ],
   "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 5:54 AM PT"
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

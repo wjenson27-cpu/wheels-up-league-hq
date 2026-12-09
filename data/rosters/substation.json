@@ -2,8 +2,8 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-09 5:54 AM PT",
-  "faabLeft": 10,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
     "QB": [
@@ -23,7 +23,7 @@
       "Germie Bernard"
     ],
     "TE": [
-      "Gunnar Helm"
+      "David Njoku"
     ],
     "DL": [
       "Jalen Redmond"
@@ -31,7 +31,8 @@
     "LB": [
       "Dre Greenlaw",
       "Kaden Elliss",
-      "Devin White"
+      "Devin White",
+      "Easton Mascarenas-Arnold"
     ],
     "DB": [
       "Jeremy Chinn",
@@ -51,7 +52,7 @@
     "Jack Campbell — IR (IR slot)",
     "Carson Schwesinger — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-09 5:54 AM PT (/workspace/fantrax-raw-2026-12-09-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -62,5 +63,5 @@
     "Carson Schwesinger — IR (IR slot)"
   ],
   "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 5:54 AM PT"
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }
