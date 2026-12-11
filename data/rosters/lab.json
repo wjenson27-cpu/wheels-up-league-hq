@@ -2,14 +2,13 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 27,
-  "startingQB": "Jayden Daniels",
+  "startingQB": "Fernando Mendoza",
   "roster": {
     "QB": [
-      "Jayden Daniels",
-      "Matthew Stafford",
-      "Fernando Mendoza"
+      "Fernando Mendoza",
+      "Jayden Daniels"
     ],
     "RB": [
       "Jaylen Warren",
@@ -42,34 +41,33 @@
       "Cole Bishop"
     ],
     "IR": [
+      "Matthew Stafford",
       "Jeremiyah Love",
       "Demetrius Knight"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
+    "Mike Evans — Q (active)",
     "Kyren Williams — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (IR slot)"
+    "Jihaad Campbell — Q (active)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
-    "Kyren Williams — Q (reserve)"
+    "Mike Evans — Q (active)",
+    "Kyren Williams — Q (reserve)",
+    "Jihaad Campbell — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
+    "Mike Evans — Q (active)",
     "Kyren Williams — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (IR slot)"
+    "Jihaad Campbell — Q (active)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

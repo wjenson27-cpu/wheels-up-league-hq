@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -46,23 +46,24 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Caleb Williams — Q (active)",
-    "Javonte Williams — Q (reserve)",
-    "Omar Cooper Jr. — Q (IR slot)"
+    "Christian Watson — Q (active)",
+    "DeVonta Smith — Q (active)",
+    "Javonte Williams — Q (reserve)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
-    "Caleb Williams — Q (active)",
+    "Christian Watson — Q (active)",
+    "DeVonta Smith — Q (active)",
     "Javonte Williams — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Caleb Williams — Q (active)",
-    "Javonte Williams — Q (reserve)",
-    "Omar Cooper Jr. — Q (IR slot)"
+    "Christian Watson — Q (active)",
+    "DeVonta Smith — Q (active)",
+    "Javonte Williams — Q (reserve)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

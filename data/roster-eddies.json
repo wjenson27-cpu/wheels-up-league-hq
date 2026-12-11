@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 8,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -11,8 +11,8 @@
     ],
     "RB": [
       "Zach Charbonnet",
-      "Dylan Sampson",
-      "Audric Estime"
+      "Audric Estime",
+      "Dylan Sampson"
     ],
     "WR": [
       "Ja'Marr Chase",
@@ -37,8 +37,8 @@
     "DB": [
       "Quentin Lake",
       "Evan Williams",
-      "Ar'Darius Washington",
-      "A.J. Haulcy"
+      "A.J. Haulcy",
+      "Ar'Darius Washington"
     ],
     "IR": [
       "Tank Bigsby",
@@ -51,12 +51,14 @@
     "Brock Bowers — Q (active)",
     "Tank Bigsby — IR (IR slot)",
     "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)"
+    "Cameron Skattebo — Q (IR slot)",
+    "Frankie Luvu — Q (reserve)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Brock Bowers — Q (active)"
+    "Brock Bowers — Q (active)",
+    "Frankie Luvu — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
@@ -64,8 +66,9 @@
     "Brock Bowers — Q (active)",
     "Tank Bigsby — IR (IR slot)",
     "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)"
+    "Cameron Skattebo — Q (IR slot)",
+    "Frankie Luvu — Q (reserve)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

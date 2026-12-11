@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
@@ -11,16 +11,16 @@
     ],
     "RB": [
       "Breece Hall",
+      "Mike Washington",
       "Ameer Abdullah",
       "J.K. Dobbins"
     ],
     "WR": [
       "Malik Nabers",
-      "KC Concepcion",
+      "Germie Bernard",
       "Jakobi Meyers",
-      "Jordyn Tyson",
       "Brandon Aiyuk",
-      "Germie Bernard"
+      "Jordyn Tyson"
     ],
     "TE": [
       "David Njoku"
@@ -31,37 +31,46 @@
     "LB": [
       "Dre Greenlaw",
       "Kaden Elliss",
-      "Devin White",
-      "Easton Mascarenas-Arnold"
+      "Easton Mascarenas-Arnold",
+      "Devin White"
     ],
     "DB": [
       "Jeremy Chinn",
       "Tykee Smith",
-      "Kyle Hamilton",
-      "Jalen Pitre"
+      "Kyle Hamilton"
     ],
     "IR": [
       "Tyrone Tracy",
-      "Jack Campbell",
-      "Carson Schwesinger"
+      "KC Concepcion",
+      "Jack Campbell"
     ]
   },
   "notes": "",
   "injuryFlags": [
+    "Malik Nabers — Q (active)",
+    "David Njoku — Q (active)",
+    "Jakobi Meyers — Q (active)",
     "Tyrone Tracy — IR (IR slot)",
-    "Jack Campbell — IR (IR slot)",
-    "Carson Schwesinger — IR (IR slot)"
+    "KC Concepcion — Q (IR slot)",
+    "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Malik Nabers — Q (active)",
+    "David Njoku — Q (active)",
+    "Jakobi Meyers — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Malik Nabers — Q (active)",
+    "David Njoku — Q (active)",
+    "Jakobi Meyers — Q (active)",
     "Tyrone Tracy — IR (IR slot)",
-    "Jack Campbell — IR (IR slot)",
-    "Carson Schwesinger — IR (IR slot)"
+    "KC Concepcion — Q (IR slot)",
+    "Jack Campbell — IR (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

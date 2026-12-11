@@ -1,15 +1,15 @@
 {
-  "asOf": "2026-12-03 5:55 AM PT",
-  "week": 13,
+  "asOf": "2026-12-10 4:03 PM PT",
+  "week": 14,
   "season": 2026,
-  "source": "W13 Thursday roll; Fantrax home tile projections only",
-  "note": "Scores left null (Week 13 preview, games not started). Only the Eddies home tile projection was captured live; other matchups have no projection in this roll.",
+  "source": "W14 roll by hq_sync_run.py; Fantrax home tile projections only",
+  "note": "Scores left null (Week 14 preview roll). Only the Eddies home tile projection was captured; other matchups have no projection in this roll.",
   "games": [
     {
-      "away": "The Hypersecretors",
-      "home": "Eagleridge Eddie's",
-      "awayProjection": 187.3,
-      "homeProjection": 197.5
+      "away": "Eagleridge Eddie's",
+      "home": "Saltese Slamm",
+      "awayProjection": 215.7,
+      "homeProjection": 169.7
     }
   ]
 }

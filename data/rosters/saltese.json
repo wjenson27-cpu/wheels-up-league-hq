@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 9,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -10,10 +10,11 @@
       "C.J. Stroud"
     ],
     "RB": [
-      "Chris Rodriguez Jr.",
+      "Bhayshul Tuten",
       "RJ Harvey",
       "Aaron Jones",
       "D'Andre Swift",
+      "Chris Rodriguez Jr.",
       "Rico Dowdle",
       "Kyle Monangai"
     ],
@@ -33,33 +34,39 @@
     ],
     "DB": [
       "Keisean Nixon",
-      "Andru Phillips",
       "Michael Taaffe",
-      "Will Lee"
+      "Will Lee",
+      "Andru Phillips"
     ],
     "IR": [
-      "Bhayshul Tuten",
       "Zack Baun"
     ]
   },
   "notes": "",
   "injuryFlags": [
+    "Bhayshul Tuten — Q (active)",
+    "D'Andre Swift — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Bhayshul Tuten — Q (IR slot)",
+    "Jamien Sherwood — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "Rico Dowdle — Q (reserve)"
+    "Bhayshul Tuten — Q (active)",
+    "D'Andre Swift — Q (active)",
+    "Rico Dowdle — Q (reserve)",
+    "Jamien Sherwood — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Bhayshul Tuten — Q (active)",
+    "D'Andre Swift — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Bhayshul Tuten — Q (IR slot)",
+    "Jamien Sherwood — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

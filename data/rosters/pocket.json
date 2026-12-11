@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 44,
   "startingQB": "Jared Goff",
   "roster": {
@@ -11,20 +11,20 @@
     ],
     "RB": [
       "Jonah Coleman",
+      "Saquon Barkley",
+      "Woody Marks",
       "Tyler Allgeier",
       "Will Shipley"
     ],
     "WR": [
-      "CeeDee Lamb",
       "Tetairoa McMillan",
       "Rashid Shaheed",
       "Jaylen Waddle"
     ],
     "TE": [
-      "Tyler Higbee",
+      "Dalton Kincaid",
       "Trey McBride",
-      "Chigoziem Okonkwo",
-      "Dalton Kincaid"
+      "Chigoziem Okonkwo"
     ],
     "DL": [
       "Will Anderson Jr."
@@ -37,30 +37,30 @@
       "Bryce Boettcher"
     ],
     "DB": [
-      "Tony Adams",
-      "Brandon Jones",
-      "Dane Belton"
+      "Dane Belton",
+      "Brandon Jones"
     ],
     "IR": [
-      "Saquon Barkley",
-      "Woody Marks",
+      "CeeDee Lamb",
       "Cooper DeJean"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "CeeDee Lamb — Q (active)"
+    "CeeDee Lamb — Q (IR slot)",
+    "Ernest Jones — Q (active)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "CeeDee Lamb — Q (active)"
+    "Ernest Jones — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "CeeDee Lamb — Q (active)"
+    "CeeDee Lamb — Q (IR slot)",
+    "Ernest Jones — Q (active)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-10 4:03 PM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -45,28 +45,19 @@
   "notes": "",
   "injuryFlags": [
     "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
-    "KaVontae Turpin — Q (IR slot)",
-    "Christian Elliss — Q (active)",
-    "David Bailey — Q (reserve)"
+    "KaVontae Turpin — Q (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
-    "Christian Elliss — Q (active)",
-    "David Bailey — Q (reserve)"
+    "Parker Washington — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Parker Washington — Q (reserve)",
-    "Brenton Strange — Q (reserve)",
-    "KaVontae Turpin — Q (IR slot)",
-    "Christian Elliss — Q (active)",
-    "David Bailey — Q (reserve)"
+    "KaVontae Turpin — Q (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-10",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }

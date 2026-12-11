@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "updated": "2026-12-10",
+  "asOf": "2026-12-10 4:03 PM PT",
   "teams": [
     "dongers",
     "doubtpfizer",
@@ -17,6 +17,6 @@
     "ttab",
     "ultron"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "lastSynced": "2026-12-10 4:03 PM PT"
 }
