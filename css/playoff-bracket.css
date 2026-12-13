@@ -1,0 +1,41 @@
+/* Playoff bracket. Same navy board colors as departures.css. */
+.pb-card { margin: 0 0 1rem; }
+.pb-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.pb-head h2, .pb-head h3 { margin: 0; }
+.pb-meta { margin: 6px 0 12px; font-size: 14px; color: #AFC0D6; }
+.pb-grid { display: grid; grid-template-columns: repeat(var(--pb-cols, 3), minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+.pb-round { display: flex; flex-direction: column; min-width: 0; }
+.pb-round-head h3 { margin: 0; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; color: #FFFFFF; }
+.pb-round-week { margin: 2px 0 8px; font-size: 13px; color: #AFC0D6; }
+.pb-round.is-current .pb-round-head h3 { color: #8BD86A; }
+.pb-slots { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: space-around; gap: 10px; flex: 1; }
+.pb-slot { background: #0E2A4A; border: 1px solid #1E3A5F; border-radius: 10px; padding: 8px 10px; min-width: 0; }
+.pb-round.is-current .pb-slot { border-color: #3E6B3A; }
+.pb-slot-label { margin: 0 0 4px; font-size: 12px; color: #AFC0D6; text-transform: uppercase; letter-spacing: 0.05em; }
+.pb-side { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; align-items: center; gap: 8px; min-height: 36px; }
+.pb-side + .pb-side { border-top: 1px solid #1E3A5F; }
+.pb-seed { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 22px; border-radius: 6px; background: #081B31; color: #E9B44C; font: 700 12px/1 var(--ds-font-mono, ui-monospace, monospace); }
+.pb-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #FFFFFF; font-weight: 600; font-size: 15px; }
+.pb-name.is-tbd { color: #8C96A6; font-weight: 500; }
+.pb-score { font: 700 15px/1 var(--ds-font-mono, ui-monospace, monospace); color: #FFFFFF; }
+.pb-side.is-win .pb-name, .pb-side.is-win .pb-score { color: #6CC24A; }
+.pb-slot-status { margin-top: 6px; }
+.pb-section-head { margin: 1.25rem 0 0.5rem; }
+.pb-section-head h2 { margin: 0; }
+.pb-section-head p { margin: 4px 0 0; color: #AFC0D6; font-size: 14px; }
+.pb-idle { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.pb-idle li { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #0E2A4A; border: 1px solid #1E3A5F; border-radius: 10px; padding: 10px 12px; min-width: 0; }
+.pb-idle-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.pb-idle-status { flex: none; font-size: 13px; color: #AFC0D6; }
+.pb-empty { color: #AFC0D6; margin: 0 0 1rem; }
+.pb-teaser { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .pb-grid { grid-template-columns: minmax(0, 1fr); }
+  .pb-slots { justify-content: flex-start; }
+  .pb-round + .pb-round { margin-top: 6px; }
+}
+@media (max-width: 400px) {
+  .pb-slot { padding: 6px 8px; }
+  .pb-name { font-size: 14px; }
+  .pb-idle { grid-template-columns: minmax(0, 1fr); }
+}

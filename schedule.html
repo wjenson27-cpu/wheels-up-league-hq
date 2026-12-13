@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
   <link rel="stylesheet" href="css/departures.css" />
+  <link rel="stylesheet" href="css/playoff-bracket.css" />
 </head>
 <body class="ds">
   <div id="site-nav"></div>
@@ -29,22 +30,29 @@
         <div class="skeleton-bar short"></div>
       </div>
     </div>
+    <div id="playoffBracket" class="mt-1"></div>
   </main>
   <div id="site-footer"></div>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
   <script src="js/departures.js"></script>
+  <script src="js/playoff-bracket.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       const host = document.getElementById("scheduleBoard");
       try {
         await WUC.loadTeamColors();
-        const [schedule, weeks, teamsData] = await Promise.all([
+        const [schedule, weeks, teamsData, live] = await Promise.all([
           WUC.loadOptional("data/schedule.json"),
           WUC.loadSeasonWeeks(),
-          WUC.loadJSON("data/teams.json")
+          WUC.loadJSON("data/teams.json"),
+          WUC.loadOptional("data/matchups-live.json")
         ]);
+        const bracketHost = document.getElementById("playoffBracket");
+        if (bracketHost && live && live.playoff && window.WUC_BRACKET) {
+          bracketHost.innerHTML = WUC_BRACKET.render(live.playoff, { heading: "Playoffs" });
+        }
         const teams = (teamsData && teamsData.teams) || [];
         WUC.indexTeams(teams);
         const season = (schedule && schedule.season) || (teamsData && teamsData.season) || (window.WUC_CONFIG && WUC_CONFIG.season) || "";

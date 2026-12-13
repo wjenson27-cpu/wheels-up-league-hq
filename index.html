@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/design-system-apply.css" />
   <link rel="stylesheet" href="css/departures.css" />
+  <link rel="stylesheet" href="css/playoff-bracket.css" />
 </head>
 <body class="ds">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -79,6 +80,7 @@
   <script src="js/main.js"></script>
   <script src="js/league.js"></script>
   <script src="js/departures.js"></script>
+  <script src="js/playoff-bracket.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", async () => {
       const softError = (msg, retryId) =>
@@ -224,7 +226,7 @@
       const games = (live && live.matchups) || [];
       const game = games.find((g) => g && g.featured) || games[0];
       if (!game || !game.sideA || !game.sideB) {
-        host.innerHTML = `<p class="muted mb-0">This week's featured matchup isn’t in the saved file.</p>`;
+        host.innerHTML = `<p class="muted mb-0">This week's featured matchup isn’t in the saved file.</p>${window.WUC_BRACKET && live && live.playoff ? WUC_BRACKET.teaser(live.playoff) : ""}`;
         return;
       }
       const tag = featuredTag(game.status);
@@ -242,6 +244,7 @@
       const final = game.status === "final";
       const aWin = final && Number.isFinite(aScore) && Number.isFinite(bScore) && aScore > bScore;
       const bWin = final && Number.isFinite(aScore) && Number.isFinite(bScore) && bScore > aScore;
+      const playoffTeaser = window.WUC_BRACKET && live && live.playoff ? WUC_BRACKET.teaser(live.playoff) : "";
       host.innerHTML = `<div class="dep-board dep-schedule-games is-stacked">${WUC.board.gameHead()}
         <article class="dep-row dep-game-line">
           <div class="dep-codes">
@@ -251,7 +254,7 @@
           <div class="dep-dest"><div class="dep-pair">${side(game.sideA, "a", aWin)}${side(game.sideB, "b", bWin)}</div></div>
           <div class="dep-status">${WUC.board.chip(tag.label, tag.kind)}</div>
         </article>
-      </div>`;
+      </div>${playoffTeaser}`;
     }
 
     function paintSurvivor(awards) {
