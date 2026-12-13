@@ -6,8 +6,8 @@
   "weekEnd": "2026-12-16",
   "windowLabel": "Dec 10 – Dec 16, 2026",
   "timezone": "PT",
-  "asOf": "2026-12-10 4:03 PM PT",
-  "status": "scheduled",
+  "asOf": "2026-12-13 8:50 AM PT",
+  "status": "live",
   "formula": {
     "id": "normal-approx-v1",
     "playerSd": 8,
@@ -22,13 +22,14 @@
     "data/scores.json",
     "data/teams.json",
     "data/rosters/",
-    "data/matchups-live.overlay.json"
+    "data/matchups-live.overlay.json",
+    "data/livescoring-w14.json"
   ],
   "matchups": [
     {
       "id": "w14-eddies-saltese",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "at",
       "sideA": {
         "teamId": "eddies",
@@ -37,12 +38,12 @@
         "logo": "img/logos/eddies.jpg",
         "record": "10-3",
         "lineupSet": true,
-        "score": null,
-        "projection": 215.7,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 235.73,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
       "sideB": {
         "teamId": "saltese",
@@ -51,19 +52,26 @@
         "logo": "img/logos/saltese.jpg",
         "record": "6-7",
         "lineupSet": true,
-        "score": null,
-        "projection": 169.7,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 20,
+        "projection": 180.42,
+        "playersLeft": 12,
+        "playersDone": 2,
+        "playersInProgress": 0,
+        "minutesRemaining": 720
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.9,
+        "sideB": 0.1,
+        "mu": 55.3,
+        "sigma": 40.8,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-ultron-substation",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "ultron",
@@ -72,12 +80,12 @@
         "logo": "img/logos/ultron.jpg",
         "record": "6-7",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 25.5,
+        "projection": 177.92,
+        "playersLeft": 10,
+        "playersDone": 4,
+        "playersInProgress": 0,
+        "minutesRemaining": 600
       },
       "sideB": {
         "teamId": "substation",
@@ -86,19 +94,26 @@
         "logo": "img/logos/substation.jpg",
         "record": "6-7",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 32,
+        "projection": 202.79,
+        "playersLeft": 13,
+        "playersDone": 1,
+        "playersInProgress": 0,
+        "minutesRemaining": 780
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.25,
+        "sideB": 0.75,
+        "mu": -24.9,
+        "sigma": 38.4,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-hyper-dongers",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "hyper",
@@ -107,12 +122,12 @@
         "logo": "img/logos/hyper.jpg",
         "record": "6-7",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 16,
+        "projection": 216.77,
+        "playersLeft": 13,
+        "playersDone": 1,
+        "playersInProgress": 0,
+        "minutesRemaining": 780
       },
       "sideB": {
         "teamId": "dongers",
@@ -121,19 +136,26 @@
         "logo": "img/logos/dongers.jpg",
         "record": "4-9",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 35,
+        "projection": 223.33,
+        "playersLeft": 12,
+        "playersDone": 2,
+        "playersInProgress": 0,
+        "minutesRemaining": 720
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.45,
+        "sideB": 0.55,
+        "mu": -6.6,
+        "sigma": 40,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-morningside-doubtpfizer",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "morningside",
@@ -142,12 +164,12 @@
         "logo": "img/logos/morningside.jpg",
         "record": "4-9",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 27,
+        "projection": 188.37,
+        "playersLeft": 12,
+        "playersDone": 2,
+        "playersInProgress": 0,
+        "minutesRemaining": 720
       },
       "sideB": {
         "teamId": "doubtpfizer",
@@ -156,19 +178,26 @@
         "logo": "img/logos/doubtpfizer.jpg",
         "record": "8-5",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 246.33,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.1,
+        "sideB": 0.9,
+        "mu": -58,
+        "sigma": 40.8,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-ttab-slumlords",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "ttab",
@@ -177,12 +206,12 @@
         "logo": "img/logos/ttab.jpg",
         "record": "7-6",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 187,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
       "sideB": {
         "teamId": "slumlords",
@@ -191,19 +220,26 @@
         "logo": "img/logos/slumlords.jpg",
         "record": "5-8",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 179.56,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.55,
+        "sideB": 0.45,
+        "mu": 7.4,
+        "sigma": 42.3,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-newman-goats",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "newman",
@@ -212,12 +248,12 @@
         "logo": "img/logos/newman.jpg",
         "record": "7-6",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 191.14,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
       "sideB": {
         "teamId": "goats",
@@ -226,19 +262,26 @@
         "logo": "img/logos/goats.jpg",
         "record": "9-4",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 23,
+        "projection": 240.74,
+        "playersLeft": 13,
+        "playersDone": 1,
+        "playersInProgress": 0,
+        "minutesRemaining": 780
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.1,
+        "sideB": 0.9,
+        "mu": -49.6,
+        "sigma": 41.6,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     },
     {
       "id": "w14-pocket-lab",
       "featured": false,
-      "status": "scheduled",
+      "status": "live",
       "place": "vs",
       "sideA": {
         "teamId": "pocket",
@@ -247,12 +290,12 @@
         "logo": "img/logos/pocket.jpg",
         "record": "7-6",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 26,
+        "projection": 242.97,
+        "playersLeft": 13,
+        "playersDone": 1,
+        "playersInProgress": 0,
+        "minutesRemaining": 780
       },
       "sideB": {
         "teamId": "lab",
@@ -261,14 +304,21 @@
         "logo": "img/logos/lab.jpg",
         "record": "6-7",
         "lineupSet": true,
-        "score": null,
-        "projection": null,
-        "playersLeft": null,
-        "playersDone": null,
-        "playersInProgress": null,
-        "minutesRemaining": null
+        "score": 0,
+        "projection": 208.74,
+        "playersLeft": 14,
+        "playersDone": 0,
+        "playersInProgress": 0,
+        "minutesRemaining": 840
       },
-      "winProb": null
+      "winProb": {
+        "sideA": 0.8,
+        "sideB": 0.2,
+        "mu": 34.2,
+        "sigma": 41.6,
+        "decided": false,
+        "playersLeftKnown": true
+      }
     }
   ]
 }
