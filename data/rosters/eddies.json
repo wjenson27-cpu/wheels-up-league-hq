@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 8,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -11,15 +11,15 @@
     ],
     "RB": [
       "Zach Charbonnet",
-      "Audric Estime",
-      "Dylan Sampson"
+      "Dylan Sampson",
+      "Audric Estime"
     ],
     "WR": [
       "Ja'Marr Chase",
-      "Jalen Coker",
       "Josh Downs",
       "Garrett Wilson",
-      "Makai Lemon"
+      "Makai Lemon",
+      "Jalen Coker"
     ],
     "TE": [
       "Brock Bowers"
@@ -37,38 +37,35 @@
     "DB": [
       "Quentin Lake",
       "Evan Williams",
-      "A.J. Haulcy",
+      "Jalen Pitre",
       "Ar'Darius Washington"
     ],
     "IR": [
       "Tank Bigsby",
-      "Dallas Goedert",
-      "Cameron Skattebo"
+      "Ollie Gordon",
+      "Dallas Goedert"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Brock Bowers — Q (active)",
-    "Tank Bigsby — IR (IR slot)",
-    "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)",
-    "Frankie Luvu — Q (reserve)"
+    "Tank Bigsby — Q (IR slot)",
+    "Ollie Gordon — Q (IR slot)",
+    "Dallas Goedert — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Brock Bowers — Q (active)",
-    "Frankie Luvu — Q (reserve)"
+    "Brock Bowers — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Brock Bowers — Q (active)",
-    "Tank Bigsby — IR (IR slot)",
-    "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)",
-    "Frankie Luvu — Q (reserve)"
+    "Tank Bigsby — Q (IR slot)",
+    "Ollie Gordon — Q (IR slot)",
+    "Dallas Goedert — O (IR slot)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }

@@ -2,24 +2,25 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
     "QB": [
-      "Trevor Lawrence"
+      "Trevor Lawrence",
+      "Anthony Richardson"
     ],
     "RB": [
       "Breece Hall",
-      "Mike Washington",
-      "Ameer Abdullah",
-      "J.K. Dobbins"
+      "Raheim Sanders",
+      "Mike Washington"
     ],
     "WR": [
       "Malik Nabers",
-      "Germie Bernard",
-      "Jakobi Meyers",
+      "KC Concepcion",
+      "Konata Mumpfield",
       "Brandon Aiyuk",
+      "Jakobi Meyers",
       "Jordyn Tyson"
     ],
     "TE": [
@@ -36,41 +37,28 @@
     ],
     "DB": [
       "Jeremy Chinn",
-      "Tykee Smith",
-      "Kyle Hamilton"
+      "Kyle Hamilton",
+      "Tykee Smith"
     ],
     "IR": [
       "Tyrone Tracy",
-      "KC Concepcion",
       "Jack Campbell"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Malik Nabers — Q (active)",
-    "David Njoku — Q (active)",
-    "Jakobi Meyers — Q (active)",
-    "Tyrone Tracy — IR (IR slot)",
-    "KC Concepcion — Q (IR slot)",
+    "Tyrone Tracy — Q (IR slot)",
     "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
-  "lineupFlags": [
-    "Malik Nabers — Q (active)",
-    "David Njoku — Q (active)",
-    "Jakobi Meyers — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Malik Nabers — Q (active)",
-    "David Njoku — Q (active)",
-    "Jakobi Meyers — Q (active)",
-    "Tyrone Tracy — IR (IR slot)",
-    "KC Concepcion — Q (IR slot)",
+    "Tyrone Tracy — Q (IR slot)",
     "Jack Campbell — IR (IR slot)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }

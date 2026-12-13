@@ -2,7 +2,7 @@
   "teamId": "newman",
   "teamName": "Newman Lake Sleep Paralysis Demons",
   "owner": "Ryan",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 0,
   "startingQB": "Jordan Love",
   "roster": {
@@ -26,15 +26,15 @@
       "Sam Roush"
     ],
     "DL": [
-      "Danielle Hunter"
+      "Adetomiwa Adebawore"
     ],
     "LB": [
       "Roquan Smith",
       "Zaire Franklin",
       "Ty'Ron Hopper",
-      "Jeremiah Trotter",
+      "Smael Mondon",
       "T.J. Edwards",
-      "Smael Mondon"
+      "Jeremiah Trotter"
     ],
     "DB": [
       "Jordan Battle",
@@ -48,33 +48,27 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Matthew Golden — Q (active)",
     "A.J. Brown — IR (reserve)",
     "Davante Adams — IR (IR slot)",
     "Myles Price — O (IR slot)",
-    "Danielle Hunter — Q (active)",
-    "Jeremiah Trotter — Q (active)",
-    "Jake Hansen — Q (IR slot)"
+    "Jeremiah Trotter — O (reserve)",
+    "Jake Hansen — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "kwaohsfwmsb3ulv4",
   "lineupFlags": [
-    "Matthew Golden — Q (active)",
     "A.J. Brown — IR (reserve)",
-    "Danielle Hunter — Q (active)",
-    "Jeremiah Trotter — Q (active)"
+    "Jeremiah Trotter — O (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Matthew Golden — Q (active)",
     "A.J. Brown — IR (reserve)",
     "Davante Adams — IR (IR slot)",
     "Myles Price — O (IR slot)",
-    "Danielle Hunter — Q (active)",
-    "Jeremiah Trotter — Q (active)",
-    "Jake Hansen — Q (IR slot)"
+    "Jeremiah Trotter — O (reserve)",
+    "Jake Hansen — O (IR slot)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }

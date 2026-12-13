@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 9,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -22,7 +22,8 @@
       "Pat Bryant"
     ],
     "TE": [
-      "Tucker Kraft"
+      "Tucker Kraft",
+      "Mike Gesicki"
     ],
     "DL": [
       "Jalen Carter"
@@ -36,6 +37,7 @@
       "Keisean Nixon",
       "Michael Taaffe",
       "Will Lee",
+      "Deommodore Lenoir",
       "Andru Phillips"
     ],
     "IR": [
@@ -50,7 +52,7 @@
     "Jamien Sherwood — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
     "Bhayshul Tuten — Q (active)",
@@ -67,6 +69,6 @@
     "Jamien Sherwood — Q (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }

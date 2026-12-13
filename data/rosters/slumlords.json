@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -25,11 +25,11 @@
       "Harold Fannin"
     ],
     "DL": [
-      "Carl Granderson",
-      "Jacob Martin",
-      "Gregory Rousseau",
       "Jeffery Simmons",
-      "Maxx Crosby"
+      "Maxx Crosby",
+      "Carl Granderson",
+      "Gregory Rousseau",
+      "Jacob Martin"
     ],
     "LB": [
       "Anthony Hill"
@@ -47,34 +47,31 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Harold Fannin — Q (active)",
     "Jahmyr Gibbs — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
     "Barion Brown — O (IR slot)",
-    "Gregory Rousseau — Q (active)",
-    "Maxx Crosby — Q (reserve)"
+    "Carl Granderson — Q (active)",
+    "Gregory Rousseau — O (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
-    "Harold Fannin — Q (active)",
     "Jahmyr Gibbs — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
-    "Gregory Rousseau — Q (active)",
-    "Maxx Crosby — Q (reserve)"
+    "Quinshon Judkins — O (reserve)",
+    "Carl Granderson — Q (active)",
+    "Gregory Rousseau — O (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Harold Fannin — Q (active)",
     "Jahmyr Gibbs — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
     "Barion Brown — O (IR slot)",
-    "Gregory Rousseau — Q (active)",
-    "Maxx Crosby — Q (reserve)"
+    "Carl Granderson — Q (active)",
+    "Gregory Rousseau — O (active)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }

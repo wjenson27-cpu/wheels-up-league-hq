@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-10 4:03 PM PT",
+  "asOf": "2026-12-13 5:52 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -10,28 +10,28 @@
       "Caleb Williams"
     ],
     "RB": [
-      "Travis Etienne",
-      "Devin Singletary",
-      "Javonte Williams"
+      "Travis Etienne"
     ],
     "WR": [
       "Christian Watson",
       "Stefon Diggs",
       "DeVonta Smith",
       "Jameson Williams",
+      "Omar Cooper Jr.",
       "Devaughn Vele"
     ],
     "TE": [
       "Evan Engram"
     ],
     "DL": [
+      "Nolan Smith",
       "Quinnen Williams"
     ],
     "LB": [
       "Micah McFadden",
-      "Harold Perkins",
-      "Patrick Queen",
       "Demario Davis",
+      "Patrick Queen",
+      "Harold Perkins",
       "Dorian Williams"
     ],
     "DB": [
@@ -41,29 +41,21 @@
       "Caleb Downs"
     ],
     "IR": [
-      "Omar Cooper Jr."
+      "Javonte Williams"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Javonte Williams — Q (reserve)"
+    "Javonte Williams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-10 4:03 PM PT (/workspace/fantrax-raw-2026-12-10-pm.json)",
+  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
-  "lineupFlags": [
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Javonte Williams — Q (reserve)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Javonte Williams — Q (reserve)"
+    "Javonte Williams — Q (IR slot)"
   ],
-  "updated": "2026-12-10",
-  "lastSynced": "2026-12-10 4:03 PM PT"
+  "updated": "2026-12-13",
+  "lastSynced": "2026-12-13 5:52 AM PT"
 }
