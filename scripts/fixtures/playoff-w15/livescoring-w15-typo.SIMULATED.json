@@ -1,0 +1,89 @@
+{
+  "week": 15,
+  "season": 2026,
+  "asOf": "2026-12-17 10:00 AM PT",
+  "source": "SIMULATED fixture",
+  "note": "SIMULATED. 4 playoff matchups with one typo'd club name (Pocket Aagents). Not real data; never copy into data/.",
+  "matchups": [
+    [
+      {
+        "team": "Eagle Ridge Eddies",
+        "score": 0,
+        "proj": 200,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Ultron",
+        "score": 0,
+        "proj": 195,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Pocket Aagents",
+        "score": 0,
+        "proj": 207,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Towner Top Aga Bottom",
+        "score": 0,
+        "proj": 200,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Mrs. Doubtpfizer",
+        "score": 0,
+        "proj": 214,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "The Hypersecretors",
+        "score": 0,
+        "proj": 205,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Valley Old Goats",
+        "score": 0,
+        "proj": 221,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Newman Lake Sleep Paralysis Demons",
+        "score": 0,
+        "proj": 210,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ]
+  ]
+}

@@ -390,7 +390,13 @@ function publishedPairs(week, teams, schedule, cfg, live) {
   const add = (labelA, labelB, tag, source) => {
     const a = resolveId(labelA, teams);
     const b = resolveId(labelB, teams);
-    if (!a || !b || a === b) return;
+    /* A published pairing that does not resolve is never dropped silently. */
+    if (!a || !b) {
+      throw new Error(`Week ${week} pairing in ${source} does not resolve to two clubs: "${labelA}" vs "${labelB}". Fix the name; refusing to drop the game.`);
+    }
+    if (a === b) {
+      throw new Error(`Week ${week} pairing in ${source} lists the same club twice: "${labelA}" vs "${labelB}".`);
+    }
     const key = pairKey(a, b);
     if (seen.has(key)) {
       if (tag) {
@@ -413,6 +419,14 @@ function publishedPairs(week, teams, schedule, cfg, live) {
   if (live && (!live.week || Number(live.week) === Number(week))) {
     for (const pair of Array.isArray(live.matchups) ? live.matchups : []) {
       if (Array.isArray(pair) && pair.length >= 2) add(pair[0] && pair[0].team, pair[1] && pair[1].team, "", `data/livescoring-w${week}.json`);
+      else throw new Error(`Week ${week} livescoring row is not a two-club pair: ${JSON.stringify(pair)}`);
+    }
+  }
+  const seenTeams = new Set();
+  for (const p of out) {
+    for (const id of [p.a, p.b]) {
+      if (seenTeams.has(id)) throw new Error(`Week ${week}: ${id} is listed in two published pairings.`);
+      seenTeams.add(id);
     }
   }
   return out;
@@ -805,7 +819,10 @@ export async function buildMatchups(options = {}) {
     if (!Array.isArray(pair) || pair.length < 2) return;
     const a = byId[resolveId(pair[0], teams)];
     const b = byId[resolveId(pair[1], teams)];
-    if (!a || !b) return;
+    if (!a || !b) {
+      if (playoffRound) throw new Error(`Week ${week} pairing does not resolve: ${JSON.stringify(pair)}`);
+      return;
+    }
     matchups.push({
       id: `w${week}-${a.id}-${b.id}`,
       featured: false,
@@ -949,7 +966,18 @@ export async function buildMatchups(options = {}) {
         game.sideB.seed = seedOf(seeds, game.sideB.teamId);
       }
       const rank = { playoff: 0, third: 1, consolation: 2, other: 3 };
-      matchups.sort((a, b) => Number(b.featured) - Number(a.featured) || rank[a.bracket] - rank[b.bracket]);
+      matchups.sort((a, b) => rank[a.bracket] - rank[b.bracket]);
+      const inBracket = (g) => g.bracket === "playoff" || g.bracket === "third";
+      const hasEddies = (g) => [g.sideA.teamId, g.sideB.teamId].includes("eddies");
+      const bracketGames = matchups.filter(inBracket);
+      let featuredGame = bracketGames.find(hasEddies) || null;
+      if (!featuredGame && seeds.order.length && bracketGames.length) {
+        const best = (g) => Math.min(g.sideA.seed || 99, g.sideB.seed || 99);
+        featuredGame = [...bracketGames].sort((a, b) => best(a) - best(b))[0];
+      }
+      if (!featuredGame && bracketGames.length) featuredGame = bracketGames[0];
+      for (const g of matchups) g.featured = g === featuredGame;
+      matchups.sort((a, b) => Number(b.featured) - Number(a.featured));
     }
     playoff = await buildPlayoff({ cfg: playoffCfg, week, teams, byId, seeds, scores, currentPairs: published, matchups, season: Number((scores && scores.season) || 2026) });
   }
