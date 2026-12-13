@@ -1,6 +1,6 @@
 {
- "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-12-13 11:55 AM PT)",
- "asOf": "2026-12-13T11:55:00-08:00",
+ "source": "Fantrax live scoring, read-only box scrape (livescoring page, captured 2026-12-13 3:55 PM PT)",
+ "asOf": "2026-12-13T15:55:00-08:00",
  "week": 14,
  "period": "Dec 10 - Dec 16, 2026",
  "columnsNote": "counts read as done/inProgress/yetToPlay; minutesRemaining; Fantrax win % omitted (not explained on page). First listed team = away, second = home (order-inferred).",
@@ -8,141 +8,141 @@
   [
    {
     "team": "Eagle Ridge Eddies",
-    "score": 80,
-    "proj": 252.36,
-    "done": 0,
-    "inProgress": 8,
-    "yet": 6,
-    "min": 564
+    "score": 260.0,
+    "proj": 293.85,
+    "done": 8,
+    "inProgress": 5,
+    "yet": 1,
+    "min": 99
    },
    {
     "team": "Saltese Slamm",
-    "score": 119,
-    "proj": 210.94,
-    "done": 2,
-    "inProgress": 9,
+    "score": 177.0,
+    "proj": 217.29,
+    "done": 11,
+    "inProgress": 0,
     "yet": 3,
-    "min": 406
+    "min": 180
    }
   ],
   [
    {
     "team": "Ultron",
-    "score": 110.5,
-    "proj": 199.08,
-    "done": 4,
-    "inProgress": 8,
+    "score": 176.5,
+    "proj": 215.3,
+    "done": 12,
+    "inProgress": 0,
     "yet": 2,
-    "min": 324
+    "min": 120
    },
    {
     "team": "Substation",
-    "score": 173,
-    "proj": 280.57,
-    "done": 1,
-    "inProgress": 8,
-    "yet": 5,
-    "min": 493
+    "score": 279.5,
+    "proj": 287.29,
+    "done": 9,
+    "inProgress": 5,
+    "yet": 0,
+    "min": 36
    }
   ],
   [
    {
     "team": "The Hypersecretors",
-    "score": 101.5,
-    "proj": 219.8,
-    "done": 1,
-    "inProgress": 9,
+    "score": 156.0,
+    "proj": 206.34,
+    "done": 10,
+    "inProgress": 0,
     "yet": 4,
-    "min": 460
+    "min": 240
    },
    {
     "team": "Drummond Dongers",
-    "score": 87,
-    "proj": 212.96,
-    "done": 2,
-    "inProgress": 7,
-    "yet": 5,
-    "min": 479
+    "score": 206.0,
+    "proj": 255.02,
+    "done": 9,
+    "inProgress": 2,
+    "yet": 3,
+    "min": 198
    }
   ],
   [
    {
     "team": "Morningside Muff Divers",
-    "score": 133.5,
-    "proj": 241.56,
-    "done": 2,
-    "inProgress": 8,
-    "yet": 4,
-    "min": 445
+    "score": 187.5,
+    "proj": 232.58,
+    "done": 10,
+    "inProgress": 1,
+    "yet": 3,
+    "min": 194
    },
    {
     "team": "Mrs. Doubtpfizer",
-    "score": 144,
-    "proj": 306,
-    "done": 0,
-    "inProgress": 8,
-    "yet": 6,
-    "min": 534
+    "score": 324.5,
+    "proj": 337.02,
+    "done": 8,
+    "inProgress": 6,
+    "yet": 0,
+    "min": 36
    }
   ],
   [
    {
     "team": "Towner Top Aga Bottom",
-    "score": 80,
-    "proj": 195.39,
-    "done": 0,
-    "inProgress": 10,
-    "yet": 4,
-    "min": 503
+    "score": 218.0,
+    "proj": 252.75,
+    "done": 10,
+    "inProgress": 2,
+    "yet": 2,
+    "min": 141
    },
    {
     "team": "Indian Trail Slumlords",
-    "score": 91.5,
-    "proj": 208.71,
-    "done": 0,
-    "inProgress": 9,
-    "yet": 5,
-    "min": 530
+    "score": 183.5,
+    "proj": 220.68,
+    "done": 9,
+    "inProgress": 3,
+    "yet": 2,
+    "min": 152
    }
   ],
   [
    {
     "team": "Newman Lake Sleep Paralysis Demons",
-    "score": 74,
-    "proj": 196.9,
-    "done": 0,
-    "inProgress": 9,
-    "yet": 5,
-    "min": 526
+    "score": 157.0,
+    "proj": 219.55,
+    "done": 9,
+    "inProgress": 1,
+    "yet": 4,
+    "min": 247
    },
    {
     "team": "Valley Old Goats",
-    "score": 68,
-    "proj": 208.92,
-    "done": 1,
-    "inProgress": 7,
-    "yet": 6,
-    "min": 537
+    "score": 127.0,
+    "proj": 172.25,
+    "done": 8,
+    "inProgress": 3,
+    "yet": 3,
+    "min": 215
    }
   ],
   [
    {
     "team": "Pocket Agents",
-    "score": 94,
-    "proj": 210.76,
-    "done": 1,
-    "inProgress": 10,
-    "yet": 3,
-    "min": 425
+    "score": 209.0,
+    "proj": 228.82,
+    "done": 11,
+    "inProgress": 2,
+    "yet": 1,
+    "min": 88
    },
    {
     "team": "Little Ass Boys",
-    "score": 54,
-    "proj": 206.41,
-    "done": 0,
-    "inProgress": 7,
-    "yet": 7,
-    "min": 601
+    "score": 174.5,
+    "proj": 206.91,
+    "done": 7,
+    "inProgress": 5,
+    "yet": 2,
+    "min": 153
    }
   ]
  ]
