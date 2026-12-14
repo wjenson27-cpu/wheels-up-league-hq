@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-13 5:52 AM PT",
+  "asOf": "2026-12-13 4:05 PM PT",
   "faabLeft": 0,
   "startingQB": "Kirk Cousins",
   "roster": {
@@ -48,17 +48,19 @@
   "notes": "",
   "injuryFlags": [
     "Antonio Williams — O (IR slot)",
-    "Myles Garrett — Q (IR slot)"
+    "Cameron Lewis — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
+  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Cameron Lewis — Q (reserve)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Antonio Williams — O (IR slot)",
-    "Myles Garrett — Q (IR slot)"
+    "Cameron Lewis — Q (reserve)"
   ],
   "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 5:52 AM PT"
+  "lastSynced": "2026-12-13 4:05 PM PT"
 }
