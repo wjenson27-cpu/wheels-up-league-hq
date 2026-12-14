@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-13 4:05 PM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 8,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -50,7 +50,7 @@
     "Ollie Gordon — O (IR slot)",
     "Dallas Goedert — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -59,6 +59,6 @@
     "Ollie Gordon — O (IR slot)",
     "Dallas Goedert — O (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 4:05 PM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

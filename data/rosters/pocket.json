@@ -2,7 +2,7 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-13 4:05 PM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 44,
   "startingQB": "Jared Goff",
   "roster": {
@@ -49,7 +49,7 @@
   "injuryFlags": [
     "CeeDee Lamb — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -57,6 +57,6 @@
   "flags": [
     "CeeDee Lamb — Q (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 4:05 PM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

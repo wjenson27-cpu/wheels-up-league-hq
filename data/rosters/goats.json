@@ -2,7 +2,7 @@
   "teamId": "goats",
   "teamName": "Valley Old Goats",
   "owner": "Heff",
-  "asOf": "2026-12-13 4:05 PM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 16,
   "startingQB": "Patrick Mahomes",
   "roster": {
@@ -52,7 +52,7 @@
     "Devin Lloyd — Q (active)",
     "Devin Bush — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "81bbo25imsb3ulv5",
   "lineupFlags": [
     "Patrick Mahomes — Q (active)",
@@ -66,6 +66,6 @@
     "Devin Lloyd — Q (active)",
     "Devin Bush — Q (active)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 4:05 PM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

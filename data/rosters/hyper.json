@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-13 4:05 PM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 1,
   "startingQB": "Josh Allen",
   "roster": {
@@ -26,7 +26,8 @@
     ],
     "DL": [
       "Chase Young",
-      "Micah Parsons"
+      "Micah Parsons",
+      "Nick Herbig"
     ],
     "LB": [
       "Jacob Rodriguez",
@@ -36,7 +37,6 @@
     ],
     "DB": [
       "Xavier Watts",
-      "Jaquan Brisker",
       "Antonio Johnson",
       "Nick Emmanwori"
     ],
@@ -51,7 +51,7 @@
     "Seth McGowan — O (IR slot)",
     "Brian Robinson Jr. — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -60,6 +60,6 @@
     "Seth McGowan — O (IR slot)",
     "Brian Robinson Jr. — IR (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 4:05 PM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

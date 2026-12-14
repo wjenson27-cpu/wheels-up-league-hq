@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-13 4:05 PM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -48,7 +48,7 @@
   "injuryFlags": [
     "Javonte Williams — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 4:05 PM PT (/workspace/fantrax-raw-2026-12-13-pm.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -56,6 +56,6 @@
   "flags": [
     "Javonte Williams — Q (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 4:05 PM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }
