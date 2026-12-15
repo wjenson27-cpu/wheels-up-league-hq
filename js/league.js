@@ -296,7 +296,9 @@
   /* Wins, losses, ties, and points from posted final score files only.
      teams.json standingsRank / record / pointsFor are not used. */
   function recordFromGames(teamId, weeks) {
-    const games = gamesForTeam(teamId, weeks).filter((g) => g.final && Number.isFinite(g.score) && Number.isFinite(g.oppScore));
+    /* Standings count the regular season only. Playoff and consolation weeks
+       (after Week 14) never change a record, seed, or points-for. */
+    const games = gamesForTeam(teamId, weeks).filter((g) => g.final && Number.isFinite(g.score) && Number.isFinite(g.oppScore) && !(g.week > PLAYOFF_ODDS.regularSeasonWeeks));
     let wins = 0;
     let losses = 0;
     let ties = 0;

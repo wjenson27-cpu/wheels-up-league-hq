@@ -40,6 +40,16 @@
  * (or the team id) and write the public name "Eagleridge Eddie's".
  * The apostrophe is a straight quote and stays literal in the JSON string.
  * Owner names, bids, claims, and trades are not copied.
+ *
+ * Playoff weeks (data/playoffs.json present, week after the regular season):
+ * the slate is whatever Fantrax lists for that week (schedule.json weeks,
+ * playoffs.json weeks, or the livescoring-wN.json pairs). Nothing is invented.
+ * Each matchup gets "bracket" ("playoff" | "third" | "consolation" | "other")
+ * and "round"; each side gets "seed" (number or null). The top-level "playoff"
+ * block carries the rounds, seeds (Fantrax, else final regular-season
+ * standings, else null = TBD), bracket slots, and the non-playoff list.
+ * Regular-season weeks keep the exact matchups shape they had before; only the
+ * inactive "playoff" preview block is added.
  */
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
@@ -337,13 +347,270 @@ function patchFromSides(teams, game) {
   };
 }
 
-function chooseLiveWeek(scores, schedule) {
+function chooseLiveWeek(scores, schedule, playoffCfg) {
   const weeks = (schedule && schedule.weeks) || {};
   const w = Number(scores && scores.week) || 0;
   if (w && !weekFinal(scores) && Array.isArray(scores.matchups) && scores.matchups.length) return w;
   const next = w + 1;
   if (weeks[String(next)] || weeks[next]) return next;
+  /* Playoff weeks roll even when schedule.json stops at the regular season. */
+  if (roundFor(playoffCfg, next)) return next;
   return w || 1;
+}
+
+/* ---- Playoffs ---- */
+function playoffRounds(cfg) {
+  const list = cfg && Array.isArray(cfg.rounds) ? cfg.rounds : [];
+  return list
+    .filter((r) => r && Number(r.week) > 0)
+    .map((r) => ({ week: Number(r.week), key: String(r.key || `w${r.week}`), label: String(r.label || `Week ${r.week}`), games: Number(r.games) || 0 }))
+    .sort((a, b) => a.week - b.week);
+}
+
+function roundFor(cfg, week) {
+  return playoffRounds(cfg).find((r) => r.week === Number(week)) || null;
+}
+
+function regularWeeks(cfg) {
+  return Number(cfg && cfg.format && cfg.format.regularSeasonWeeks) || 14;
+}
+
+function playoffTeamCount(cfg) {
+  return Number(cfg && cfg.format && cfg.format.teams) || 8;
+}
+
+function pairKey(a, b) {
+  return [a, b].sort().join("|");
+}
+
+/* Every pairing Fantrax published for a playoff week, from any synced file. */
+function publishedPairs(week, teams, schedule, cfg, live) {
+  const out = [];
+  const seen = new Set();
+  const add = (labelA, labelB, tag, source) => {
+    const a = resolveId(labelA, teams);
+    const b = resolveId(labelB, teams);
+    /* A published pairing that does not resolve is never dropped silently. */
+    if (!a || !b) {
+      throw new Error(`Week ${week} pairing in ${source} does not resolve to two clubs: "${labelA}" vs "${labelB}". Fix the name; refusing to drop the game.`);
+    }
+    if (a === b) {
+      throw new Error(`Week ${week} pairing in ${source} lists the same club twice: "${labelA}" vs "${labelB}".`);
+    }
+    const key = pairKey(a, b);
+    if (seen.has(key)) {
+      if (tag) {
+        const hit = out.find((p) => p.key === key);
+        if (hit && !hit.tag) hit.tag = tag;
+      }
+      return;
+    }
+    seen.add(key);
+    out.push({ key, a, b, tag: tag || "", source });
+  };
+  for (const pair of pairsFor(schedule, week)) {
+    if (Array.isArray(pair) && pair.length >= 2) add(pair[0], pair[1], "", "data/schedule.json");
+  }
+  const cfgWeek = (cfg && cfg.weeks && (cfg.weeks[String(week)] || cfg.weeks[week])) || [];
+  for (const row of Array.isArray(cfgWeek) ? cfgWeek : []) {
+    const pair = Array.isArray(row) ? row : row && row.teams;
+    if (Array.isArray(pair) && pair.length >= 2) add(pair[0], pair[1], normTag(row && row.bracket), "data/playoffs.json");
+  }
+  if (live && (!live.week || Number(live.week) === Number(week))) {
+    for (const pair of Array.isArray(live.matchups) ? live.matchups : []) {
+      if (Array.isArray(pair) && pair.length >= 2) add(pair[0] && pair[0].team, pair[1] && pair[1].team, "", `data/livescoring-w${week}.json`);
+      else throw new Error(`Week ${week} livescoring row is not a two-club pair: ${JSON.stringify(pair)}`);
+    }
+  }
+  const seenTeams = new Set();
+  for (const p of out) {
+    for (const id of [p.a, p.b]) {
+      if (seenTeams.has(id)) throw new Error(`Week ${week}: ${id} is listed in two published pairings.`);
+      seenTeams.add(id);
+    }
+  }
+  return out;
+}
+
+function normTag(value) {
+  const v = String(value || "").toLowerCase();
+  if (!v) return "";
+  if (/3rd|third/.test(v)) return "third";
+  if (/consol|toilet|loser/.test(v)) return "consolation";
+  if (/playoff|champ|final|semi|quarter|winner/.test(v)) return "playoff";
+  return "other";
+}
+
+/* Seeds: Fantrax list in playoffs.json, else final regular-season standings
+   (wins, losses, ties, PF — the site table order), else null (TBD). */
+function seedTable(cfg, teams, finalWeeks) {
+  const n = playoffTeamCount(cfg);
+  const listed = cfg && Array.isArray(cfg.seeds) ? cfg.seeds : [];
+  if (listed.length) {
+    const ids = listed.map((label) => resolveId(label, teams));
+    if (ids.every(Boolean) && new Set(ids).size === ids.length) {
+      return { source: "fantrax", order: ids };
+    }
+  }
+  const reg = regularWeeks(cfg);
+  const byWeek = new Map(finalWeeks.map((w) => [Number(w.week), w]));
+  for (let w = 1; w <= reg; w += 1) {
+    if (!byWeek.has(w)) return { source: null, order: [] };
+  }
+  const table = Object.fromEntries(teams.map((t) => [t.id, { id: t.id, wins: 0, losses: 0, ties: 0, pf: 0, played: 0 }]));
+  for (let w = 1; w <= reg; w += 1) {
+    for (const m of byWeek.get(w).matchups || []) {
+      const home = resolveId(m.home, teams);
+      const away = resolveId(m.away, teams);
+      const hs = Number(m.homeScore);
+      const as = Number(m.awayScore);
+      if (!home || !away || !Number.isFinite(hs) || !Number.isFinite(as)) continue;
+      table[home].played += 1;
+      table[away].played += 1;
+      table[home].pf += hs;
+      table[away].pf += as;
+      if (hs > as) { table[home].wins += 1; table[away].losses += 1; }
+      else if (as > hs) { table[away].wins += 1; table[home].losses += 1; }
+      else { table[home].ties += 1; table[away].ties += 1; }
+    }
+  }
+  const rows = Object.values(table);
+  if (rows.length < n || rows.some((r) => r.played !== reg)) return { source: null, order: [] };
+  rows.sort((a, b) => b.wins - a.wins || a.losses - b.losses || b.ties - a.ties || b.pf - a.pf);
+  /* A dead tie on record and PF is not broken here. Fantrax decides; show TBD. */
+  for (let i = 1; i < rows.length; i += 1) {
+    const a = rows[i - 1];
+    const b = rows[i];
+    if (i <= n && a.wins === b.wins && a.losses === b.losses && a.ties === b.ties && Math.abs(a.pf - b.pf) < 1e-9) {
+      return { source: null, order: [] };
+    }
+  }
+  return { source: "standings", order: rows.map((r) => r.id) };
+}
+
+function seedOf(seeds, id) {
+  const i = seeds.order.indexOf(id);
+  return i >= 0 ? i + 1 : null;
+}
+
+async function loadWeekScores(week, season, scores) {
+  if (Number(scores && scores.week) === week) return scores;
+  try {
+    return await readJson(`data/scores-w${week}-${season}.json`);
+  } catch {
+    return null;
+  }
+}
+
+function tbdSide() {
+  return { teamId: null, name: "TBD", seed: null, score: null, win: false };
+}
+
+function slotSide(team, seeds, score, win) {
+  return { teamId: team.id, name: publicName(team), seed: seedOf(seeds, team.id), score: score == null ? null : score, win: Boolean(win) };
+}
+
+/* Classify one pairing for a playoff round. */
+function classify(pair, ctx) {
+  if (pair.tag) return pair.tag;
+  const { seeds, alive, lastLosers, round, isFinal, total } = ctx;
+  if (seeds.order.length) {
+    if (alive.has(pair.a) && alive.has(pair.b)) return "playoff";
+    if (isFinal && lastLosers.has(pair.a) && lastLosers.has(pair.b)) return "third";
+    return "consolation";
+  }
+  /* Seeds unknown: Fantrax listing no more games than the round holds means
+     the listed games are the playoff games (Week 15 shows 4 of 4). */
+  if (total <= round.games) return "playoff";
+  return "other";
+}
+
+async function buildPlayoff({ cfg, week, teams, byId, seeds, scores, currentPairs, matchups, season }) {
+  const rounds = playoffRounds(cfg);
+  const n = playoffTeamCount(cfg);
+  const current = roundFor(cfg, week);
+  const alive = new Set(seeds.order.slice(0, n));
+  const eliminated = new Set();
+  let lastLosers = new Set();
+  const outRounds = [];
+  for (const round of rounds) {
+    const isFinal = round === rounds[rounds.length - 1];
+    const slots = [];
+    if (round.week < week) {
+      const data = await loadWeekScores(round.week, season, scores);
+      const rows = data && weekFinal(data) ? data.matchups || [] : [];
+      const pairs = rows.map((m) => ({
+        key: "",
+        a: resolveId(m.away, teams),
+        b: resolveId(m.home, teams),
+        sa: numOrNull(m.awayScore),
+        sb: numOrNull(m.homeScore),
+        tag: normTag(m.round === "playoff" ? "playoff" : m.bracket || m.round)
+      })).filter((p) => p.a && p.b);
+      const losers = new Set();
+      for (const p of pairs) {
+        const kind = classify(p, { seeds, alive, lastLosers, round, isFinal, total: pairs.length });
+        if (kind !== "playoff" && kind !== "third") continue;
+        const winA = p.sa != null && p.sb != null && p.sa > p.sb;
+        const winB = p.sa != null && p.sb != null && p.sb > p.sa;
+        slots.push({ id: `w${round.week}-${p.a}-${p.b}`, kind, status: "final", sideA: slotSide(byId[p.a], seeds, p.sa, winA), sideB: slotSide(byId[p.b], seeds, p.sb, winB) });
+        if (kind === "playoff") {
+          if (winA) losers.add(p.b);
+          if (winB) losers.add(p.a);
+        }
+      }
+      for (const id of losers) { alive.delete(id); eliminated.add(id); }
+      lastLosers = losers;
+    } else if (round.week === week) {
+      for (const game of matchups) {
+        if (game.bracket !== "playoff" && game.bracket !== "third") continue;
+        const winA = game.status === "final" && game.sideA.score != null && game.sideB.score != null && game.sideA.score > game.sideB.score;
+        const winB = game.status === "final" && game.sideA.score != null && game.sideB.score != null && game.sideB.score > game.sideA.score;
+        slots.push({
+          id: game.id,
+          kind: game.bracket,
+          status: game.status,
+          sideA: slotSide(byId[game.sideA.teamId], seeds, game.sideA.score, winA),
+          sideB: slotSide(byId[game.sideB.teamId], seeds, game.sideB.score, winB)
+        });
+      }
+    }
+    const filled = slots.filter((s) => s.kind === "playoff").length;
+    for (let i = filled; i < round.games; i += 1) {
+      slots.splice(i, 0, { id: `w${round.week}-tbd-${i + 1}`, kind: "playoff", status: "tbd", sideA: tbdSide(), sideB: tbdSide() });
+    }
+    outRounds.push({ week: round.week, key: round.key, label: round.label, games: round.games, windowLabel: windowLabel(addDays(WEEK1_THURSDAY, (round.week - 1) * 7), addDays(WEEK1_THURSDAY, (round.week - 1) * 7 + 6)), slots });
+  }
+
+  const inGame = new Set(matchups.flatMap((m) => [m.sideA.teamId, m.sideB.teamId]));
+  const nonGames = matchups.filter((m) => m.bracket && m.bracket !== "playoff" && m.bracket !== "third").map((m) => m.id);
+  const listedTeams = [];
+  const known = current && (matchups.length > 0 || seeds.order.length > 0);
+  if (current && known) {
+    for (const t of teams) {
+      if (inGame.has(t.id)) continue;
+      const seed = seedOf(seeds, t.id);
+      if (matchups.length === 0 && seed != null && seed <= n && !eliminated.has(t.id)) continue;
+      const status = eliminated.has(t.id) ? "eliminated" : seed != null && seed > n ? "out" : "idle";
+      listedTeams.push({ teamId: t.id, name: publicName(t), seed, status });
+    }
+    listedTeams.sort((a, b) => (a.seed || 99) - (b.seed || 99) || a.name.localeCompare(b.name));
+  }
+  const bracketGames = matchups.filter((m) => m.bracket === "playoff" || m.bracket === "third").length;
+  return {
+    active: Boolean(current),
+    teams: n,
+    byes: Number(cfg && cfg.format && cfg.format.byes) || 0,
+    formatConfirmed: Boolean(cfg && cfg.format && cfg.format.confirmed),
+    regularSeasonWeeks: regularWeeks(cfg),
+    round: current ? { week: current.week, key: current.key, label: current.label, games: current.games } : null,
+    published: Boolean(current) && currentPairs.length > 0,
+    seedsSource: seeds.source,
+    seeds: seeds.order.slice(0, n).map((id, i) => ({ seed: i + 1, teamId: id, name: publicName(byId[id]) })),
+    rounds: outRounds,
+    nonPlayoff: { games: nonGames, teams: listedTeams },
+    expectedMatchups: current ? bracketGames + nonGames.length : null
+  };
 }
 
 function pairsFor(schedule, week) {
@@ -526,16 +793,36 @@ export async function buildMatchups(options = {}) {
   const teamsFile = await readJson("data/teams.json");
   const teams = (teamsFile.teams || []).filter((t) => t && t.id);
   const byId = Object.fromEntries(teams.map((t) => [t.id, t]));
-  const week = chooseLiveWeek(scores, schedule);
+  let playoffCfg = null;
+  try {
+    playoffCfg = await readJson("data/playoffs.json");
+  } catch {
+    playoffCfg = null;
+  }
+  const week = chooseLiveWeek(scores, schedule, playoffCfg);
   const start = addDays(WEEK1_THURSDAY, (week - 1) * 7);
   const end = addDays(start, 6);
-  const pairs = pairsFor(schedule, week);
+  const playoffRound = roundFor(playoffCfg, week);
+  let earlyLive = null;
+  if (playoffRound) {
+    try {
+      earlyLive = await readJson(`data/livescoring-w${week}.json`);
+    } catch {
+      earlyLive = null;
+    }
+  }
+  const published = playoffRound ? publishedPairs(week, teams, schedule, playoffCfg, earlyLive) : [];
+  const pairs = playoffRound ? published.map((p) => [p.a, p.b]) : pairsFor(schedule, week);
+  if (playoffRound) sources.push("data/playoffs.json");
   const matchups = [];
   pairs.forEach((pair, i) => {
     if (!Array.isArray(pair) || pair.length < 2) return;
     const a = byId[resolveId(pair[0], teams)];
     const b = byId[resolveId(pair[1], teams)];
-    if (!a || !b) return;
+    if (!a || !b) {
+      if (playoffRound) throw new Error(`Week ${week} pairing does not resolve: ${JSON.stringify(pair)}`);
+      return;
+    }
     matchups.push({
       id: `w${week}-${a.id}-${b.id}`,
       featured: false,
@@ -549,7 +836,8 @@ export async function buildMatchups(options = {}) {
   });
 
   const finalWeeks = await loadFinalWeeks(scores);
-  const records = recordsFrom(finalWeeks, teams);
+  const regFinalWeeks = playoffCfg ? finalWeeks.filter((w) => Number(w.week) <= regularWeeks(playoffCfg)) : finalWeeks;
+  const records = recordsFrom(regFinalWeeks, teams);
   for (const game of matchups) {
     game.sideA.record = recordLabel(records[game.sideA.teamId]);
     game.sideB.record = recordLabel(records[game.sideB.teamId]);
@@ -650,6 +938,50 @@ export async function buildMatchups(options = {}) {
   }
   matchups.sort((a, b) => Number(b.featured) - Number(a.featured));
 
+  let playoff = null;
+  if (playoffCfg && playoffRounds(playoffCfg).length) {
+    const seeds = seedTable(playoffCfg, teams, regFinalWeeks);
+    if (playoffRound) {
+      const n = playoffTeamCount(playoffCfg);
+      /* Teams knocked out in earlier rounds, from posted finals. */
+      const preview = await buildPlayoff({ cfg: playoffCfg, week, teams, byId, seeds, scores, currentPairs: published, matchups: [], season: Number((scores && scores.season) || 2026) });
+      const alive = new Set(seeds.order.slice(0, n));
+      const lastLosers = new Set();
+      const rounds = playoffRounds(playoffCfg);
+      const prior = preview.rounds.filter((r) => r.week < week);
+      for (const r of prior) {
+        lastLosers.clear();
+        for (const slot of r.slots) {
+          if (slot.kind !== "playoff" || slot.status !== "final") continue;
+          const loser = slot.sideA.win ? slot.sideB.teamId : slot.sideB.win ? slot.sideA.teamId : null;
+          if (loser) { alive.delete(loser); lastLosers.add(loser); }
+        }
+      }
+      const isFinal = rounds[rounds.length - 1].week === week;
+      for (const game of matchups) {
+        const pair = published.find((p) => p.key === pairKey(game.sideA.teamId, game.sideB.teamId)) || { a: game.sideA.teamId, b: game.sideB.teamId, tag: "" };
+        game.bracket = classify(pair, { seeds, alive, lastLosers, round: playoffRound, isFinal, total: matchups.length });
+        game.round = playoffRound.key;
+        game.sideA.seed = seedOf(seeds, game.sideA.teamId);
+        game.sideB.seed = seedOf(seeds, game.sideB.teamId);
+      }
+      const rank = { playoff: 0, third: 1, consolation: 2, other: 3 };
+      matchups.sort((a, b) => rank[a.bracket] - rank[b.bracket]);
+      const inBracket = (g) => g.bracket === "playoff" || g.bracket === "third";
+      const hasEddies = (g) => [g.sideA.teamId, g.sideB.teamId].includes("eddies");
+      const bracketGames = matchups.filter(inBracket);
+      let featuredGame = bracketGames.find(hasEddies) || null;
+      if (!featuredGame && seeds.order.length && bracketGames.length) {
+        const best = (g) => Math.min(g.sideA.seed || 99, g.sideB.seed || 99);
+        featuredGame = [...bracketGames].sort((a, b) => best(a) - best(b))[0];
+      }
+      if (!featuredGame && bracketGames.length) featuredGame = bracketGames[0];
+      for (const g of matchups) g.featured = g === featuredGame;
+      matchups.sort((a, b) => Number(b.featured) - Number(a.featured));
+    }
+    playoff = await buildPlayoff({ cfg: playoffCfg, week, teams, byId, seeds, scores, currentPairs: published, matchups, season: Number((scores && scores.season) || 2026) });
+  }
+
   const statuses = matchups.map((m) => m.status);
   let status = "scheduled";
   if (statuses.length && statuses.every((s) => s === "final")) status = "final";
@@ -677,6 +1009,7 @@ export async function buildMatchups(options = {}) {
     sources,
     matchups
   };
+  if (playoff) out.playoff = playoff;
 
   const owners = teams.map((t) => t.owner).filter(Boolean);
   const blob = JSON.stringify(out);

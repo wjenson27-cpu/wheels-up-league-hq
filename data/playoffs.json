@@ -1,0 +1,37 @@
+{
+  "updated": "2026-12-13",
+  "season": 2026,
+  "source": "Format read from data/history.json and data/h2h-history.json (2024-2025 Fantrax seasons): 8-team playoffs, no byes, one-week rounds in Weeks 15-17. Not yet confirmed for 2026. Pairings, seeds, and scores come from Fantrax through the sync; nothing here is a result.",
+  "format": {
+    "teams": 8,
+    "byes": 0,
+    "regularSeasonWeeks": 14,
+    "confirmed": false
+  },
+  "rounds": [
+    {
+      "week": 15,
+      "key": "r1",
+      "label": "Quarterfinals",
+      "games": 4
+    },
+    {
+      "week": 16,
+      "key": "r2",
+      "label": "Semifinals",
+      "games": 2
+    },
+    {
+      "week": 17,
+      "key": "final",
+      "label": "Championship",
+      "games": 1
+    }
+  ],
+  "seeds": [],
+  "weeks": {},
+  "notes": [
+    "seeds: optional Fantrax playoff seeds, 1-seed first, as club names or team ids. Empty = use final Week 1-14 standings once all 14 weeks are posted; before that the site shows TBD.",
+    "weeks: optional Fantrax pairings per playoff week, e.g. \"15\": [{ \"teams\": [\"Ultron\", \"Substation\"], \"bracket\": \"playoff\" }]. bracket is playoff, third, or consolation. Pairings in data/schedule.json weeks or data/livescoring-wN.json are read too."
+  ]
+}

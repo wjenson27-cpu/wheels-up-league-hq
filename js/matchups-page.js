@@ -190,15 +190,45 @@ function render(data) {
   const dataAsOf = document.getElementById("dataAsOf");
   if (dataAsOf) dataAsOf.textContent = `Data as of ${stamp}.`;
   const formula = (data.formula && data.formula.text) || FORMULA.text;
-  const cards = games.map((game, index) => card(game, { week, index })).join("");
   const head = window.WUC && WUC.board ? WUC.board.gameHead() : "";
+  const playoff = data.playoff && data.playoff.active === true ? data.playoff : null;
   board.removeAttribute("aria-busy");
-  board.innerHTML = `<div class="dep-match-board">${head}${cards}</div>
+  if (playoff && eyebrow && playoff.round) eyebrow.textContent = `Week ${week} · ${windowLabel} · ${playoff.round.label}`;
+  const slate = playoff ? playoffSlate(games, playoff, week, head) : `<div class="dep-match-board">${head}${games.map((game, index) => card(game, { week, index })).join("")}</div>`;
+  board.innerHTML = `${slate}
     <section class="card live-formula" id="formulaCard">
       <h2>How the win chance is calculated</h2>
       <p id="formulaText">${esc(formula)}</p>
       <p class="live-formula-meta">Model ${esc((data.formula && data.formula.id) || FORMULA.id)}. ${FORMULA.playerSd} points per starter still out. ${FORMULA.unknownTeamSd}-point stand-in when the headcount is missing. Nearest ${FORMULA.roundTo}%.</p>
     </section>`;
+}
+
+/* Playoff weeks: bracket, then the bracket games, then the non-playoff teams.
+   Every matchup in the file is still one card. */
+function playoffSlate(games, playoff, week, head) {
+  const bracketApi = window.WUC_BRACKET;
+  const inBracket = (g) => g.bracket === "playoff" || g.bracket === "third";
+  const top = games.filter(inBracket);
+  const rest = games.filter((g) => !inBracket(g));
+  let index = 0;
+  const cards = (list) => list.map((game) => card(game, { week, index: index++ })).join("");
+  const roundLabel = playoff.round ? playoff.round.label : "Playoffs";
+  const bracket = bracketApi ? bracketApi.render(playoff, { heading: "Playoff bracket" }) : "";
+  const topHtml = top.length
+    ? `<div class="dep-match-board">${head}${cards(top)}</div>`
+    : `<p class="pb-empty">Fantrax has not posted Week ${esc(week)} pairings yet.</p>`;
+  const teamList = bracketApi ? bracketApi.teamList(playoff) : "";
+  const restHtml = rest.length ? `<div class="dep-match-board">${head}${cards(rest)}</div>` : "";
+  const nonPlayoff = restHtml || teamList
+    ? `<section class="pb-nonplayoff" id="nonPlayoff">
+        <header class="pb-section-head"><h2>Non-playoff teams</h2><p>Week ${esc(week)} games and teams outside the playoff bracket.</p></header>
+        ${restHtml}${teamList}
+      </section>`
+    : "";
+  return `${bracket}
+    <header class="pb-section-head"><h2>Playoff games · ${esc(roundLabel)}</h2></header>
+    ${topHtml}
+    ${nonPlayoff}`;
 }
 
 let scheduleWeeks = null;

@@ -1,0 +1,75 @@
+{
+  "updated": "2026-12-15",
+  "asOf": "2026-12-15",
+  "week": 14,
+  "season": 2026,
+  "weekStatus": "final",
+  "complete": true,
+  "source": "SIMULATED fixture for scripts/check-playoff-fixture.mjs",
+  "note": "SIMULATED. Not Fantrax data. Never copy into data/.",
+  "matchups": [
+    {
+      "home": "Saltese Slamm",
+      "away": "Eagleridge Eddie's",
+      "homeScore": 197.0,
+      "awayScore": 199,
+      "winner": "Eagleridge Eddie's",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Substation",
+      "away": "Ultron",
+      "homeScore": 250.5,
+      "awayScore": 270,
+      "winner": "Ultron",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Drummond Dongers",
+      "away": "The Hypersecretors",
+      "homeScore": 193.0,
+      "awayScore": 221,
+      "winner": "The Hypersecretors",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Mrs. Doubtpfizer",
+      "away": "Morningside Muff Divers",
+      "homeScore": 246.5,
+      "awayScore": 172,
+      "winner": "Mrs. Doubtpfizer",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Indian Trail Slumlords",
+      "away": "Towner Top Aga Bottom",
+      "homeScore": 189.0,
+      "awayScore": 243,
+      "winner": "Towner Top Aga Bottom",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Valley Old Goats",
+      "away": "Newman Lake Sleep Paralysis Demons",
+      "homeScore": 242.5,
+      "awayScore": 194,
+      "winner": "Valley Old Goats",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    },
+    {
+      "home": "Little Ass Boys",
+      "away": "Pocket Agents",
+      "homeScore": 185.0,
+      "awayScore": 265,
+      "winner": "Pocket Agents",
+      "status": "final",
+      "notes": "SIMULATED fixture, not a real result"
+    }
+  ]
+}

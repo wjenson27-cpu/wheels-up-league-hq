@@ -1,0 +1,149 @@
+{
+  "week": 15,
+  "season": 2026,
+  "asOf": "2026-12-17 10:00 AM PT",
+  "source": "SIMULATED fixture",
+  "note": "SIMULATED. Owner's club plays a consolation game outside the bracket, so featured = top-seed bracket game. Not real data; never copy into data/.",
+  "matchups": [
+    [
+      {
+        "team": "Little Ass Boys",
+        "score": 0,
+        "proj": 200,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Ultron",
+        "score": 0,
+        "proj": 195,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Pocket Agents",
+        "score": 0,
+        "proj": 207,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Towner Top Aga Bottom",
+        "score": 0,
+        "proj": 200,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Mrs. Doubtpfizer",
+        "score": 0,
+        "proj": 214,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "The Hypersecretors",
+        "score": 0,
+        "proj": 205,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Valley Old Goats",
+        "score": 0,
+        "proj": 221,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Newman Lake Sleep Paralysis Demons",
+        "score": 0,
+        "proj": 210,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Eagle Ridge Eddies",
+        "score": 0,
+        "proj": 228,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Substation",
+        "score": 0,
+        "proj": 215,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Saltese Slamm",
+        "score": 0,
+        "proj": 235,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Indian Trail Slumlords",
+        "score": 0,
+        "proj": 220,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ],
+    [
+      {
+        "team": "Drummond Dongers",
+        "score": 0,
+        "proj": 242,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      },
+      {
+        "team": "Morningside Muff Divers",
+        "score": 0,
+        "proj": 225,
+        "done": 0,
+        "inProgress": 0,
+        "yet": 10,
+        "min": 600
+      }
+    ]
+  ]
+}

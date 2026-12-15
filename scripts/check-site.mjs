@@ -38,7 +38,8 @@ const PAGES = [
   ["history.html", "/history.html"],
   ["archives.html", "/archives.html"],
   ["podcast.html", "/podcast.html"],
-  ["scoring.html", "/scoring.html"]
+  ["scoring.html", "/scoring.html"],
+  ["schedule.html", "/schedule.html"]
 ];
 
 const VIEWPORTS = [
@@ -205,8 +206,25 @@ async function checkMatchupsLive() {
   }
   if (formula.text !== FORMULA.text) fail(`${rel} formula text does not match js/live-prob.js`);
   const games = data.matchups;
-  if (!Array.isArray(games) || games.length !== 7) fail(`${rel} has ${games && games.length} matchups, expected 7`);
-  else {
+  /* Regular season: 7 games. Playoff weeks: the count comes from the bracket. */
+  let playoffCfg = null;
+  try {
+    playoffCfg = JSON.parse(await readFile(join(root, "data/playoffs.json"), "utf8"));
+  } catch {
+    playoffCfg = null;
+  }
+  const regWeeks = Number(playoffCfg && playoffCfg.format && playoffCfg.format.regularSeasonWeeks) || 14;
+  const playoffWeek = Boolean(playoffCfg) && expectedWeek > regWeeks;
+  let expectedCount = 7;
+  if (playoffWeek) {
+    expectedCount = await checkPlayoffBlock(rel, data, playoffCfg, expectedWeek);
+  } else if (data.playoff && data.playoff.active === true) {
+    fail(`${rel} marks regular-season Week ${data.week} as a playoff week`);
+  }
+  if (data.playoff) checkBracketShape(rel, data.playoff);
+  if (!Array.isArray(games) || expectedCount == null || games.length !== expectedCount) {
+    fail(`${rel} has ${games && games.length} matchups, expected ${expectedCount}${playoffWeek ? " (from the bracket)" : ""}`);
+  } else {
     const first = games[0];
     const ids = first && [first.sideA && first.sideA.teamId, first.sideB && first.sideB.teamId];
     if (expectedWeek === 8) {
@@ -220,7 +238,8 @@ async function checkMatchupsLive() {
     }
     const ttab = JSON.stringify(games).match(/"teamId":"ttab"[^}]*"name":"([^"]*)"/);
     const ttabSide = games.flatMap((g) => [g.sideA, g.sideB]).find((s) => s && s.teamId === "ttab");
-    if (!ttabSide || ttabSide.name !== "TTAB") fail(`${rel} TTAB public name is ${ttabSide && ttabSide.name}`);
+    /* A playoff week may not list TTAB at all. When it does, the short name still applies. */
+    if ((!playoffWeek || ttabSide) && (!ttabSide || ttabSide.name !== "TTAB")) fail(`${rel} TTAB public name is ${ttabSide && ttabSide.name}`);
     if (ttab && ttab[1] !== "TTAB") fail(`${rel} TTAB name mismatch`);
     if (expectedWeek === 8) {
       if (data.asOf !== "2026-10-30 9:17 AM PT") fail(`${rel} asOf is "${data.asOf}", expected 2026-10-30 9:17 AM PT`);
@@ -301,6 +320,128 @@ async function checkMatchupsLive() {
     fail("matchups page no longer labels an unset lineup");
   }
   console.log("Live matchups JSON ok");
+}
+
+/* Playoff block. Returns the matchup count the bracket says this week has, or null. */
+async function checkPlayoffBlock(rel, data, cfg, week) {
+  const p = data.playoff;
+  const rounds = (cfg && Array.isArray(cfg.rounds) ? cfg.rounds : []).map((r) => ({ week: Number(r.week), key: String(r.key || ""), games: Number(r.games) || 0 }));
+  const round = rounds.find((r) => r.week === week);
+  if (!round) {
+    fail(`${rel} Week ${week} is past the regular season but data/playoffs.json has no round for it`);
+    return null;
+  }
+  if (!p || p.active !== true) {
+    fail(`${rel} Week ${week} is a playoff week but the file has no active playoff block`);
+    return null;
+  }
+  if (!p.round || Number(p.round.week) !== week) fail(`${rel} playoff round week is ${p.round && p.round.week}, expected ${week}`);
+  const games = Array.isArray(data.matchups) ? data.matchups : [];
+  const current = (p.rounds || []).find((r) => Number(r.week) === week);
+  if (!current) {
+    fail(`${rel} bracket has no Week ${week} round`);
+    return null;
+  }
+  const realSlots = (current.slots || []).filter((s) => s && s.sideA && s.sideB && s.sideA.teamId && s.sideB.teamId);
+  const isFinal = rounds.length && rounds[rounds.length - 1].week === week;
+  const capacity = round.games + (isFinal ? 1 : 0);
+  if (realSlots.length > capacity) fail(`${rel} Week ${week} bracket has ${realSlots.length} games; the round holds ${capacity}`);
+  const bracketGames = games.filter((g) => g && (g.bracket === "playoff" || g.bracket === "third"));
+  const otherGames = games.filter((g) => g && !(g.bracket === "playoff" || g.bracket === "third"));
+  /* Independent of the built file: count the pairings Fantrax published for
+     this week in the synced source files, without resolving team names. */
+  const sourceCounts = [];
+  const countRows = (rows) => (Array.isArray(rows) ? rows.filter((r) => r != null).length : 0);
+  try {
+    const sch = JSON.parse(await readFile(join(root, "data/schedule.json"), "utf8"));
+    const rows = sch && sch.weeks && (sch.weeks[String(week)] || sch.weeks[week]);
+    if (rows) sourceCounts.push(["data/schedule.json", countRows(rows)]);
+  } catch {}
+  const cfgRows = cfg && cfg.weeks && (cfg.weeks[String(week)] || cfg.weeks[week]);
+  if (cfgRows) sourceCounts.push(["data/playoffs.json weeks", countRows(cfgRows)]);
+  try {
+    const ls = JSON.parse(await readFile(join(root, `data/livescoring-w${week}.json`), "utf8"));
+    if (ls && (!ls.week || Number(ls.week) === week)) sourceCounts.push([`data/livescoring-w${week}.json`, countRows(ls.matchups)]);
+  } catch {}
+  const listed = sourceCounts.length ? Math.max(...sourceCounts.map((s) => s[1])) : 0;
+  const where = sourceCounts.map((s) => `${s[0]} ${s[1]}`).join(", ") || "no source lists pairings";
+  if (games.length !== listed) {
+    fail(`${rel} has ${games.length} playoff-week matchups but the published sources list ${listed} (${where}); a pairing was dropped or invented`);
+  }
+  if (listed > 0) {
+    /* The bracket must hold the round's games once pairings are published.
+       The final round may add a 3rd-place game. With seeds unknown and extra
+       games listed, every game can be tagged "other". */
+    if (bracketGames.length > capacity) {
+      fail(`${rel} Week ${week} has ${bracketGames.length} bracket games; data/playoffs.json round holds ${round.games}${isFinal ? " (+1 for 3rd place)" : ""}`);
+    }
+    /* A bracket short of the round's games is reported, not failed: a club can
+       be reseeded or a game can be a crossover. The source count above is the
+       hard check for dropped games. */
+    if (listed >= round.games && bracketGames.length < round.games) {
+      console.log(`NOTE ${rel} Week ${week} has ${bracketGames.length} bracket games; data/playoffs.json round holds ${round.games}`);
+    }
+  } else if (bracketGames.length) {
+    fail(`${rel} Week ${week} shows bracket games but no source lists pairings`);
+  }
+  if (realSlots.length !== bracketGames.length) fail(`${rel} bracket shows ${realSlots.length} games but ${bracketGames.length} matchups are tagged playoff`);
+  const gameIds = new Set(bracketGames.map((g) => g.id));
+  for (const slot of realSlots) {
+    if (!gameIds.has(slot.id)) fail(`${rel} bracket slot ${slot.id} has no matching matchup`);
+  }
+  const np = (p.nonPlayoff && Array.isArray(p.nonPlayoff.games)) ? p.nonPlayoff.games : [];
+  const otherIds = otherGames.map((g) => g.id).sort().join(",");
+  if ([...np].sort().join(",") !== otherIds) fail(`${rel} non-playoff list ${np.join(",")} does not match the untagged matchups ${otherIds}`);
+  for (const g of games) {
+    if (!g || !["playoff", "third", "consolation", "other"].includes(g.bracket)) fail(`${rel} playoff-week matchup ${g && g.id} has bracket "${g && g.bracket}"`);
+  }
+  const seen = new Set();
+  for (const g of games) {
+    for (const side of [g && g.sideA, g && g.sideB]) {
+      const id = side && side.teamId;
+      if (!id) continue;
+      if (seen.has(id)) fail(`${rel} ${id} is in two matchups`);
+      seen.add(id);
+    }
+  }
+  for (const t of (p.nonPlayoff && p.nonPlayoff.teams) || []) {
+    if (t && seen.has(t.teamId)) fail(`${rel} ${t.teamId} is listed without a game but has one`);
+  }
+  if (games.length > 7) fail(`${rel} playoff week lists ${games.length} matchups (max 7)`);
+  const expected = realSlots.length + np.length;
+  if (p.expectedMatchups !== expected) fail(`${rel} expectedMatchups is ${p.expectedMatchups}, bracket says ${expected}`);
+  if (p.published === false && games.length) fail(`${rel} says Week ${week} is not published but lists games`);
+  if (p.published !== (listed > 0)) fail(`${rel} playoff.published is ${p.published} but the published sources list ${listed}`);
+  /* Featured: the owner's club's bracket game if in the bracket, else the top-seed bracket game. */
+  if (bracketGames.length) {
+    const feat = games.find((g) => g && g.featured);
+    if (!feat || !(feat.bracket === "playoff" || feat.bracket === "third")) fail(`${rel} playoff week featured game is not a bracket game`);
+    else {
+      const eddies = bracketGames.find((g) => [g.sideA && g.sideA.teamId, g.sideB && g.sideB.teamId].includes("eddies"));
+      if (eddies && feat !== eddies) fail(`${rel} featured game is not the owner's club's bracket game`);
+    }
+  }
+  return listed;
+}
+
+/* Bracket structure: seeds unique, TBD sides carry no team or score. Never invented. */
+function checkBracketShape(rel, p) {
+  const seeds = Array.isArray(p.seeds) ? p.seeds : [];
+  const nums = seeds.map((s) => s && s.seed);
+  if (new Set(nums).size !== nums.length) fail(`${rel} playoff seeds repeat`);
+  if (seeds.length && !["fantrax", "standings"].includes(p.seedsSource)) fail(`${rel} seeds have no source`);
+  if (!seeds.length && p.seedsSource) fail(`${rel} seed source ${p.seedsSource} with no seeds`);
+  for (const r of p.rounds || []) {
+    for (const s of r.slots || []) {
+      for (const side of [s && s.sideA, s && s.sideB]) {
+        if (!side) { fail(`${rel} bracket slot ${s && s.id} is missing a side`); continue; }
+        if (!side.teamId && (side.score != null || side.name !== "TBD")) fail(`${rel} bracket slot ${s.id} has an unnamed side with data`);
+        if (side.seed != null && !seeds.some((x) => x.seed === side.seed && x.teamId === side.teamId) && !(Number(side.seed) > seeds.length)) {
+          fail(`${rel} bracket slot ${s.id} seed ${side.seed} does not match the seed list`);
+        }
+      }
+    }
+  }
 }
 
 /* Parlay row rule: one owner name "Bill" on id "bill".
@@ -1183,6 +1324,29 @@ async function checkPages() {
             }
             if (!/normal approximation/.test(info.formula) || !/nearest 5%/.test(info.formula)) errors.push("formula is not on the page");
             if (info.overflow > 1) errors.push(`page overflows by ${info.overflow}px`);
+            if (live.playoff && live.playoff.active === true) {
+              const slotsInFile = (live.playoff.rounds || []).reduce((n, r) => n + ((r.slots || []).length), 0);
+              const pb = await page.evaluate(() => ({
+                bracket: Boolean(document.getElementById("bracket")),
+                slots: document.querySelectorAll("[data-bracket-slot]").length,
+                np: Boolean(document.getElementById("nonPlayoff")),
+                wide: [...document.querySelectorAll(".pb-slot")].some((el) => el.scrollWidth > el.clientWidth + 1)
+              }));
+              if (!pb.bracket) errors.push("playoff week has no bracket");
+              if (pb.slots !== slotsInFile) errors.push(`bracket shows ${pb.slots} slots, file has ${slotsInFile}`);
+              const npListed = ((live.playoff.nonPlayoff || {}).games || []).length + ((live.playoff.nonPlayoff || {}).teams || []).length;
+              if (npListed && !pb.np) errors.push("non-playoff section missing");
+              if (pb.wide) errors.push("a bracket slot overflows");
+            }
+          }
+          if (name === "schedule.html") {
+            const live = JSON.parse(await readFile(join(root, "data/matchups-live.json"), "utf8"));
+            const pb = await page.evaluate(() => ({
+              bracket: Boolean(document.getElementById("bracket")),
+              overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+            }));
+            if (live.playoff && !pb.bracket) errors.push("schedule page has no playoff bracket");
+            if (pb.overflow > 1) errors.push(`schedule page overflows by ${pb.overflow}px`);
           }
           if (name === "index.html") {
             const info = await page.evaluate(() => {

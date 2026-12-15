@@ -104,6 +104,17 @@ Win chance is `formula.id` `normal-approx-v1`, calculated in `js/live-prob.js` (
 
 Eagleridge Eddie's vs Ultron is `featured` and listed first. The builder writes the public name **Eagleridge Eddie's** even when the sync file still says Eagle Ridge Eddies. The public name for Towner Top Aga Bottom is `TTAB`. Do not put owner names, bids, claims, or trades in this file or the overlay.
 
+### Playoff weeks (`data/playoffs.json`)
+
+Weeks 15–17 are the playoffs. `data/playoffs.json` holds the format (8 teams, no byes, one-week rounds, read from the 2024–2025 history and still marked `confirmed: false`), the round list, and two optional Fantrax fields: `seeds` and `weeks` pairings. It holds no results.
+
+- **Roll:** when Week 14 is final in `data/scores.json`, the builder moves the live week to 15 even though `schedule.json` stops at 14.
+- **Slate:** a playoff week uses only pairings Fantrax published, from `schedule.json` `weeks`, `playoffs.json` `weeks`, or `data/livescoring-wN.json`. Fewer than 7 is normal. With none, the slate is empty and the bracket shows TBD.
+- **Seeds:** Fantrax `seeds` if listed; otherwise the final Week 1–14 standings (wins, losses, ties, PF) once all 14 weeks are posted; otherwise TBD. A dead tie on record and PF stays TBD.
+- **Tags:** each playoff-week matchup gets `bracket` (`playoff`, `third`, `consolation`, `other`), `round`, and a `seed` on each side. `matchups-live.json` → `playoff` carries the rounds, slots, seeds, and `nonPlayoff` (games plus teams with no game listed).
+- **Check:** `check-site` expects 7 games in the regular season and the bracket's count in a playoff week. Standings ignore weeks after 14.
+- **Dry run on simulated fixtures** (never copied into `data/`): `node scripts/check-playoff-fixture.mjs --scenario unpublished|playoff4|playoff7 [--pages]`.
+
 ## Shared code
 
 - `css/styles.css` — dark green-and-navy theme
