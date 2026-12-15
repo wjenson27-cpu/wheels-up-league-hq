@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-13 5:52 AM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -12,7 +12,6 @@
     ],
     "RB": [
       "James Cook",
-      "Jahmyr Gibbs",
       "Khalil Herbert",
       "Quinshon Judkins"
     ],
@@ -22,14 +21,15 @@
       "Harrison Wallace"
     ],
     "TE": [
-      "Harold Fannin"
+      "Harold Fannin",
+      "AJ Barner"
     ],
     "DL": [
       "Jeffery Simmons",
       "Maxx Crosby",
       "Carl Granderson",
-      "Gregory Rousseau",
-      "Jacob Martin"
+      "Jacob Martin",
+      "Gregory Rousseau"
     ],
     "LB": [
       "Anthony Hill"
@@ -37,41 +37,35 @@
     "DB": [
       "Chamarri Conner",
       "Devon Witherspoon",
-      "Budda Baker",
-      "Talanoa Hufanga"
+      "Talanoa Hufanga",
+      "Budda Baker"
     ],
     "IR": [
       "Drake Maye",
-      "Barion Brown"
+      "Jahmyr Gibbs"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Jahmyr Gibbs — Q (active)",
     "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Barion Brown — O (IR slot)",
-    "Carl Granderson — Q (active)",
-    "Gregory Rousseau — O (active)"
+    "Jahmyr Gibbs — O (IR slot)",
+    "Gregory Rousseau — O (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
-    "Jahmyr Gibbs — Q (active)",
     "Quinshon Judkins — O (reserve)",
-    "Carl Granderson — Q (active)",
-    "Gregory Rousseau — O (active)"
+    "Gregory Rousseau — O (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Jahmyr Gibbs — Q (active)",
     "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Barion Brown — O (IR slot)",
-    "Carl Granderson — Q (active)",
-    "Gregory Rousseau — O (active)"
+    "Jahmyr Gibbs — O (IR slot)",
+    "Gregory Rousseau — O (reserve)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 5:52 AM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

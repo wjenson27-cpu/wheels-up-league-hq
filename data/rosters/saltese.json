@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-13 5:52 AM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 9,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -13,10 +13,10 @@
       "Bhayshul Tuten",
       "RJ Harvey",
       "Aaron Jones",
-      "D'Andre Swift",
+      "Kyle Monangai",
       "Chris Rodriguez Jr.",
       "Rico Dowdle",
-      "Kyle Monangai"
+      "D'Andre Swift"
     ],
     "WR": [
       "Pat Bryant"
@@ -47,28 +47,28 @@
   "notes": "",
   "injuryFlags": [
     "Bhayshul Tuten — Q (active)",
-    "D'Andre Swift — Q (active)",
+    "Tucker Kraft — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Jamien Sherwood — Q (active)",
+    "D'Andre Swift — O (reserve)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
     "Bhayshul Tuten — Q (active)",
-    "D'Andre Swift — Q (active)",
+    "Tucker Kraft — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Jamien Sherwood — Q (active)"
+    "D'Andre Swift — O (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Bhayshul Tuten — Q (active)",
-    "D'Andre Swift — Q (active)",
+    "Tucker Kraft — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Jamien Sherwood — Q (active)",
+    "D'Andre Swift — O (reserve)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 5:52 AM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }

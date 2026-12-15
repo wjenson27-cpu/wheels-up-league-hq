@@ -2,7 +2,7 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-13 5:52 AM PT",
+  "asOf": "2026-12-14 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Baker Mayfield",
   "roster": {
@@ -16,9 +16,9 @@
     "WR": [
       "Justin Jefferson",
       "Jordan Addison",
-      "Elic Ayomanor",
       "Denzel Boston",
       "Treylon Burks",
+      "Elic Ayomanor",
       "Xavier Worthy"
     ],
     "TE": [
@@ -48,20 +48,28 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Deebo Samuel — Q (IR slot)",
+    "Denzel Boston — Q (active)",
+    "Sione Vaki — Q (active)",
+    "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-13 5:52 AM PT (/workspace/fantrax-raw-2026-12-13-am.json)",
+  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Denzel Boston — Q (active)",
+    "Sione Vaki — Q (active)",
+    "Pete Werner — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Deebo Samuel — Q (IR slot)",
+    "Denzel Boston — Q (active)",
+    "Sione Vaki — Q (active)",
+    "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — O (IR slot)"
   ],
-  "updated": "2026-12-13",
-  "lastSynced": "2026-12-13 5:52 AM PT"
+  "updated": "2026-12-14",
+  "lastSynced": "2026-12-14 5:47 AM PT"
 }
