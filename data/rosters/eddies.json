@@ -2,8 +2,8 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-14 5:47 AM PT",
-  "faabLeft": 8,
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 6,
   "startingQB": "Brock Purdy",
   "roster": {
     "QB": [
@@ -18,11 +18,11 @@
       "Ja'Marr Chase",
       "Jalen Coker",
       "Josh Downs",
-      "Makai Lemon",
       "Garrett Wilson"
     ],
     "TE": [
-      "Brock Bowers"
+      "Brock Bowers",
+      "Cade Otton"
     ],
     "DL": [
       "George Karlaftis"
@@ -42,7 +42,8 @@
     ],
     "IR": [
       "Ollie Gordon",
-      "Dallas Goedert"
+      "Dallas Goedert",
+      "Alex Anzalone"
     ]
   },
   "notes": "",
@@ -50,7 +51,7 @@
     "Ollie Gordon — O (IR slot)",
     "Dallas Goedert — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -59,6 +60,6 @@
     "Ollie Gordon — O (IR slot)",
     "Dallas Goedert — O (IR slot)"
   ],
-  "updated": "2026-12-14",
-  "lastSynced": "2026-12-14 5:47 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

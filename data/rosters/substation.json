@@ -2,18 +2,17 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-14 5:47 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
   "startingQB": "Anthony Richardson",
   "roster": {
     "QB": [
-      "Anthony Richardson",
-      "Trevor Lawrence"
+      "Anthony Richardson"
     ],
     "RB": [
       "Breece Hall",
       "Raheim Sanders",
-      "Mike Washington"
+      "Tyrone Tracy"
     ],
     "WR": [
       "Malik Nabers",
@@ -21,13 +20,14 @@
       "Konata Mumpfield",
       "Brandon Aiyuk",
       "Jakobi Meyers",
-      "Jordyn Tyson"
+      "Jordyn Tyson",
+      "Anthony Gould"
     ],
     "TE": [
       "David Njoku"
     ],
     "DL": [
-      "Jalen Redmond"
+      "Lukas Van Ness"
     ],
     "LB": [
       "Dre Greenlaw",
@@ -41,15 +41,15 @@
       "Tykee Smith"
     ],
     "IR": [
-      "Tyrone Tracy",
-      "Jack Campbell"
+      "Jack Campbell",
+      "Trevor Lawrence"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -57,6 +57,6 @@
   "flags": [
     "Jack Campbell — IR (IR slot)"
   ],
-  "updated": "2026-12-14",
-  "lastSynced": "2026-12-14 5:47 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

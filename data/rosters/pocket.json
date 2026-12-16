@@ -2,8 +2,8 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-14 5:47 AM PT",
-  "faabLeft": 44,
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 29,
   "startingQB": "Jared Goff",
   "roster": {
     "QB": [
@@ -14,11 +14,11 @@
       "Saquon Barkley",
       "Woody Marks",
       "Tyler Allgeier",
-      "Will Shipley"
+      "Will Shipley",
+      "Josh Williams"
     ],
     "WR": [
       "Tetairoa McMillan",
-      "Rashid Shaheed",
       "Jaylen Waddle"
     ],
     "TE": [
@@ -42,14 +42,15 @@
     ],
     "IR": [
       "CeeDee Lamb",
-      "Cooper DeJean"
+      "Cooper DeJean",
+      "Rashid Shaheed"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "CeeDee Lamb — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -57,6 +58,6 @@
   "flags": [
     "CeeDee Lamb — Q (IR slot)"
   ],
-  "updated": "2026-12-14",
-  "lastSynced": "2026-12-14 5:47 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

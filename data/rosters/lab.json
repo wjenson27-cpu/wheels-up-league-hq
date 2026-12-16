@@ -2,9 +2,9 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-14 5:47 AM PT",
-  "faabLeft": 27,
-  "startingQB": "Fernando Mendoza",
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 22,
+  "startingQB": "Jayden Daniels",
   "roster": {
     "QB": [
       "Fernando Mendoza",
@@ -25,7 +25,7 @@
       "Isaiah Likely"
     ],
     "DL": [
-      "Austin Booker"
+      "Chop Robinson"
     ],
     "LB": [
       "Demetrius Knight",
@@ -42,28 +42,29 @@
     ],
     "IR": [
       "Matthew Stafford",
-      "Jeremiyah Love"
+      "Jeremiyah Love",
+      "Austin Booker"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Caleb Douglas — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Austin Booker — Q (active)"
+    "Austin Booker — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
     "Caleb Douglas — Q (reserve)",
-    "Austin Booker — Q (active)"
+    "Austin Booker — Q (IR slot)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Caleb Douglas — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Austin Booker — Q (active)"
+    "Austin Booker — Q (IR slot)"
   ],
-  "updated": "2026-12-14",
-  "lastSynced": "2026-12-14 5:47 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-14 5:47 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
   "startingQB": "Baker Mayfield",
   "roster": {
@@ -11,7 +11,7 @@
     ],
     "RB": [
       "Cameron Skattebo",
-      "Sione Vaki"
+      "Omarion Hampton"
     ],
     "WR": [
       "Justin Jefferson",
@@ -19,10 +19,11 @@
       "Denzel Boston",
       "Treylon Burks",
       "Elic Ayomanor",
-      "Xavier Worthy"
+      "Xavier Worthy",
+      "Deebo Samuel"
     ],
     "TE": [
-      "Travis Kelce"
+      "Kyle Pitts"
     ],
     "DL": [
       "Boye Mafe"
@@ -37,39 +38,38 @@
     "DB": [
       "Jessie Bates",
       "Malaki Starks",
-      "A.J. Haulcy",
-      "Roger McCreary"
+      "A.J. Haulcy"
     ],
     "IR": [
-      "Deebo Samuel",
       "Derwin James",
-      "Daiyan Henley"
+      "Daiyan Henley",
+      "Sione Vaki"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Denzel Boston — Q (active)",
-    "Sione Vaki — Q (active)",
+    "Denzel Boston — Q (reserve)",
+    "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-14 5:47 AM PT (/workspace/fantrax-raw-2026-12-14-am.json)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
   "lineupFlags": [
-    "Denzel Boston — Q (active)",
-    "Sione Vaki — Q (active)",
+    "Denzel Boston — Q (reserve)",
+    "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Denzel Boston — Q (active)",
-    "Sione Vaki — Q (active)",
+    "Denzel Boston — Q (reserve)",
+    "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
     "Daiyan Henley — O (IR slot)"
   ],
-  "updated": "2026-12-14",
-  "lastSynced": "2026-12-14 5:47 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }
