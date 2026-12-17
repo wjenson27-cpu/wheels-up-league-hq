@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15",
-  "asOf": "2026-12-15",
+  "updated": "2026-12-17",
+  "asOf": "2026-12-17",
   "week": 14,
   "season": 2026,
   "weekStatus": "final",
   "complete": true,
   "source": "Fantrax",
-  "note": "Week 14 FINAL from Fantrax standings page Tue Dec 15 7:21 AM PT (MNF complete; all 14 scores and official PF/PA recounted from the Standings page). Kitty Mrs. Doubtpfizer 326.5; survivor-low Mrs. Doubtpfizer 326.5 (alive pool).",
+  "note": "Week 14 FINAL recounted from Fantrax Standings (Results and Regular Season) Thu Dec 17 6:20 AM PT. Corrected stat revisions vs the Dec 15 archive: Eagleridge Eddie's 274->270, Towner Top Aga Bottom 283->284, Indian Trail Slumlords 223.5->224.5, Pocket Agents 231->230. Kitty Mrs. Doubtpfizer 326.5; survivor-low Mrs. Doubtpfizer 326.5 (alive pool).",
   "kitty": {
     "team": "Doubtpfizer",
     "teamFull": "Mrs. Doubtpfizer",
@@ -23,10 +23,10 @@
       "home": "Saltese Slamm",
       "away": "Eagleridge Eddie's",
       "homeScore": 217.5,
-      "awayScore": 274,
+      "awayScore": 270,
       "winner": "Eagleridge Eddie's",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
+      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected from 274; standings and box score both show 270)"
     },
     {
       "home": "Substation",
@@ -58,11 +58,11 @@
     {
       "home": "Indian Trail Slumlords",
       "away": "Towner Top Aga Bottom",
-      "homeScore": 223.5,
-      "awayScore": 283,
+      "homeScore": 224.5,
+      "awayScore": 284,
       "winner": "Towner Top Aga Bottom",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
+      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected TTAB 283->284, Slumlords 223.5->224.5)"
     },
     {
       "home": "Valley Old Goats",
@@ -77,10 +77,10 @@
       "home": "Little Ass Boys",
       "away": "Pocket Agents",
       "homeScore": 214.5,
-      "awayScore": 231,
+      "awayScore": 230,
       "winner": "Pocket Agents",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
+      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected Pocket Agents 231->230)"
     }
   ]
 }
