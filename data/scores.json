@@ -6,7 +6,7 @@
   "weekStatus": "final",
   "complete": true,
   "source": "Fantrax",
-  "note": "Week 14 FINAL recounted from Fantrax Standings (Results and Regular Season) Thu Dec 17 6:20 AM PT. Corrected stat revisions vs the Dec 15 archive: Eagleridge Eddie's 274->270, Towner Top Aga Bottom 283->284, Indian Trail Slumlords 223.5->224.5, Pocket Agents 231->230. Kitty Mrs. Doubtpfizer 326.5; survivor-low Mrs. Doubtpfizer 326.5 (alive pool).",
+  "note": "Week 14 FINAL recounted from Fantrax Standings (Results and Regular Season) Thu Dec 17 6:20 AM PT. Corrected stat revisions vs the Dec 15 archive: Eagleridge Eddie's 274->270, Towner Top Aga Bottom 283->284, Indian Trail Slumlords 223.5->224.5, Pocket Agents 231->230. Kitty Mrs. Doubtpfizer 326.5; survivor-low The Hypersecretors 255 (alive pool; eliminated).",
   "kitty": {
     "team": "Doubtpfizer",
     "teamFull": "Mrs. Doubtpfizer",
@@ -14,9 +14,9 @@
     "score": 326.5
   },
   "survivorLowest": {
-    "team": "Mrs. Doubtpfizer",
-    "teamId": "doubtpfizer",
-    "score": 326.5
+    "team": "The Hypersecretors",
+    "teamId": "hyper",
+    "score": 255
   },
   "matchups": [
     {
