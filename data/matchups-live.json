@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "week": 14,
-  "weekStart": "2026-12-10",
-  "weekEnd": "2026-12-16",
-  "windowLabel": "Dec 10 – Dec 16, 2026",
+  "week": 15,
+  "weekStart": "2026-12-17",
+  "weekEnd": "2026-12-23",
+  "windowLabel": "Dec 17 – Dec 23, 2026",
   "timezone": "PT",
-  "asOf": "2026-12-13 3:55 PM PT",
-  "status": "live",
+  "asOf": "2026-12-17 5:53 AM PT",
+  "status": "scheduled",
   "formula": {
     "id": "normal-approx-v1",
     "playerSd": 8,
@@ -22,303 +22,269 @@
     "data/scores.json",
     "data/teams.json",
     "data/rosters/",
-    "data/matchups-live.overlay.json",
-    "data/livescoring-w14.json"
+    "data/playoffs.json",
+    "data/matchups-live.overlay.json"
   ],
-  "matchups": [
-    {
-      "id": "w14-eddies-saltese",
-      "featured": false,
-      "status": "live",
-      "place": "at",
-      "sideA": {
+  "matchups": [],
+  "playoff": {
+    "active": true,
+    "teams": 8,
+    "byes": 0,
+    "formatConfirmed": false,
+    "regularSeasonWeeks": 14,
+    "round": {
+      "week": 15,
+      "key": "r1",
+      "label": "Quarterfinals",
+      "games": 4
+    },
+    "published": false,
+    "seedsSource": "standings",
+    "seeds": [
+      {
+        "seed": 1,
         "teamId": "eddies",
-        "name": "Eagleridge Eddie's",
-        "color": "#69BE28",
-        "logo": "img/logos/eddies.jpg",
-        "record": "10-3",
-        "lineupSet": true,
-        "score": 260,
-        "projection": 293.85,
-        "playersLeft": 1,
-        "playersDone": 8,
-        "playersInProgress": 5,
-        "minutesRemaining": 99
+        "name": "Eagleridge Eddie's"
       },
-      "sideB": {
-        "teamId": "saltese",
-        "name": "Saltese Slamm",
-        "color": "#F59E0B",
-        "logo": "img/logos/saltese.jpg",
-        "record": "6-7",
-        "lineupSet": true,
-        "score": 177,
-        "projection": 217.29,
-        "playersLeft": 3,
-        "playersDone": 11,
-        "playersInProgress": 0,
-        "minutesRemaining": 180
-      },
-      "winProb": {
-        "sideA": 0.95,
-        "sideB": 0.05,
-        "mu": 76.6,
-        "sigma": 16,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-ultron-substation",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
-        "teamId": "ultron",
-        "name": "Ultron",
-        "color": "#E11D48",
-        "logo": "img/logos/ultron.jpg",
-        "record": "6-7",
-        "lineupSet": true,
-        "score": 176.5,
-        "projection": 215.3,
-        "playersLeft": 2,
-        "playersDone": 12,
-        "playersInProgress": 0,
-        "minutesRemaining": 120
-      },
-      "sideB": {
-        "teamId": "substation",
-        "name": "Substation",
-        "color": "#EAB308",
-        "logo": "img/logos/substation.jpg",
-        "record": "6-7",
-        "lineupSet": true,
-        "score": 279.5,
-        "projection": 287.29,
-        "playersLeft": 0,
-        "playersDone": 9,
-        "playersInProgress": 5,
-        "minutesRemaining": 36
-      },
-      "winProb": {
-        "sideA": 0.05,
-        "sideB": 0.95,
-        "mu": -72,
-        "sigma": 11.3,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-hyper-dongers",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
-        "teamId": "hyper",
-        "name": "The Hypersecretors",
-        "color": "#14B8A6",
-        "logo": "img/logos/hyper.jpg",
-        "record": "6-7",
-        "lineupSet": true,
-        "score": 156,
-        "projection": 206.34,
-        "playersLeft": 4,
-        "playersDone": 10,
-        "playersInProgress": 0,
-        "minutesRemaining": 240
-      },
-      "sideB": {
-        "teamId": "dongers",
-        "name": "Drummond Dongers",
-        "color": "#F97316",
-        "logo": "img/logos/dongers.jpg",
-        "record": "4-9",
-        "lineupSet": true,
-        "score": 206,
-        "projection": 255.02,
-        "playersLeft": 3,
-        "playersDone": 9,
-        "playersInProgress": 2,
-        "minutesRemaining": 198
-      },
-      "winProb": {
-        "sideA": 0.05,
-        "sideB": 0.95,
-        "mu": -48.7,
-        "sigma": 21.2,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-morningside-doubtpfizer",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
-        "teamId": "morningside",
-        "name": "Morningside Muff Divers",
-        "color": "#84CC16",
-        "logo": "img/logos/morningside.jpg",
-        "record": "4-9",
-        "lineupSet": true,
-        "score": 187.5,
-        "projection": 232.58,
-        "playersLeft": 3,
-        "playersDone": 10,
-        "playersInProgress": 1,
-        "minutesRemaining": 194
-      },
-      "sideB": {
+      {
+        "seed": 2,
         "teamId": "doubtpfizer",
-        "name": "Mrs. Doubtpfizer",
-        "color": "#EC4899",
-        "logo": "img/logos/doubtpfizer.jpg",
-        "record": "8-5",
-        "lineupSet": true,
-        "score": 324.5,
-        "projection": 337.02,
-        "playersLeft": 0,
-        "playersDone": 8,
-        "playersInProgress": 6,
-        "minutesRemaining": 36
+        "name": "Mrs. Doubtpfizer"
       },
-      "winProb": {
-        "sideA": 0.05,
-        "sideB": 0.95,
-        "mu": -104.4,
-        "sigma": 13.9,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-ttab-slumlords",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
-        "teamId": "ttab",
-        "name": "TTAB",
-        "color": "#A78BFA",
-        "logo": "img/logos/ttab.jpg",
-        "record": "7-6",
-        "lineupSet": true,
-        "score": 218,
-        "projection": 252.75,
-        "playersLeft": 2,
-        "playersDone": 10,
-        "playersInProgress": 2,
-        "minutesRemaining": 141
-      },
-      "sideB": {
-        "teamId": "slumlords",
-        "name": "Indian Trail Slumlords",
-        "color": "#8B5CF6",
-        "logo": "img/logos/slumlords.jpg",
-        "record": "5-8",
-        "lineupSet": true,
-        "score": 183.5,
-        "projection": 220.68,
-        "playersLeft": 2,
-        "playersDone": 9,
-        "playersInProgress": 3,
-        "minutesRemaining": 152
-      },
-      "winProb": {
-        "sideA": 0.95,
-        "sideB": 0.05,
-        "mu": 32.1,
-        "sigma": 16,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-newman-goats",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
-        "teamId": "newman",
-        "name": "Newman Lake Sleep Paralysis Demons",
-        "color": "#22D3EE",
-        "logo": "img/logos/newman.jpg",
-        "record": "7-6",
-        "lineupSet": true,
-        "score": 157,
-        "projection": 219.55,
-        "playersLeft": 4,
-        "playersDone": 9,
-        "playersInProgress": 1,
-        "minutesRemaining": 247
-      },
-      "sideB": {
+      {
+        "seed": 3,
         "teamId": "goats",
-        "name": "Valley Old Goats",
-        "color": "#D97706",
-        "logo": "img/logos/goats.jpg",
-        "record": "9-4",
-        "lineupSet": true,
-        "score": 127,
-        "projection": 172.25,
-        "playersLeft": 3,
-        "playersDone": 8,
-        "playersInProgress": 3,
-        "minutesRemaining": 215
+        "name": "Valley Old Goats"
       },
-      "winProb": {
-        "sideA": 0.95,
-        "sideB": 0.05,
-        "mu": 47.3,
-        "sigma": 21.2,
-        "decided": false,
-        "playersLeftKnown": true
-      }
-    },
-    {
-      "id": "w14-pocket-lab",
-      "featured": false,
-      "status": "live",
-      "place": "vs",
-      "sideA": {
+      {
+        "seed": 4,
         "teamId": "pocket",
-        "name": "Pocket Agents",
-        "color": "#3B82F6",
-        "logo": "img/logos/pocket.jpg",
-        "record": "7-6",
-        "lineupSet": true,
-        "score": 209,
-        "projection": 228.82,
-        "playersLeft": 1,
-        "playersDone": 11,
-        "playersInProgress": 2,
-        "minutesRemaining": 88
+        "name": "Pocket Agents"
       },
-      "sideB": {
-        "teamId": "lab",
-        "name": "Little Ass Boys",
-        "color": "#EF4444",
-        "logo": "img/logos/lab.jpg",
-        "record": "6-7",
-        "lineupSet": true,
-        "score": 174.5,
-        "projection": 206.91,
-        "playersLeft": 2,
-        "playersDone": 7,
-        "playersInProgress": 5,
-        "minutesRemaining": 153
+      {
+        "seed": 5,
+        "teamId": "ttab",
+        "name": "TTAB"
       },
-      "winProb": {
-        "sideA": 0.95,
-        "sideB": 0.05,
-        "mu": 21.9,
-        "sigma": 13.9,
-        "decided": false,
-        "playersLeftKnown": true
+      {
+        "seed": 6,
+        "teamId": "newman",
+        "name": "Newman Lake Sleep Paralysis Demons"
+      },
+      {
+        "seed": 7,
+        "teamId": "substation",
+        "name": "Substation"
+      },
+      {
+        "seed": 8,
+        "teamId": "hyper",
+        "name": "The Hypersecretors"
       }
-    }
-  ]
+    ],
+    "rounds": [
+      {
+        "week": 15,
+        "key": "r1",
+        "label": "Quarterfinals",
+        "games": 4,
+        "windowLabel": "Dec 17 – Dec 23, 2026",
+        "slots": [
+          {
+            "id": "w15-tbd-1",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          },
+          {
+            "id": "w15-tbd-2",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          },
+          {
+            "id": "w15-tbd-3",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          },
+          {
+            "id": "w15-tbd-4",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "key": "r2",
+        "label": "Semifinals",
+        "games": 2,
+        "windowLabel": "Dec 24 – Dec 30, 2026",
+        "slots": [
+          {
+            "id": "w16-tbd-1",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          },
+          {
+            "id": "w16-tbd-2",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          }
+        ]
+      },
+      {
+        "week": 17,
+        "key": "final",
+        "label": "Championship",
+        "games": 1,
+        "windowLabel": "Dec 31, 2026 – Jan 6, 2027",
+        "slots": [
+          {
+            "id": "w17-tbd-1",
+            "kind": "playoff",
+            "status": "tbd",
+            "sideA": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            },
+            "sideB": {
+              "teamId": null,
+              "name": "TBD",
+              "seed": null,
+              "score": null,
+              "win": false
+            }
+          }
+        ]
+      }
+    ],
+    "nonPlayoff": {
+      "games": [],
+      "teams": [
+        {
+          "teamId": "lab",
+          "name": "Little Ass Boys",
+          "seed": 9,
+          "status": "out"
+        },
+        {
+          "teamId": "ultron",
+          "name": "Ultron",
+          "seed": 10,
+          "status": "out"
+        },
+        {
+          "teamId": "saltese",
+          "name": "Saltese Slamm",
+          "seed": 11,
+          "status": "out"
+        },
+        {
+          "teamId": "dongers",
+          "name": "Drummond Dongers",
+          "seed": 12,
+          "status": "out"
+        },
+        {
+          "teamId": "slumlords",
+          "name": "Indian Trail Slumlords",
+          "seed": 13,
+          "status": "out"
+        },
+        {
+          "teamId": "morningside",
+          "name": "Morningside Muff Divers",
+          "seed": 14,
+          "status": "out"
+        }
+      ]
+    },
+    "expectedMatchups": 0
+  }
 }

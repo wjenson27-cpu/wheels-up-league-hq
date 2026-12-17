@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-16 10:12 AM PT",
+  "asOf": "2026-12-17 5:53 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -10,51 +10,46 @@
       "Caleb Williams"
     ],
     "RB": [
-      "Travis Etienne"
+      "Travis Etienne",
+      "Javonte Williams"
     ],
     "WR": [
       "Christian Watson",
       "Stefon Diggs",
-      "DeVonta Smith",
       "Jameson Williams",
       "Omar Cooper Jr.",
+      "DeVonta Smith",
       "Devaughn Vele"
     ],
     "TE": [
-      "Evan Engram"
+      "Colby Parkinson"
     ],
     "DL": [
-      "Nolan Smith",
-      "Quinnen Williams"
+      "Quinnen Williams",
+      "Nolan Smith"
     ],
     "LB": [
-      "Demario Davis",
       "Micah McFadden",
+      "Demario Davis",
       "Patrick Queen",
       "Dorian Williams"
     ],
     "DB": [
       "Brian Branch",
-      "Dillon Thieneman",
       "Ji'Ayir Brown",
+      "Dillon Thieneman",
       "Caleb Downs"
     ],
-    "IR": [
-      "Javonte Williams"
-    ]
+    "IR": []
   },
   "notes": "",
-  "injuryFlags": [
-    "Javonte Williams — Q (IR slot)"
-  ],
-  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
+  "injuryFlags": [],
+  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
-  "flags": [
-    "Javonte Williams — Q (IR slot)"
-  ],
-  "updated": "2026-12-16",
-  "lastSynced": "2026-12-16 10:12 AM PT"
+  "flags": [],
+  "updated": "2026-12-17",
+  "lastSynced": "2026-12-17 5:53 AM PT"
 }

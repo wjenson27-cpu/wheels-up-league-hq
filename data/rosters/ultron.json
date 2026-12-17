@@ -2,7 +2,7 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-16 10:12 AM PT",
+  "asOf": "2026-12-17 5:53 AM PT",
   "faabLeft": 0,
   "startingQB": "Kirk Cousins",
   "roster": {
@@ -18,22 +18,22 @@
     "WR": [
       "Amon-Ra St. Brown",
       "Luther Burden",
-      "Rashee Rice",
-      "George Pickens"
+      "George Pickens",
+      "Rashee Rice"
     ],
     "TE": [
       "Hunter Henry",
       "Pat Freiermuth"
     ],
     "DL": [
-      "Dallas Turner",
-      "Myles Garrett"
+      "Myles Garrett",
+      "Dallas Turner"
     ],
     "LB": [
-      "Nick Bolton",
-      "CJ Allen",
-      "Kendal Daniels",
       "Foyesade Oluokun",
+      "CJ Allen",
+      "Nick Bolton",
+      "Kendal Daniels",
       "Mack Wilson"
     ],
     "DB": [
@@ -46,16 +46,20 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Antonio Williams — O (IR slot)"
+    "Antonio Williams — Q (IR slot)",
+    "Myles Garrett — Q (active)"
   ],
-  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
+  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Myles Garrett — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Antonio Williams — O (IR slot)"
+    "Antonio Williams — Q (IR slot)",
+    "Myles Garrett — Q (active)"
   ],
-  "updated": "2026-12-16",
-  "lastSynced": "2026-12-16 10:12 AM PT"
+  "updated": "2026-12-17",
+  "lastSynced": "2026-12-17 5:53 AM PT"
 }

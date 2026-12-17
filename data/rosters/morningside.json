@@ -2,7 +2,7 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-16 10:12 AM PT",
+  "asOf": "2026-12-17 5:53 AM PT",
   "faabLeft": 0,
   "startingQB": "Baker Mayfield",
   "roster": {
@@ -16,11 +16,11 @@
     "WR": [
       "Justin Jefferson",
       "Jordan Addison",
-      "Denzel Boston",
+      "Deebo Samuel",
       "Treylon Burks",
       "Elic Ayomanor",
-      "Xavier Worthy",
-      "Deebo Samuel"
+      "Denzel Boston",
+      "Xavier Worthy"
     ],
     "TE": [
       "Kyle Pitts"
@@ -41,35 +41,40 @@
       "A.J. Haulcy"
     ],
     "IR": [
+      "Sione Vaki",
       "Derwin James",
-      "Daiyan Henley",
-      "Sione Vaki"
+      "Daiyan Henley"
     ]
   },
   "notes": "",
   "injuryFlags": [
+    "Kyle Pitts — Q (active)",
+    "Deebo Samuel — Q (active)",
     "Denzel Boston — Q (reserve)",
     "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
-    "Daiyan Henley — O (IR slot)"
+    "Daiyan Henley — INACTIVE (IR slot)"
   ],
-  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
+  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
   "lineupFlags": [
+    "Kyle Pitts — Q (active)",
+    "Deebo Samuel — Q (active)",
     "Denzel Boston — Q (reserve)",
-    "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Kyle Pitts — Q (active)",
+    "Deebo Samuel — Q (active)",
     "Denzel Boston — Q (reserve)",
     "Sione Vaki — Q (IR slot)",
     "Pete Werner — Q (active)",
     "Derwin James — IR (IR slot)",
-    "Daiyan Henley — O (IR slot)"
+    "Daiyan Henley — INACTIVE (IR slot)"
   ],
-  "updated": "2026-12-16",
-  "lastSynced": "2026-12-16 10:12 AM PT"
+  "updated": "2026-12-17",
+  "lastSynced": "2026-12-17 5:53 AM PT"
 }
