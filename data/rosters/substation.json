@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-17 5:53 AM PT",
+  "asOf": "2026-12-18 5:57 AM PT",
   "faabLeft": 0,
   "startingQB": "Anthony Richardson",
   "roster": {
@@ -19,7 +19,7 @@
       "KC Concepcion",
       "Anthony Gould",
       "Jakobi Meyers",
-      "Brandon Aiyuk",
+      "Marvin Harrison",
       "Jordyn Tyson"
     ],
     "TE": [
@@ -49,27 +49,25 @@
   "notes": "",
   "injuryFlags": [
     "Trevor Lawrence — Q (IR slot)",
-    "Konata Mumpfield — Q (IR slot)",
     "Lukas Van Ness — Q (active)",
-    "Dre Greenlaw — Q (active)",
+    "Tykee Smith — Q (active)",
     "Kaden Elliss — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
+  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
     "Lukas Van Ness — Q (active)",
-    "Dre Greenlaw — Q (active)",
+    "Tykee Smith — Q (active)",
     "Kaden Elliss — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Trevor Lawrence — Q (IR slot)",
-    "Konata Mumpfield — Q (IR slot)",
     "Lukas Van Ness — Q (active)",
-    "Dre Greenlaw — Q (active)",
+    "Tykee Smith — Q (active)",
     "Kaden Elliss — Q (active)"
   ],
-  "updated": "2026-12-17",
-  "lastSynced": "2026-12-17 5:53 AM PT"
+  "updated": "2026-12-18",
+  "lastSynced": "2026-12-18 5:57 AM PT"
 }

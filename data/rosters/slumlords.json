@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-17 5:53 AM PT",
+  "asOf": "2026-12-18 5:57 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -53,7 +53,7 @@
     "Jahmyr Gibbs — Q (IR slot)",
     "Gregory Rousseau — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
+  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
     "Harold Fannin — Q (active)",
@@ -69,6 +69,6 @@
     "Jahmyr Gibbs — Q (IR slot)",
     "Gregory Rousseau — Q (reserve)"
   ],
-  "updated": "2026-12-17",
-  "lastSynced": "2026-12-17 5:53 AM PT"
+  "updated": "2026-12-18",
+  "lastSynced": "2026-12-18 5:57 AM PT"
 }

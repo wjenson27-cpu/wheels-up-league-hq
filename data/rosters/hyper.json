@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-17 5:53 AM PT",
+  "asOf": "2026-12-18 5:57 AM PT",
   "faabLeft": 0,
   "startingQB": "Josh Allen",
   "roster": {
@@ -37,8 +37,8 @@
       "Shemar James"
     ],
     "DB": [
-      "Elijah Hicks",
-      "Nick Emmanwori"
+      "Nick Emmanwori",
+      "Elijah Hicks"
     ],
     "IR": [
       "Seth McGowan",
@@ -47,11 +47,9 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Seth McGowan — Q (IR slot)",
-    "Brian Robinson Jr. — IR (IR slot)",
     "Micah Parsons — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-17 5:53 AM PT (/workspace/fantrax-raw-2026-12-17-am.json)",
+  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [
     "Micah Parsons — Q (active)"
@@ -59,10 +57,8 @@
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Seth McGowan — Q (IR slot)",
-    "Brian Robinson Jr. — IR (IR slot)",
     "Micah Parsons — Q (active)"
   ],
-  "updated": "2026-12-17",
-  "lastSynced": "2026-12-17 5:53 AM PT"
+  "updated": "2026-12-18",
+  "lastSynced": "2026-12-18 5:57 AM PT"
 }
