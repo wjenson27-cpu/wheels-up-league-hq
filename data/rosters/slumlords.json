@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-18 5:57 AM PT",
+  "asOf": "2026-12-19 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -47,28 +47,23 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Harold Fannin — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Jahmyr Gibbs — Q (IR slot)",
     "Gregory Rousseau — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
+  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
-    "Harold Fannin — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Gregory Rousseau — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Harold Fannin — Q (active)",
-    "Quinshon Judkins — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Jahmyr Gibbs — Q (IR slot)",
     "Gregory Rousseau — Q (reserve)"
   ],
-  "updated": "2026-12-18",
-  "lastSynced": "2026-12-18 5:57 AM PT"
+  "updated": "2026-12-19",
+  "lastSynced": "2026-12-19 5:47 AM PT"
 }

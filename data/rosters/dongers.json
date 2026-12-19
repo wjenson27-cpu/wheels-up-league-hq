@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-18 5:57 AM PT",
+  "asOf": "2026-12-19 5:47 AM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -13,11 +13,11 @@
       "Tony Pollard"
     ],
     "WR": [
-      "D.J. Moore",
+      "Parker Washington",
       "Ladd McConkey",
       "Chris Olave",
       "Jaxon Smith-Njigba",
-      "Parker Washington"
+      "D.J. Moore"
     ],
     "TE": [
       "T.J. Hockenson",
@@ -44,26 +44,23 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Joe Burrow — Q (active)",
     "T.J. Hockenson — Q (active)",
     "KaVontae Turpin — Q (IR slot)",
-    "Jevon Holland — Q (reserve)"
+    "Chuck Clark — SUSPENDED (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
+  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "Joe Burrow — Q (active)",
     "T.J. Hockenson — Q (active)",
-    "Jevon Holland — Q (reserve)"
+    "Chuck Clark — SUSPENDED (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Joe Burrow — Q (active)",
     "T.J. Hockenson — Q (active)",
     "KaVontae Turpin — Q (IR slot)",
-    "Jevon Holland — Q (reserve)"
+    "Chuck Clark — SUSPENDED (reserve)"
   ],
-  "updated": "2026-12-18",
-  "lastSynced": "2026-12-18 5:57 AM PT"
+  "updated": "2026-12-19",
+  "lastSynced": "2026-12-19 5:47 AM PT"
 }

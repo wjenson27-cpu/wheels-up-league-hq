@@ -2,7 +2,7 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-18 5:57 AM PT",
+  "asOf": "2026-12-19 5:47 AM PT",
   "faabLeft": 6,
   "startingQB": "Brock Purdy",
   "roster": {
@@ -49,26 +49,23 @@
   "notes": "",
   "injuryFlags": [
     "Zach Charbonnet — Q (active)",
-    "Brock Bowers — Q (active)",
     "Ollie Gordon — Q (IR slot)",
     "Dallas Goedert — O (IR slot)",
     "Alex Anzalone — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
+  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Zach Charbonnet — Q (active)",
-    "Brock Bowers — Q (active)"
+    "Zach Charbonnet — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Zach Charbonnet — Q (active)",
-    "Brock Bowers — Q (active)",
     "Ollie Gordon — Q (IR slot)",
     "Dallas Goedert — O (IR slot)",
     "Alex Anzalone — Q (IR slot)"
   ],
-  "updated": "2026-12-18",
-  "lastSynced": "2026-12-18 5:57 AM PT"
+  "updated": "2026-12-19",
+  "lastSynced": "2026-12-19 5:47 AM PT"
 }

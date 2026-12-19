@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-18 5:57 AM PT",
+  "asOf": "2026-12-19 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Josh Allen",
   "roster": {
@@ -22,23 +22,23 @@
       "Travis Hunter"
     ],
     "TE": [
-      "Sam LaPorta",
-      "Dalton Schultz"
+      "Sam LaPorta"
     ],
     "DL": [
-      "Micah Parsons",
-      "Nik Bonitto"
+      "Micah Parsons"
     ],
     "LB": [
       "Jacob Rodriguez",
       "Blake Cashman",
       "Danny Stutsman",
       "Payton Wilson",
+      "Jack Gibbens",
       "Shemar James"
     ],
     "DB": [
-      "Nick Emmanwori",
-      "Elijah Hicks"
+      "Kamren Curl",
+      "Jalen Pitre",
+      "Nick Emmanwori"
     ],
     "IR": [
       "Seth McGowan",
@@ -46,19 +46,13 @@
     ]
   },
   "notes": "",
-  "injuryFlags": [
-    "Micah Parsons — Q (active)"
-  ],
-  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
+  "injuryFlags": [],
+  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
-  "lineupFlags": [
-    "Micah Parsons — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
-  "flags": [
-    "Micah Parsons — Q (active)"
-  ],
-  "updated": "2026-12-18",
-  "lastSynced": "2026-12-18 5:57 AM PT"
+  "flags": [],
+  "updated": "2026-12-19",
+  "lastSynced": "2026-12-19 5:47 AM PT"
 }

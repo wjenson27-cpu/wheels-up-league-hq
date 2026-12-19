@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-18 5:57 AM PT",
+  "asOf": "2026-12-19 5:47 AM PT",
   "faabLeft": 0,
   "startingQB": "Anthony Richardson",
   "roster": {
@@ -11,15 +11,15 @@
     ],
     "RB": [
       "Breece Hall",
-      "Tyrone Tracy",
-      "Raheim Sanders"
+      "Raheim Sanders",
+      "Tyrone Tracy"
     ],
     "WR": [
       "Malik Nabers",
       "KC Concepcion",
       "Anthony Gould",
-      "Jakobi Meyers",
       "Marvin Harrison",
+      "Jakobi Meyers",
       "Jordyn Tyson"
     ],
     "TE": [
@@ -48,26 +48,20 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Trevor Lawrence — Q (IR slot)",
-    "Lukas Van Ness — Q (active)",
-    "Tykee Smith — Q (active)",
+    "Trevor Lawrence — O (IR slot)",
     "Kaden Elliss — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-18 5:57 AM PT (/workspace/fantrax-raw-2026-12-18-am.json)",
+  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
-    "Lukas Van Ness — Q (active)",
-    "Tykee Smith — Q (active)",
     "Kaden Elliss — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Trevor Lawrence — Q (IR slot)",
-    "Lukas Van Ness — Q (active)",
-    "Tykee Smith — Q (active)",
+    "Trevor Lawrence — O (IR slot)",
     "Kaden Elliss — Q (active)"
   ],
-  "updated": "2026-12-18",
-  "lastSynced": "2026-12-18 5:57 AM PT"
+  "updated": "2026-12-19",
+  "lastSynced": "2026-12-19 5:47 AM PT"
 }
