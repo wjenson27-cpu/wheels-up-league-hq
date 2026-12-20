@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-19 5:47 AM PT",
+  "asOf": "2026-12-20 5:49 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -11,59 +11,56 @@
       "Jacoby Brissett"
     ],
     "RB": [
+      "Jahmyr Gibbs",
+      "Julius Chestnut",
       "James Cook",
-      "Khalil Herbert",
-      "Quinshon Judkins"
+      "Khalil Herbert"
     ],
     "WR": [
       "Dohnte Meyers",
-      "Josh Cameron",
-      "Harrison Wallace"
+      "Harrison Wallace",
+      "Josh Cameron"
     ],
     "TE": [
-      "Harold Fannin",
-      "AJ Barner"
+      "Harold Fannin"
     ],
     "DL": [
       "Jeffery Simmons",
       "Maxx Crosby",
       "Carl Granderson",
-      "Jacob Martin",
-      "Gregory Rousseau"
+      "Jacob Martin"
     ],
     "LB": [
       "Anthony Hill"
     ],
     "DB": [
-      "Chamarri Conner",
+      "Budda Baker",
       "Devon Witherspoon",
       "Talanoa Hufanga",
-      "Budda Baker"
+      "Chamarri Conner"
     ],
     "IR": [
       "Drake Maye",
-      "Jahmyr Gibbs"
+      "Quinshon Judkins",
+      "Gregory Rousseau"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Gregory Rousseau — Q (reserve)"
+    "Quinshon Judkins — O (IR slot)",
+    "Gregory Rousseau — INACTIVE (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
+  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
-  "lineupFlags": [
-    "Quinshon Judkins — O (reserve)",
-    "Gregory Rousseau — Q (reserve)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Gregory Rousseau — Q (reserve)"
+    "Quinshon Judkins — O (IR slot)",
+    "Gregory Rousseau — INACTIVE (IR slot)"
   ],
-  "updated": "2026-12-19",
-  "lastSynced": "2026-12-19 5:47 AM PT"
+  "updated": "2026-12-20",
+  "lastSynced": "2026-12-20 5:49 AM PT"
 }

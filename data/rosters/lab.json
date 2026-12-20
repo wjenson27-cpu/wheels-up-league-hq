@@ -2,7 +2,7 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-19 5:47 AM PT",
+  "asOf": "2026-12-20 5:49 AM PT",
   "faabLeft": 22,
   "startingQB": "Jayden Daniels",
   "roster": {
@@ -49,10 +49,11 @@
   "notes": "",
   "injuryFlags": [
     "Mike Evans — Q (active)",
+    "Jeremiyah Love — IR (IR slot)",
     "Mike Green — Q (reserve)",
-    "Austin Booker — Q (IR slot)"
+    "Austin Booker — INACTIVE (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
+  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
     "Mike Evans — Q (active)",
@@ -62,9 +63,10 @@
   "pendingClaims": [],
   "flags": [
     "Mike Evans — Q (active)",
+    "Jeremiyah Love — IR (IR slot)",
     "Mike Green — Q (reserve)",
-    "Austin Booker — Q (IR slot)"
+    "Austin Booker — INACTIVE (IR slot)"
   ],
-  "updated": "2026-12-19",
-  "lastSynced": "2026-12-19 5:47 AM PT"
+  "updated": "2026-12-20",
+  "lastSynced": "2026-12-20 5:49 AM PT"
 }

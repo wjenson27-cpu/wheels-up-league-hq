@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-19 5:47 AM PT",
+  "asOf": "2026-12-20 5:49 AM PT",
   "faabLeft": 0,
   "startingQB": "Anthony Richardson",
   "roster": {
@@ -49,19 +49,22 @@
   "notes": "",
   "injuryFlags": [
     "Trevor Lawrence — O (IR slot)",
-    "Kaden Elliss — Q (active)"
+    "Kaden Elliss — Q (active)",
+    "Jeremy Chinn — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
+  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
-    "Kaden Elliss — Q (active)"
+    "Kaden Elliss — Q (active)",
+    "Jeremy Chinn — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Trevor Lawrence — O (IR slot)",
-    "Kaden Elliss — Q (active)"
+    "Kaden Elliss — Q (active)",
+    "Jeremy Chinn — Q (reserve)"
   ],
-  "updated": "2026-12-19",
-  "lastSynced": "2026-12-19 5:47 AM PT"
+  "updated": "2026-12-20",
+  "lastSynced": "2026-12-20 5:49 AM PT"
 }

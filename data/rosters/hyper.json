@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-19 5:47 AM PT",
+  "asOf": "2026-12-20 5:49 AM PT",
   "faabLeft": 0,
   "startingQB": "Josh Allen",
   "roster": {
@@ -47,12 +47,12 @@
   },
   "notes": "",
   "injuryFlags": [],
-  "source": "Fantrax roster sync 2026-12-19 5:47 AM PT (/workspace/fantrax-raw-2026-12-19-am.json)",
+  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [],
-  "updated": "2026-12-19",
-  "lastSynced": "2026-12-19 5:47 AM PT"
+  "updated": "2026-12-20",
+  "lastSynced": "2026-12-20 5:49 AM PT"
 }
