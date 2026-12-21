@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -46,7 +46,7 @@
   "injuryFlags": [
     "Dillon Thieneman — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
     "Dillon Thieneman — Q (active)"
@@ -56,6 +56,6 @@
   "flags": [
     "Dillon Thieneman — Q (active)"
   ],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }

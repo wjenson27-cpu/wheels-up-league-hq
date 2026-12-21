@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -44,23 +44,18 @@
   },
   "notes": "",
   "injuryFlags": [
-    "T.J. Hockenson — Q (active)",
-    "KaVontae Turpin — Q (IR slot)",
     "Chuck Clark — SUSPENDED (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "T.J. Hockenson — Q (active)",
     "Chuck Clark — SUSPENDED (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "T.J. Hockenson — Q (active)",
-    "KaVontae Turpin — Q (IR slot)",
     "Chuck Clark — SUSPENDED (reserve)"
   ],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }

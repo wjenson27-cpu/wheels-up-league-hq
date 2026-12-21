@@ -2,7 +2,7 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 0,
   "startingQB": "Baker Mayfield",
   "roster": {
@@ -49,26 +49,23 @@
   "notes": "",
   "injuryFlags": [
     "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)",
-    "Sione Vaki — O (IR slot)",
+    "Sione Vaki — INACTIVE (IR slot)",
     "Daiyan Henley — INACTIVE (IR slot)",
-    "Pete Werner — O (IR slot)"
+    "Pete Werner — INACTIVE (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
   "lineupFlags": [
-    "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)"
+    "Deebo Samuel — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)",
-    "Sione Vaki — O (IR slot)",
+    "Sione Vaki — INACTIVE (IR slot)",
     "Daiyan Henley — INACTIVE (IR slot)",
-    "Pete Werner — O (IR slot)"
+    "Pete Werner — INACTIVE (IR slot)"
   ],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }

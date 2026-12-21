@@ -2,7 +2,7 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 0,
   "startingQB": "Anthony Richardson",
   "roster": {
@@ -42,29 +42,25 @@
     ],
     "IR": [
       "Trevor Lawrence",
-      "David Njoku",
-      "Konata Mumpfield"
+      "David Njoku"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Trevor Lawrence — O (IR slot)",
-    "Kaden Elliss — Q (active)",
-    "Jeremy Chinn — Q (reserve)"
+    "Trevor Lawrence — INACTIVE (IR slot)",
+    "Kaden Elliss — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [
-    "Kaden Elliss — Q (active)",
-    "Jeremy Chinn — Q (reserve)"
+    "Kaden Elliss — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Trevor Lawrence — O (IR slot)",
-    "Kaden Elliss — Q (active)",
-    "Jeremy Chinn — Q (reserve)"
+    "Trevor Lawrence — INACTIVE (IR slot)",
+    "Kaden Elliss — Q (active)"
   ],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "doubtpfizer",
   "teamName": "Mrs. Doubtpfizer",
   "owner": "Kyle",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 55,
   "startingQB": "Bryce Young",
   "roster": {
@@ -15,7 +15,7 @@
       "Blake Corum",
       "Chuba Hubbard",
       "Kaelon Black",
-      "Isiah Pacheco",
+      "Jonathon Brooks",
       "Braelon Allen"
     ],
     "WR": [
@@ -42,27 +42,30 @@
     ],
     "IR": [
       "TreVeyon Henderson",
+      "Isiah Pacheco",
       "Colston Loveland"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Isiah Pacheco — O (reserve)",
     "TreVeyon Henderson — IR (IR slot)",
-    "Colston Loveland — INACTIVE (IR slot)"
+    "Isiah Pacheco — INACTIVE (IR slot)",
+    "Colston Loveland — INACTIVE (IR slot)",
+    "Alex Singleton — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "xg1akj6omsb3ulv5",
   "lineupFlags": [
-    "Isiah Pacheco — O (reserve)"
+    "Alex Singleton — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Isiah Pacheco — O (reserve)",
     "TreVeyon Henderson — IR (IR slot)",
-    "Colston Loveland — INACTIVE (IR slot)"
+    "Isiah Pacheco — INACTIVE (IR slot)",
+    "Colston Loveland — INACTIVE (IR slot)",
+    "Alex Singleton — Q (active)"
   ],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }

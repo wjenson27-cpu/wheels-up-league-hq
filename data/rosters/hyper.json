@@ -2,7 +2,7 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-20 5:49 AM PT",
+  "asOf": "2026-12-21 5:50 AM PT",
   "faabLeft": 0,
   "startingQB": "Josh Allen",
   "roster": {
@@ -36,8 +36,8 @@
       "Shemar James"
     ],
     "DB": [
-      "Kamren Curl",
       "Jalen Pitre",
+      "Kamren Curl",
       "Nick Emmanwori"
     ],
     "IR": [
@@ -46,13 +46,22 @@
     ]
   },
   "notes": "",
-  "injuryFlags": [],
-  "source": "Fantrax roster sync 2026-12-20 5:49 AM PT (/workspace/fantrax-raw-2026-12-20-am.json)",
+  "injuryFlags": [
+    "Drake London — Q (active)",
+    "Bijan Robinson — Q (active)"
+  ],
+  "source": "Fantrax roster sync 2026-12-21 5:50 AM PT (/workspace/fantrax-raw-2026-12-21-am.json)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Drake London — Q (active)",
+    "Bijan Robinson — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
-  "flags": [],
-  "updated": "2026-12-20",
-  "lastSynced": "2026-12-20 5:49 AM PT"
+  "flags": [
+    "Drake London — Q (active)",
+    "Bijan Robinson — Q (active)"
+  ],
+  "updated": "2026-12-21",
+  "lastSynced": "2026-12-21 5:50 AM PT"
 }
