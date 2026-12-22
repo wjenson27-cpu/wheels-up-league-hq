@@ -1,16 +1,16 @@
 {
   "season": 2026,
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "schemaVersion": 2,
   "schema": {
     "weeklyKitty": "Array of weekly high-score (kitty) winners. One entry per completed week.",
-    "survivor": "Lowest scoring team still alive that week is eliminated (off the bus). Last Ride (Weeks 3\u201310): eliminated teams battle head-to-head weekly; one loss on Last Ride and you're out for good. Winner stays alive for a Week 11 re-entry shot.",
+    "survivor": "Lowest scoring team still alive that week is eliminated (off the bus). Last Ride (Weeks 3–10): eliminated teams battle head-to-head weekly; one loss on Last Ride and you're out for good. Winner stays alive for a Week 11 re-entry shot.",
     "yearly": "Season-long awards. Each category tracks live top 3 (leaders[]); status live until season end, then final.",
     "weeklyTopPlayers": "Per completed week: top 3 offensive and top 3 defensive players by Fantrax points among taken players."
   },
   "rules": {
     "kitty": "Each week, the highest final team score wins the kitty.",
-    "survivor": "Each week, the lowest final score among teams still alive is eliminated (off the bus). Everyone starts alive in Week 1. Last Ride (starts Week 3): teams already off the bus battle head-to-head each week through Week 10 \u2014 lose once and you're out of Last Ride for good. Only the Last Ride winner gets a chance to re-enter the bus in Week 11.",
+    "survivor": "Each week, the lowest final score among teams still alive is eliminated (off the bus). Everyone starts alive in Week 1. Last Ride (starts Week 3): teams already off the bus battle head-to-head each week through Week 10 — lose once and you're out of Last Ride for good. Only the Last Ride winner gets a chance to re-enter the bus in Week 11.",
     "yearly": {
       "topRecord": "Best win-loss record at season end.",
       "topPoints": "Most fantasy points scored (PF) for the season.",
@@ -161,7 +161,7 @@
         "score": 176.5,
         "aliveBefore": 14,
         "aliveAfter": 13,
-        "note": "Lowest Week 1 final score (post-MNF 176.5) \u2014 off the bus"
+        "note": "Lowest Week 1 final score (post-MNF 176.5) — off the bus"
       },
       {
         "week": 2,
@@ -171,7 +171,7 @@
         "score": 158.5,
         "aliveBefore": 13,
         "aliveAfter": 12,
-        "note": "Lowest Week 2 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 2 final score among teams still alive — off the bus"
       },
       {
         "week": 3,
@@ -181,7 +181,7 @@
         "score": 144,
         "aliveBefore": 12,
         "aliveAfter": 11,
-        "note": "Lowest Week 3 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 3 final score among teams still alive — off the bus"
       },
       {
         "week": 4,
@@ -191,7 +191,7 @@
         "score": 206.5,
         "aliveBefore": 11,
         "aliveAfter": 10,
-        "note": "Lowest Week 4 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 4 final score among teams still alive — off the bus"
       },
       {
         "week": 5,
@@ -201,7 +201,7 @@
         "score": 207,
         "aliveBefore": 10,
         "aliveAfter": 9,
-        "note": "Lowest Week 5 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 5 final score among teams still alive — off the bus"
       },
       {
         "week": 6,
@@ -211,7 +211,7 @@
         "score": 186.5,
         "aliveBefore": 9,
         "aliveAfter": 8,
-        "note": "Lowest Week 6 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 6 final score among teams still alive — off the bus"
       },
       {
         "week": 7,
@@ -221,7 +221,7 @@
         "score": 203.5,
         "aliveBefore": 8,
         "aliveAfter": 7,
-        "note": "Lowest Week 7 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 7 final score among teams still alive — off the bus"
       },
       {
         "week": 8,
@@ -231,7 +231,7 @@
         "score": 203.5,
         "aliveBefore": 7,
         "aliveAfter": 6,
-        "note": "Lowest Week 8 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 8 final score among teams still alive — off the bus"
       },
       {
         "week": 9,
@@ -241,7 +241,7 @@
         "score": 214.5,
         "aliveBefore": 6,
         "aliveAfter": 5,
-        "note": "Lowest Week 9 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 9 final score among teams still alive — off the bus"
       },
       {
         "week": 10,
@@ -251,7 +251,7 @@
         "score": 201.0,
         "aliveBefore": 5,
         "aliveAfter": 4,
-        "note": "Lowest Week 10 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 10 final score among teams still alive — off the bus"
       },
       {
         "week": 11,
@@ -261,7 +261,7 @@
         "score": 135.5,
         "aliveBefore": 5,
         "aliveAfter": 4,
-        "note": "Lowest Week 11 final score among teams still alive \u2014 off the bus. Last Ride re-entry lasted one week."
+        "note": "Lowest Week 11 final score among teams still alive — off the bus. Last Ride re-entry lasted one week."
       },
       {
         "week": 12,
@@ -271,7 +271,7 @@
         "score": 179.0,
         "aliveBefore": 4,
         "aliveAfter": 3,
-        "note": "Lowest Week 12 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 12 final score among teams still alive — off the bus"
       },
       {
         "week": 13,
@@ -281,7 +281,7 @@
         "score": 207.5,
         "aliveBefore": 3,
         "aliveAfter": 2,
-        "note": "Lowest Week 13 final score among teams still alive \u2014 off the bus"
+        "note": "Lowest Week 13 final score among teams still alive — off the bus"
       },
       {
         "week": 14,
@@ -291,7 +291,7 @@
         "score": 255.0,
         "aliveBefore": 2,
         "aliveAfter": 1,
-        "note": "Lowest Week 14 final score among teams still alive \u2014 off the bus. Mrs. Doubtpfizer is the last team on the bus and wins Survivor."
+        "note": "Lowest Week 14 final score among teams still alive — off the bus. Mrs. Doubtpfizer is the last team on the bus and wins Survivor."
       }
     ],
     "lastRide": {
@@ -308,7 +308,7 @@
         "teamA": "Substation",
         "teamBId": "lab",
         "teamB": "Little Ass Boys",
-        "note": "Week 10 Last Ride final \u2014 Substation 294, LAB 198. Substation won Last Ride and is back on the bus for Week 11. Last Ride is over."
+        "note": "Week 10 Last Ride final — Substation 294, LAB 198. Substation won Last Ride and is back on the bus for Week 11. Last Ride is over."
       },
       "aliveTeamIds": [],
       "results": [
@@ -321,7 +321,7 @@
           "loserTeamId": "dongers",
           "loser": "Drummond Dongers",
           "loserScore": 224,
-          "note": "Week 3 Last Ride opener \u2014 Slumlords stay alive; Dongers out of Last Ride for good"
+          "note": "Week 3 Last Ride opener — Slumlords stay alive; Dongers out of Last Ride for good"
         },
         {
           "week": 4,
@@ -332,7 +332,7 @@
           "loserTeamId": "slumlords",
           "loser": "Indian Trail Slumlords",
           "loserScore": 218.5,
-          "note": "Week 4 Last Ride \u2014 Morningside stay alive; Slumlords out of Last Ride for good"
+          "note": "Week 4 Last Ride — Morningside stay alive; Slumlords out of Last Ride for good"
         },
         {
           "week": 5,
@@ -343,7 +343,7 @@
           "loserTeamId": "morningside",
           "loser": "Morningside Muff Divers",
           "loserScore": 203,
-          "note": "Week 5 Last Ride \u2014 Saltese stay alive; Morningside out of Last Ride for good"
+          "note": "Week 5 Last Ride — Saltese stay alive; Morningside out of Last Ride for good"
         },
         {
           "week": 6,
@@ -354,7 +354,7 @@
           "loserTeamId": "ultron",
           "loser": "Ultron",
           "loserScore": 205.5,
-          "note": "Week 6 Last Ride \u2014 Saltese stay alive; Ultron out of Last Ride for good"
+          "note": "Week 6 Last Ride — Saltese stay alive; Ultron out of Last Ride for good"
         },
         {
           "week": 7,
@@ -365,7 +365,7 @@
           "loserTeamId": "saltese",
           "loser": "Saltese Slamm",
           "loserScore": 208.5,
-          "note": "Week 7 Last Ride \u2014 TTAB stay alive; Saltese out of Last Ride for good"
+          "note": "Week 7 Last Ride — TTAB stay alive; Saltese out of Last Ride for good"
         },
         {
           "week": 8,
@@ -376,7 +376,7 @@
           "loserTeamId": "ttab",
           "loser": "Towner Top Aga Bottom",
           "loserScore": 213.5,
-          "note": "Week 8 Last Ride \u2014 Goats stay alive; TTAB out of Last Ride for good"
+          "note": "Week 8 Last Ride — Goats stay alive; TTAB out of Last Ride for good"
         },
         {
           "week": 9,
@@ -387,7 +387,7 @@
           "loserTeamId": "goats",
           "loser": "Valley Old Goats",
           "loserScore": 195.5,
-          "note": "Week 9 Last Ride \u2014 Substation stay alive; Goats out of Last Ride for good"
+          "note": "Week 9 Last Ride — Substation stay alive; Goats out of Last Ride for good"
         },
         {
           "week": 10,
@@ -398,7 +398,7 @@
           "loserTeamId": "lab",
           "loser": "Little Ass Boys",
           "loserScore": 198.0,
-          "note": "Week 10 Last Ride (final week) \u2014 Substation wins Last Ride; LAB out of Last Ride for good. Substation gets a Week 11 re-entry shot."
+          "note": "Week 10 Last Ride (final week) — Substation wins Last Ride; LAB out of Last Ride for good. Substation gets a Week 11 re-entry shot."
         }
       ]
     },
@@ -407,7 +407,7 @@
         "week": 11,
         "teamId": "substation",
         "team": "Substation",
-        "note": "Last Ride winner (beat LAB 294\u2013198 in Week 10) is back on the bus for Week 11; 5 alive."
+        "note": "Last Ride winner (beat LAB 294–198 in Week 10) is back on the bus for Week 11; 5 alive."
       }
     ]
   },
@@ -427,7 +427,7 @@
           "team": "Eagleridge Eddie's",
           "teamShort": "Eddies",
           "value": "11-3",
-          "valueLabel": "11-3 \u00b7 3551.5 PF"
+          "valueLabel": "11-3 · 3551.5 PF"
         },
         {
           "rank": 2,
@@ -435,7 +435,7 @@
           "team": "Mrs. Doubtpfizer",
           "teamShort": "Doubtpfizer",
           "value": "9-5",
-          "valueLabel": "9-5 \u00b7 3746.5 PF"
+          "valueLabel": "9-5 · 3746.5 PF"
         },
         {
           "rank": 3,
@@ -443,10 +443,10 @@
           "team": "Valley Old Goats",
           "teamShort": "Goats",
           "value": "9-5",
-          "valueLabel": "9-5 \u00b7 3186.5 PF"
+          "valueLabel": "9-5 · 3186.5 PF"
         }
       ],
-      "note": "Live after Week 14 \u00b7 locks at season end"
+      "note": "Live after Week 14 · locks at season end"
     },
     "topPoints": {
       "key": "topPoints",
@@ -482,7 +482,7 @@
           "valueLabel": "3551.5"
         }
       ],
-      "note": "Live season PF \u00b7 locks at season end"
+      "note": "Live season PF · locks at season end"
     },
     "topOffensivePlayer": {
       "key": "topOffensivePlayer",
@@ -493,7 +493,7 @@
       "pos": "RB",
       "teamId": "slumlords",
       "team": "Indian Trail Slumlords",
-      "value": 422,
+      "value": 466,
       "leaders": [
         {
           "rank": 1,
@@ -502,8 +502,8 @@
           "teamId": "slumlords",
           "team": "Indian Trail Slumlords",
           "teamShort": "Slumlords",
-          "value": 422,
-          "valueLabel": "422"
+          "value": 466,
+          "valueLabel": "466"
         },
         {
           "rank": 2,
@@ -512,8 +512,8 @@
           "teamId": "dongers",
           "team": "Drummond Dongers",
           "teamShort": "Dongers",
-          "value": 417,
-          "valueLabel": "417"
+          "value": 434,
+          "valueLabel": "434"
         },
         {
           "rank": 3,
@@ -522,43 +522,43 @@
           "teamId": "dongers",
           "team": "Drummond Dongers",
           "teamShort": "Dongers",
-          "value": 385,
-          "valueLabel": "385"
+          "value": 404,
+          "valueLabel": "404"
         }
       ],
-      "note": "Live after Week 14 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end",
-      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, Scoring Category Tracked, 2026-12-15 ~9:35 AM PT (America/Los_Angeles) after Week 14 finals"
+      "note": "Live after Week 15 · Fantrax YTD All Taken Players (excl. free agents) · locks at season end",
+      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, sorted by FPts, 2026-12-22 ~9:05 AM PT (America/Los_Angeles) after Week 15 finals"
     },
     "topDefensivePlayer": {
       "key": "topDefensivePlayer",
       "label": "Top Defensive Player",
       "status": "live",
       "trackTop": 3,
-      "player": "Alex Singleton",
+      "player": "Nakobe Dean",
       "pos": "LB",
       "teamId": "doubtpfizer",
       "team": "Mrs. Doubtpfizer",
-      "value": 376,
+      "value": 393,
       "leaders": [
         {
           "rank": 1,
-          "player": "Alex Singleton",
-          "pos": "LB",
-          "teamId": "doubtpfizer",
-          "team": "Mrs. Doubtpfizer",
-          "teamShort": "Doubtpfizer",
-          "value": 376,
-          "valueLabel": "376"
-        },
-        {
-          "rank": 2,
           "player": "Nakobe Dean",
           "pos": "LB",
           "teamId": "doubtpfizer",
           "team": "Mrs. Doubtpfizer",
           "teamShort": "Doubtpfizer",
-          "value": 372,
-          "valueLabel": "372"
+          "value": 393,
+          "valueLabel": "393"
+        },
+        {
+          "rank": 2,
+          "player": "Alex Singleton",
+          "pos": "LB",
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "teamShort": "Doubtpfizer",
+          "value": 391,
+          "valueLabel": "391"
         },
         {
           "rank": 3,
@@ -567,12 +567,12 @@
           "teamId": "goats",
           "team": "Valley Old Goats",
           "teamShort": "Goats",
-          "value": 338,
-          "valueLabel": "338"
+          "value": 361,
+          "valueLabel": "361"
         }
       ],
-      "note": "Live after Week 14 \u00b7 Fantrax YTD All Taken Players (excl. free agents) \u00b7 locks at season end",
-      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, Scoring Category Tracked, 2026-12-15 ~9:35 AM PT (America/Los_Angeles) after Week 14 finals"
+      "note": "Live after Week 15 · Fantrax YTD All Taken Players (excl. free agents) · locks at season end",
+      "source": "Fantrax Players, 2026-27 Reg Season - YTD, All Taken Players (excl. free agents), Off/Def filters, sorted by FPts, 2026-12-22 ~9:05 AM PT (America/Los_Angeles) after Week 15 finals"
     }
   },
   "weekScores": {

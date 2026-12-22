@@ -1,86 +1,101 @@
 {
-  "updated": "2026-12-17",
-  "asOf": "2026-12-17",
-  "week": 14,
+  "updated": "2026-12-22",
+  "asOf": "2026-12-22 9:00 AM PT",
+  "week": 15,
   "season": 2026,
   "weekStatus": "final",
   "complete": true,
   "source": "Fantrax",
-  "note": "Week 14 FINAL recounted from Fantrax Standings (Results and Regular Season) Thu Dec 17 6:20 AM PT. Corrected stat revisions vs the Dec 15 archive: Eagleridge Eddie's 274->270, Towner Top Aga Bottom 283->284, Indian Trail Slumlords 223.5->224.5, Pocket Agents 231->230. Kitty Mrs. Doubtpfizer 326.5; survivor-low The Hypersecretors 255 (alive pool; eliminated).",
+  "note": "Week 15 FINAL (Playoffs Round 1 / Quarterfinals & Losers Bracket Round 1) read from Fantrax Live Scoring and Standings Playoffs/Losers Bracket tabs Tue Dec 22 ~9:00 AM PT. All 14 teams 14/14 played, 0 remaining. Little Ass Boys (242.5) and Ultron (212.5) had Losers Bracket Round 1 byes.",
   "kitty": {
     "team": "Doubtpfizer",
     "teamFull": "Mrs. Doubtpfizer",
     "teamId": "doubtpfizer",
-    "score": 326.5
+    "score": 352
   },
-  "survivorLowest": {
-    "team": "The Hypersecretors",
-    "teamId": "hyper",
-    "score": 255
-  },
+  "survivorLowest": null,
+  "byes": [
+    {
+      "team": "Little Ass Boys",
+      "teamId": "lab",
+      "score": 242.5,
+      "bracket": "consolation",
+      "note": "Losers Bracket Round 1 bye"
+    },
+    {
+      "team": "Ultron",
+      "teamId": "ultron",
+      "score": 212.5,
+      "bracket": "consolation",
+      "note": "Losers Bracket Round 1 bye"
+    }
+  ],
   "matchups": [
     {
-      "home": "Saltese Slamm",
-      "away": "Eagleridge Eddie's",
-      "homeScore": 217.5,
-      "awayScore": 270,
-      "winner": "Eagleridge Eddie's",
-      "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected from 274; standings and box score both show 270)"
-    },
-    {
-      "home": "Substation",
-      "away": "Ultron",
-      "homeScore": 293.5,
-      "awayScore": 207.5,
-      "winner": "Substation",
-      "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
-    },
-    {
-      "home": "Drummond Dongers",
+      "home": "Eagleridge Eddie's",
       "away": "The Hypersecretors",
-      "homeScore": 284,
-      "awayScore": 255,
-      "winner": "Drummond Dongers",
+      "homeScore": 232,
+      "awayScore": 256,
+      "winner": "The Hypersecretors",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
+      "round": "playoff",
+      "bracket": "playoff",
+      "notes": "Championship Quarterfinal (#8 def. #1) \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
+    },
+    {
+      "home": "Pocket Agents",
+      "away": "Towner Top Aga Bottom",
+      "homeScore": 223.5,
+      "awayScore": 271,
+      "winner": "Towner Top Aga Bottom",
+      "status": "final",
+      "round": "playoff",
+      "bracket": "playoff",
+      "notes": "Championship Quarterfinal (#5 def. #4) \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
     },
     {
       "home": "Mrs. Doubtpfizer",
-      "away": "Morningside Muff Divers",
-      "homeScore": 326.5,
-      "awayScore": 217.5,
+      "away": "Substation",
+      "homeScore": 352,
+      "awayScore": 230,
       "winner": "Mrs. Doubtpfizer",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
-    },
-    {
-      "home": "Indian Trail Slumlords",
-      "away": "Towner Top Aga Bottom",
-      "homeScore": 224.5,
-      "awayScore": 284,
-      "winner": "Towner Top Aga Bottom",
-      "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected TTAB 283->284, Slumlords 223.5->224.5)"
+      "round": "playoff",
+      "bracket": "playoff",
+      "notes": "Championship Quarterfinal (#2 def. #7) \u00b7 Week 15 high score (352) \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
     },
     {
       "home": "Valley Old Goats",
       "away": "Newman Lake Sleep Paralysis Demons",
-      "homeScore": 179,
-      "awayScore": 237,
-      "winner": "Newman Lake Sleep Paralysis Demons",
+      "homeScore": 243.5,
+      "awayScore": 215.5,
+      "winner": "Valley Old Goats",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Tue Dec 15 7:21 AM PT"
+      "round": "playoff",
+      "bracket": "playoff",
+      "notes": "Championship Quarterfinal (#3 def. #6) \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
     },
     {
-      "home": "Little Ass Boys",
-      "away": "Pocket Agents",
-      "homeScore": 214.5,
-      "awayScore": 230,
-      "winner": "Pocket Agents",
+      "home": "Morningside Muff Divers",
+      "away": "Saltese Slamm",
+      "homeScore": 204.5,
+      "awayScore": 177,
+      "winner": "Morningside Muff Divers",
       "status": "final",
-      "notes": "Fantrax Week 14 final · standings page Thu Dec 17 6:20 AM PT (corrected Pocket Agents 231->230)"
+      "round": "consolation",
+      "bracket": "consolation",
+      "notes": "Losers Bracket Round 1 \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
+    },
+    {
+      "home": "Indian Trail Slumlords",
+      "away": "Drummond Dongers",
+      "homeScore": 257.5,
+      "awayScore": 210,
+      "winner": "Indian Trail Slumlords",
+      "status": "final",
+      "round": "consolation",
+      "bracket": "consolation",
+      "notes": "Losers Bracket Round 1 \u00b7 Fantrax Week 15 final Tue Dec 22 ~9:00 AM PT"
     }
   ]
 }

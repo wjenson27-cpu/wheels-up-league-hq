@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-22",
   "season": 2026,
-  "source": "Format read from data/history.json and data/h2h-history.json (2024-2025 Fantrax seasons): 8-team playoffs, no byes, one-week rounds in Weeks 15-17. Not yet confirmed for 2026. Pairings, seeds, and scores come from Fantrax through the sync; nothing here is a result.",
+  "source": "Confirmed from Fantrax Playoffs & Losers Bracket tabs Tue Dec 22 ~9:00 AM PT: 8-team Championship playoffs, no byes, Weeks 15-17. Week 15 Quarterfinals final; Week 16 Semifinals set.",
   "format": {
     "teams": 8,
     "byes": 0,
     "regularSeasonWeeks": 14,
-    "confirmed": false
+    "confirmed": true
   },
   "rounds": [
     {
@@ -28,8 +28,78 @@
       "games": 1
     }
   ],
-  "seeds": [],
-  "weeks": {},
+  "seeds": [
+    "eddies",
+    "doubtpfizer",
+    "goats",
+    "pocket",
+    "ttab",
+    "newman",
+    "substation",
+    "hyper"
+  ],
+  "weeks": {
+    "15": [
+      {
+        "teams": [
+          "hyper",
+          "eddies"
+        ],
+        "bracket": "playoff"
+      },
+      {
+        "teams": [
+          "ttab",
+          "pocket"
+        ],
+        "bracket": "playoff"
+      },
+      {
+        "teams": [
+          "substation",
+          "doubtpfizer"
+        ],
+        "bracket": "playoff"
+      },
+      {
+        "teams": [
+          "newman",
+          "goats"
+        ],
+        "bracket": "playoff"
+      },
+      {
+        "teams": [
+          "saltese",
+          "morningside"
+        ],
+        "bracket": "consolation"
+      },
+      {
+        "teams": [
+          "dongers",
+          "slumlords"
+        ],
+        "bracket": "consolation"
+      }
+    ],
+    "16": [
+      {
+        "teams": [
+          "hyper",
+          "ttab"
+        ],
+        "bracket": "playoff"
+      },
+      {
+        "teams": [
+          "goats",
+          "doubtpfizer"
+        ],
+        "bracket": "playoff"
+      }
+    ]
+  },
   "notes": [
     "seeds: optional Fantrax playoff seeds, 1-seed first, as club names or team ids. Empty = use final Week 1-14 standings once all 14 weeks are posted; before that the site shows TBD.",
     "weeks: optional Fantrax pairings per playoff week, e.g. \"15\": [{ \"teams\": [\"Ultron\", \"Substation\"], \"bracket\": \"playoff\" }]. bracket is playoff, third, or consolation. Pairings in data/schedule.json weeks or data/livescoring-wN.json are read too."

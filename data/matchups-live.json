@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "week": 15,
-  "weekStart": "2026-12-17",
-  "weekEnd": "2026-12-23",
-  "windowLabel": "Dec 17 – Dec 23, 2026",
+  "week": 16,
+  "weekStart": "2026-12-24",
+  "weekEnd": "2026-12-30",
+  "windowLabel": "Dec 24 – Dec 30, 2026",
   "timezone": "PT",
   "asOf": "2026-12-17 5:53 AM PT",
   "status": "scheduled",
@@ -25,21 +25,100 @@
     "data/playoffs.json",
     "data/matchups-live.overlay.json"
   ],
-  "matchups": [],
+  "matchups": [
+    {
+      "id": "w16-goats-doubtpfizer",
+      "featured": true,
+      "status": "scheduled",
+      "place": "vs",
+      "sideA": {
+        "teamId": "goats",
+        "name": "Valley Old Goats",
+        "color": "#D97706",
+        "logo": "img/logos/goats.jpg",
+        "record": "9-5",
+        "lineupSet": true,
+        "score": null,
+        "projection": null,
+        "playersLeft": null,
+        "playersDone": null,
+        "playersInProgress": null,
+        "minutesRemaining": null,
+        "seed": 3
+      },
+      "sideB": {
+        "teamId": "doubtpfizer",
+        "name": "Mrs. Doubtpfizer",
+        "color": "#EC4899",
+        "logo": "img/logos/doubtpfizer.jpg",
+        "record": "9-5",
+        "lineupSet": true,
+        "score": null,
+        "projection": null,
+        "playersLeft": null,
+        "playersDone": null,
+        "playersInProgress": null,
+        "minutesRemaining": null,
+        "seed": 2
+      },
+      "winProb": null,
+      "bracket": "playoff",
+      "round": "r2"
+    },
+    {
+      "id": "w16-hyper-ttab",
+      "featured": false,
+      "status": "scheduled",
+      "place": "vs",
+      "sideA": {
+        "teamId": "hyper",
+        "name": "The Hypersecretors",
+        "color": "#14B8A6",
+        "logo": "img/logos/hyper.jpg",
+        "record": "6-8",
+        "lineupSet": true,
+        "score": null,
+        "projection": null,
+        "playersLeft": null,
+        "playersDone": null,
+        "playersInProgress": null,
+        "minutesRemaining": null,
+        "seed": 8
+      },
+      "sideB": {
+        "teamId": "ttab",
+        "name": "TTAB",
+        "color": "#A78BFA",
+        "logo": "img/logos/ttab.jpg",
+        "record": "8-6",
+        "lineupSet": true,
+        "score": null,
+        "projection": null,
+        "playersLeft": null,
+        "playersDone": null,
+        "playersInProgress": null,
+        "minutesRemaining": null,
+        "seed": 5
+      },
+      "winProb": null,
+      "bracket": "playoff",
+      "round": "r2"
+    }
+  ],
   "playoff": {
     "active": true,
     "teams": 8,
     "byes": 0,
-    "formatConfirmed": false,
+    "formatConfirmed": true,
     "regularSeasonWeeks": 14,
     "round": {
-      "week": 15,
-      "key": "r1",
-      "label": "Quarterfinals",
-      "games": 4
+      "week": 16,
+      "key": "r2",
+      "label": "Semifinals",
+      "games": 2
     },
-    "published": false,
-    "seedsSource": "standings",
+    "published": true,
+    "seedsSource": "fantrax",
     "seeds": [
       {
         "seed": 1,
@@ -91,79 +170,79 @@
         "windowLabel": "Dec 17 – Dec 23, 2026",
         "slots": [
           {
-            "id": "w15-tbd-1",
+            "id": "w15-hyper-eddies",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "final",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
-              "win": false
+              "teamId": "hyper",
+              "name": "The Hypersecretors",
+              "seed": 8,
+              "score": 256,
+              "win": true
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
+              "teamId": "eddies",
+              "name": "Eagleridge Eddie's",
+              "seed": 1,
+              "score": 232,
               "win": false
             }
           },
           {
-            "id": "w15-tbd-2",
+            "id": "w15-ttab-pocket",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "final",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
-              "win": false
+              "teamId": "ttab",
+              "name": "TTAB",
+              "seed": 5,
+              "score": 271,
+              "win": true
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
+              "teamId": "pocket",
+              "name": "Pocket Agents",
+              "seed": 4,
+              "score": 223.5,
               "win": false
             }
           },
           {
-            "id": "w15-tbd-3",
+            "id": "w15-substation-doubtpfizer",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "final",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
+              "teamId": "substation",
+              "name": "Substation",
+              "seed": 7,
+              "score": 230,
               "win": false
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
-              "win": false
+              "teamId": "doubtpfizer",
+              "name": "Mrs. Doubtpfizer",
+              "seed": 2,
+              "score": 352,
+              "win": true
             }
           },
           {
-            "id": "w15-tbd-4",
+            "id": "w15-newman-goats",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "final",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
+              "teamId": "newman",
+              "name": "Newman Lake Sleep Paralysis Demons",
+              "seed": 6,
+              "score": 215.5,
               "win": false
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
-              "score": null,
-              "win": false
+              "teamId": "goats",
+              "name": "Valley Old Goats",
+              "seed": 3,
+              "score": 243.5,
+              "win": true
             }
           }
         ]
@@ -176,39 +255,39 @@
         "windowLabel": "Dec 24 – Dec 30, 2026",
         "slots": [
           {
-            "id": "w16-tbd-1",
+            "id": "w16-goats-doubtpfizer",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "scheduled",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
+              "teamId": "goats",
+              "name": "Valley Old Goats",
+              "seed": 3,
               "score": null,
               "win": false
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
+              "teamId": "doubtpfizer",
+              "name": "Mrs. Doubtpfizer",
+              "seed": 2,
               "score": null,
               "win": false
             }
           },
           {
-            "id": "w16-tbd-2",
+            "id": "w16-hyper-ttab",
             "kind": "playoff",
-            "status": "tbd",
+            "status": "scheduled",
             "sideA": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
+              "teamId": "hyper",
+              "name": "The Hypersecretors",
+              "seed": 8,
               "score": null,
               "win": false
             },
             "sideB": {
-              "teamId": null,
-              "name": "TBD",
-              "seed": null,
+              "teamId": "ttab",
+              "name": "TTAB",
+              "seed": 5,
               "score": null,
               "win": false
             }
@@ -248,43 +327,67 @@
       "games": [],
       "teams": [
         {
-          "teamId": "lab",
-          "name": "Little Ass Boys",
-          "seed": 9,
-          "status": "out"
+          "teamId": "eddies",
+          "name": "Eagleridge Eddie's",
+          "seed": 1,
+          "status": "eliminated"
         },
         {
-          "teamId": "ultron",
-          "name": "Ultron",
-          "seed": 10,
-          "status": "out"
+          "teamId": "pocket",
+          "name": "Pocket Agents",
+          "seed": 4,
+          "status": "eliminated"
         },
         {
-          "teamId": "saltese",
-          "name": "Saltese Slamm",
-          "seed": 11,
-          "status": "out"
+          "teamId": "newman",
+          "name": "Newman Lake Sleep Paralysis Demons",
+          "seed": 6,
+          "status": "eliminated"
+        },
+        {
+          "teamId": "substation",
+          "name": "Substation",
+          "seed": 7,
+          "status": "eliminated"
         },
         {
           "teamId": "dongers",
           "name": "Drummond Dongers",
-          "seed": 12,
-          "status": "out"
+          "seed": null,
+          "status": "idle"
         },
         {
           "teamId": "slumlords",
           "name": "Indian Trail Slumlords",
-          "seed": 13,
-          "status": "out"
+          "seed": null,
+          "status": "idle"
+        },
+        {
+          "teamId": "lab",
+          "name": "Little Ass Boys",
+          "seed": null,
+          "status": "idle"
         },
         {
           "teamId": "morningside",
           "name": "Morningside Muff Divers",
-          "seed": 14,
-          "status": "out"
+          "seed": null,
+          "status": "idle"
+        },
+        {
+          "teamId": "saltese",
+          "name": "Saltese Slamm",
+          "seed": null,
+          "status": "idle"
+        },
+        {
+          "teamId": "ultron",
+          "name": "Ultron",
+          "seed": null,
+          "status": "idle"
         }
       ]
     },
-    "expectedMatchups": 0
+    "expectedMatchups": 2
   }
 }
