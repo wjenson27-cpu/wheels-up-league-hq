@@ -145,6 +145,15 @@
       "winnerShort": "Doubtpfizer",
       "score": 326.5,
       "note": "Highest Week 14 final score"
+    },
+    {
+      "week": 15,
+      "status": "final",
+      "winnerTeamId": "doubtpfizer",
+      "winner": "Mrs. Doubtpfizer",
+      "winnerShort": "Doubtpfizer",
+      "score": 352.0,
+      "note": "Highest Week 15 final score"
     }
   ],
   "survivor": {
@@ -1582,6 +1591,78 @@
         "teamId": "goats",
         "team": "Valley Old Goats",
         "score": 179.0
+      }
+    ],
+    "15": [
+      {
+        "teamId": "doubtpfizer",
+        "team": "Mrs. Doubtpfizer",
+        "score": 352.0
+      },
+      {
+        "teamId": "ttab",
+        "team": "Towner Top Aga Bottom",
+        "score": 271.0
+      },
+      {
+        "teamId": "slumlords",
+        "team": "Indian Trail Slumlords",
+        "score": 257.5
+      },
+      {
+        "teamId": "hyper",
+        "team": "The Hypersecretors",
+        "score": 256.0
+      },
+      {
+        "teamId": "goats",
+        "team": "Valley Old Goats",
+        "score": 243.5
+      },
+      {
+        "teamId": "lab",
+        "team": "Little Ass Boys",
+        "score": 242.5
+      },
+      {
+        "teamId": "eddies",
+        "team": "Eagleridge Eddie's",
+        "score": 232.0
+      },
+      {
+        "teamId": "substation",
+        "team": "Substation",
+        "score": 230.0
+      },
+      {
+        "teamId": "pocket",
+        "team": "Pocket Agents",
+        "score": 223.5
+      },
+      {
+        "teamId": "newman",
+        "team": "Newman Lake Sleep Paralysis Demons",
+        "score": 215.5
+      },
+      {
+        "teamId": "ultron",
+        "team": "Ultron",
+        "score": 212.5
+      },
+      {
+        "teamId": "dongers",
+        "team": "Drummond Dongers",
+        "score": 210.0
+      },
+      {
+        "teamId": "morningside",
+        "team": "Morningside Muff Divers",
+        "score": 204.5
+      },
+      {
+        "teamId": "saltese",
+        "team": "Saltese Slamm",
+        "score": 177.0
       }
     ]
   },
