@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="wu-hq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Wheels Up · 2026 Wrapped · Flight Log</title>
+  <link rel="icon" href="../img/wu-mark.png" type="image/png" />
+  <link rel="apple-touch-icon" href="../img/wu-mark.png" />
+  <meta name="description" content="Wheels Up HQ 2026 Wrapped flight log through Week 15. Preview." />
+  <meta property="og:title" content="Wheels Up · 2026 Wrapped · Flight Log" />
+  <meta property="og:description" content="2026 Wrapped through Week 15. Preview." />
+  <meta property="og:image" content="../img/wu-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system-tokens.css" />
+  <link rel="stylesheet" href="../css/wrapped-2026.css" />
+</head>
+<body class="wu-wrapped">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div id="landing" class="landing" hidden>
+    <header class="landing-hero">
+      <a class="hq-back" href="../index.html">Wheels Up HQ</a>
+      <img class="wu-mark" src="../img/wu-mark.png" width="72" height="72" alt="Wheels Up" />
+      <p class="kicker">WHEELS UP · 2026 WRAPPED · FLIGHT LOG · WEEKS 1–15</p>
+      <h1>2026 Flight Log</h1>
+      <p class="lede">Tap through the league story, or jump straight into a team boarding pass.</p>
+      <p class="preview-badge">Wheels Up HQ · 2026 Wrapped · through Week 15 · PREVIEW</p>
+      <button type="button" class="play-league" id="playLeague">Play League-Wide Wrapped</button>
+    </header>
+
+    <main id="main-content" class="landing-main">
+      <h2 class="grid-title">Team stories</h2>
+      <p class="grid-help">Fourteen crests. Team code only.</p>
+      <div class="team-grid" id="teamGrid" role="list"></div>
+    </main>
+
+    <footer class="preview-footer">Wheels Up HQ · 2026 Wrapped · through Week 15 · PREVIEW</footer>
+  </div>
+
+  <div id="story" class="story" hidden>
+    <div class="story-progress" id="storyProgress" aria-hidden="true"></div>
+    <div class="story-top">
+      <button type="button" class="story-close" id="storyClose" aria-label="Back to Wrapped home">Close</button>
+      <p class="story-label" id="storyLabel">League-Wide</p>
+    </div>
+    <div class="story-stage" id="storyStage" tabindex="0" aria-live="polite"></div>
+    <div class="story-controls">
+      <button type="button" class="story-nav" id="storyPrev">Prev</button>
+      <button type="button" class="story-nav" id="storyNext">Next</button>
+    </div>
+    <p class="preview-footer story-footer">Wheels Up HQ · 2026 Wrapped · through Week 15 · PREVIEW</p>
+    <button type="button" class="tap-zone tap-left" id="tapLeft" aria-label="Previous slide"></button>
+    <button type="button" class="tap-zone tap-right" id="tapRight" aria-label="Next slide"></button>
+  </div>
+
+  <p class="load-error" id="loadError" hidden>The 2026 Wrapped flight log could not load. Refresh to try again.</p>
+
+  <script src="../js/wrapped-2026.js"></script>
+</body>
+</html>

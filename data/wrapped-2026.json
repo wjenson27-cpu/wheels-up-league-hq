@@ -1,0 +1,6135 @@
+{
+  "meta": {
+    "season": 2026,
+    "generatedAt": "2026-12-25 1:55 PM PT",
+    "throughWeek": 15,
+    "status": "Regular season + Week 15 Quarterfinals complete; Weeks 16–17 Championship/Chumpionship slots ready to snap in after Dec 29–30",
+    "sources": [
+      "data/teams.json (identity, colors, logos, official standings snapshot)",
+      "data/playoffs.json (seeds, brackets, Week 16 pairings)",
+      "data/matchups-live.json (Week 16 status)",
+      "data/scores-w1-2026.json (asOf 2026-09-15)",
+      "data/scores-w2-2026.json (asOf 2026-09-22)",
+      "data/scores-w3-2026.json (asOf 2026-09-29)",
+      "data/scores-w4-2026.json (asOf 2026-10-06)",
+      "data/scores-w5-2026.json (asOf 2026-10-13)",
+      "data/scores-w6-2026.json (asOf 2026-10-20)",
+      "data/scores-w7-2026.json (asOf 2026-10-27)",
+      "data/scores-w8-2026.json (asOf 2026-11-03)",
+      "data/scores-w9-2026.json (asOf 2026-11-10)",
+      "data/scores-w10-2026.json (asOf 2026-11-17)",
+      "data/scores-w11-2026.json (asOf 2026-11-24)",
+      "data/scores-w12-2026.json (asOf 2026-12-04)",
+      "data/scores-w13-2026.json (asOf 2026-12-08)",
+      "data/scores-w14-2026.json (asOf 2026-12-17)",
+      "data/scores-w15-2026.json (asOf 2026-12-22 9:00 AM PT)",
+      "data/awards.json (weeklyKitty, survivor, yearly, weekScores, weeklyTopPlayers)",
+      "data/faab.json (teamBalances, claims)",
+      "data/trades.json (completed trades)",
+      "data/transactions.json (items)",
+      "data/rankings.json + data/rankings-w*-2026*.json + git history of data/rankings.json (weekly boards)",
+      "data/recaps.json (storylines)",
+      "data/history.json (rings, podiums, careers through 2025)",
+      "data/h2h-history.json (2024-2025 head-to-head games)",
+      "data/rosters/*.json (FAAB left cross-check, pending-claim check)",
+      "fantrax-2026-player-mvps.json (Fantrax YTD player MVPs, asOf Dec 25, 2026 1:54 PM PT)"
+    ],
+    "sourceFreshness": {
+      "scoresThrough": "Week 15",
+      "faabTradesTransactionsRosters": "2026-12-23 9:40 AM PT",
+      "playoffs": "Confirmed from Fantrax Playoffs & Losers Bracket tabs Tue Dec 22 ~9:00 AM PT: 8-team Championship playoffs, no byes, Weeks 15-17. Week 15 Quarterfinals final; Week 16 Semifinals set. Fantrax check Wed Dec 23 9:40 AM PT: only the 2 Championship Semifinals are posted for Week 16; Consolation/Losers Bracket Week 16 matchups are not posted on Fantrax yet.",
+      "playerMvps": "Dec 25, 2026 1:54 PM PT"
+    },
+    "definitions": {
+      "regularSeason": "Weeks 1-14, recounted from data/scores-wN-2026.json",
+      "allPlay": "Each week, a team plays every other team on score; 13 opponents x 14 weeks = 182 all-play games. Ties count half.",
+      "expectedWins": "all-play win pct x 14",
+      "luckDelta": "actual regular-season wins minus expected wins",
+      "medianRecord": "weekly wins/losses vs the median score of all 14 teams that week",
+      "powerRankings": "Boards labeled by the week they preview. Week 4 has no board on disk or in git history. Week 14 board is the unpublished draft (never published to rankings.json)."
+    },
+    "rankingBoardsUsed": {
+      "1": {
+        "source": "data/rankings-w1-2026.json",
+        "published": true
+      },
+      "2": {
+        "source": "data/rankings-w2-2026.DRAFT.json",
+        "published": false
+      },
+      "3": {
+        "source": "data/rankings-w3-2026.DRAFT.json",
+        "published": false
+      },
+      "5": {
+        "source": "git history of data/rankings.json @ bf592b9 (published board, file not kept on disk)",
+        "published": true
+      },
+      "6": {
+        "source": "git history of data/rankings.json @ 0fadd53 (published board, file not kept on disk)",
+        "published": true
+      },
+      "7": {
+        "source": "data/rankings-w7-2026.DRAFT.json",
+        "published": false
+      },
+      "8": {
+        "source": "data/rankings-w8-2026.DRAFT.json",
+        "published": false
+      },
+      "9": {
+        "source": "data/rankings-w9-2026.DRAFT.json",
+        "published": false
+      },
+      "10": {
+        "source": "data/rankings-w10-2026.DRAFT.json",
+        "published": false
+      },
+      "11": {
+        "source": "data/rankings-w11-2026.DRAFT.json",
+        "published": false
+      },
+      "12": {
+        "source": "data/rankings-w12-2026.DRAFT.json",
+        "published": false
+      },
+      "13": {
+        "source": "data/rankings-w13-2026.DRAFT.json",
+        "published": false
+      },
+      "14": {
+        "source": "data/rankings-w14-2026.DRAFT.json",
+        "published": false
+      },
+      "15": {
+        "source": "data/rankings.json",
+        "published": true
+      }
+    },
+    "rankingBoardsMissing": [
+      4
+    ]
+  },
+  "leagueWide": {
+    "headlineTotals": {
+      "totalPointsRegularSeasonW1to14": 46703.5,
+      "totalPointsThroughWeek": 50031,
+      "throughWeek": 15,
+      "completedTradesOfficial": 55,
+      "handshakeDealsNotOnFantrax": 4,
+      "transactionLogRows": 1347,
+      "transactionLogRowsByType": {
+        "DROP": 506,
+        "ADD": 507,
+        "TRADE": 36,
+        "ADD/DROP": 294,
+        "FAAB": 2,
+        "TRADE BLOCK": 1,
+        "DRAFT": 1
+      },
+      "faabSpentOnClaims": 1490,
+      "paidClaims": 223
+    },
+    "biggestSingleWeekScore": {
+      "regularSeason": [
+        {
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "week": 4,
+          "pts": 361,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "note": null
+        }
+      ],
+      "throughWeek": [
+        {
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "week": 4,
+          "pts": 361,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "note": null
+        }
+      ]
+    },
+    "lowestSingleWeekScore": {
+      "regularSeason": [
+        {
+          "teamId": "substation",
+          "team": "Substation",
+          "week": 11,
+          "pts": 135.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "note": null
+        }
+      ],
+      "throughWeek": [
+        {
+          "teamId": "substation",
+          "team": "Substation",
+          "week": 11,
+          "pts": 135.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "note": null
+        }
+      ]
+    },
+    "closestNailBiter": {
+      "regularSeason": [
+        {
+          "week": 6,
+          "bracket": "regular",
+          "winnerId": "goats",
+          "winner": "Valley Old Goats",
+          "winnerPts": 189.5,
+          "loserId": "ttab",
+          "loser": "Towner Top Aga Bottom",
+          "loserPts": 186.5,
+          "margin": 3
+        },
+        {
+          "week": 13,
+          "bracket": "regular",
+          "winnerId": "newman",
+          "winner": "Newman Lake Sleep Paralysis Demons",
+          "winnerPts": 219,
+          "loserId": "ttab",
+          "loser": "Towner Top Aga Bottom",
+          "loserPts": 216,
+          "margin": 3
+        }
+      ],
+      "throughWeek": [
+        {
+          "week": 6,
+          "bracket": "regular",
+          "winnerId": "goats",
+          "winner": "Valley Old Goats",
+          "winnerPts": 189.5,
+          "loserId": "ttab",
+          "loser": "Towner Top Aga Bottom",
+          "loserPts": 186.5,
+          "margin": 3
+        },
+        {
+          "week": 13,
+          "bracket": "regular",
+          "winnerId": "newman",
+          "winner": "Newman Lake Sleep Paralysis Demons",
+          "winnerPts": 219,
+          "loserId": "ttab",
+          "loser": "Towner Top Aga Bottom",
+          "loserPts": 216,
+          "margin": 3
+        }
+      ]
+    },
+    "biggestBlowout": {
+      "regularSeason": [
+        {
+          "week": 10,
+          "bracket": "regular",
+          "winnerId": "doubtpfizer",
+          "winner": "Mrs. Doubtpfizer",
+          "winnerPts": 341.5,
+          "loserId": "saltese",
+          "loser": "Saltese Slamm",
+          "loserPts": 179.5,
+          "margin": 162
+        }
+      ],
+      "throughWeek": [
+        {
+          "week": 10,
+          "bracket": "regular",
+          "winnerId": "doubtpfizer",
+          "winner": "Mrs. Doubtpfizer",
+          "winnerPts": 341.5,
+          "loserId": "saltese",
+          "loser": "Saltese Slamm",
+          "loserPts": 179.5,
+          "margin": 162
+        }
+      ]
+    },
+    "topFaabSplurges": [
+      {
+        "teamId": "morningside",
+        "team": "Morningside Muff Divers",
+        "player": "Ollie Gordon",
+        "amount": 65,
+        "date": "2026-09-30",
+        "week": 4,
+        "weekBasis": "note"
+      },
+      {
+        "teamId": "dongers",
+        "team": "Drummond Dongers",
+        "player": "Isaiah McDuffie",
+        "amount": 42,
+        "date": "2026-10-07",
+        "week": 5,
+        "weekBasis": "note"
+      },
+      {
+        "teamId": "ultron",
+        "team": "Ultron",
+        "player": "Bryce Young",
+        "amount": 41,
+        "date": "2026-09-23",
+        "week": 3,
+        "weekBasis": "note"
+      },
+      {
+        "teamId": "saltese",
+        "team": "Saltese Slamm",
+        "player": "Denzel Boston",
+        "amount": 31,
+        "date": "2026-09-23",
+        "week": 3,
+        "weekBasis": "note"
+      },
+      {
+        "teamId": "ultron",
+        "team": "Ultron",
+        "player": "Dallas Turner",
+        "amount": 31,
+        "date": "2026-09-23",
+        "week": 3,
+        "weekBasis": "note"
+      }
+    ],
+    "weeklyKittyLeaderboard": {
+      "weeks": [
+        {
+          "week": 1,
+          "teamId": "ttab",
+          "team": "Towner Top Aga Bottom",
+          "score": 315.0
+        },
+        {
+          "week": 2,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "score": 322.5
+        },
+        {
+          "week": 3,
+          "teamId": "slumlords",
+          "team": "Indian Trail Slumlords",
+          "score": 299.0
+        },
+        {
+          "week": 4,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "score": 361.0
+        },
+        {
+          "week": 5,
+          "teamId": "lab",
+          "team": "Little Ass Boys",
+          "score": 299.5
+        },
+        {
+          "week": 6,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "score": 262.5
+        },
+        {
+          "week": 7,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "score": 311.5
+        },
+        {
+          "week": 8,
+          "teamId": "newman",
+          "team": "Newman Lake Sleep Paralysis Demons",
+          "score": 317.5
+        },
+        {
+          "week": 9,
+          "teamId": "hyper",
+          "team": "The Hypersecretors",
+          "score": 296.5
+        },
+        {
+          "week": 10,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "score": 341.5
+        },
+        {
+          "week": 11,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "score": 298.0
+        },
+        {
+          "week": 12,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "score": 334.5
+        },
+        {
+          "week": 13,
+          "teamId": "eddies",
+          "team": "The Eddies",
+          "score": 275.0
+        },
+        {
+          "week": 14,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "score": 326.5
+        },
+        {
+          "week": 15,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "score": 352.0
+        }
+      ],
+      "winsByTeam": [
+        {
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer",
+          "wins": 5
+        },
+        {
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "wins": 4
+        },
+        {
+          "teamId": "ttab",
+          "team": "Towner Top Aga Bottom",
+          "wins": 1
+        },
+        {
+          "teamId": "slumlords",
+          "team": "Indian Trail Slumlords",
+          "wins": 1
+        },
+        {
+          "teamId": "lab",
+          "team": "Little Ass Boys",
+          "wins": 1
+        },
+        {
+          "teamId": "newman",
+          "team": "Newman Lake Sleep Paralysis Demons",
+          "wins": 1
+        },
+        {
+          "teamId": "hyper",
+          "team": "The Hypersecretors",
+          "wins": 1
+        },
+        {
+          "teamId": "eddies",
+          "team": "The Eddies",
+          "wins": 1
+        }
+      ],
+      "cashNote": "HQ awards data records kitty winners and scores, not dollar amounts."
+    },
+    "survivorTimeline": {
+      "eliminations": [
+        {
+          "week": 1,
+          "teamId": "slumlords",
+          "team": "Indian Trail Slumlords",
+          "score": 176.5
+        },
+        {
+          "week": 2,
+          "teamId": "dongers",
+          "team": "Drummond Dongers",
+          "score": 158.5
+        },
+        {
+          "week": 3,
+          "teamId": "morningside",
+          "team": "Morningside Muff Divers",
+          "score": 144
+        },
+        {
+          "week": 4,
+          "teamId": "saltese",
+          "team": "Saltese Slamm",
+          "score": 206.5
+        },
+        {
+          "week": 5,
+          "teamId": "ultron",
+          "team": "Ultron",
+          "score": 207
+        },
+        {
+          "week": 6,
+          "teamId": "ttab",
+          "team": "Towner Top Aga Bottom",
+          "score": 186.5
+        },
+        {
+          "week": 7,
+          "teamId": "goats",
+          "team": "Valley Old Goats",
+          "score": 203.5
+        },
+        {
+          "week": 8,
+          "teamId": "substation",
+          "team": "Substation",
+          "score": 203.5
+        },
+        {
+          "week": 9,
+          "teamId": "lab",
+          "team": "Little Ass Boys",
+          "score": 214.5
+        },
+        {
+          "week": 10,
+          "teamId": "newman",
+          "team": "Newman Lake Sleep Paralysis Demons",
+          "score": 201.0
+        },
+        {
+          "week": 11,
+          "teamId": "substation",
+          "team": "Substation",
+          "score": 135.5
+        },
+        {
+          "week": 12,
+          "teamId": "eddies",
+          "team": "The Eddies",
+          "score": 179.0
+        },
+        {
+          "week": 13,
+          "teamId": "pocket",
+          "team": "Pocket Agents",
+          "score": 207.5
+        },
+        {
+          "week": 14,
+          "teamId": "hyper",
+          "team": "The Hypersecretors",
+          "score": 255.0
+        }
+      ],
+      "reentries": [
+        {
+          "week": 11,
+          "teamId": "substation",
+          "team": "Substation"
+        }
+      ],
+      "lastRideResults": [
+        {
+          "week": 3,
+          "winnerId": "slumlords",
+          "winner": "Indian Trail Slumlords",
+          "winnerScore": 299,
+          "loserId": "dongers",
+          "loser": "Drummond Dongers",
+          "loserScore": 224
+        },
+        {
+          "week": 4,
+          "winnerId": "morningside",
+          "winner": "Morningside Muff Divers",
+          "winnerScore": 223.5,
+          "loserId": "slumlords",
+          "loser": "Indian Trail Slumlords",
+          "loserScore": 218.5
+        },
+        {
+          "week": 5,
+          "winnerId": "saltese",
+          "winner": "Saltese Slamm",
+          "winnerScore": 209,
+          "loserId": "morningside",
+          "loser": "Morningside Muff Divers",
+          "loserScore": 203
+        },
+        {
+          "week": 6,
+          "winnerId": "saltese",
+          "winner": "Saltese Slamm",
+          "winnerScore": 259,
+          "loserId": "ultron",
+          "loser": "Ultron",
+          "loserScore": 205.5
+        },
+        {
+          "week": 7,
+          "winnerId": "ttab",
+          "winner": "Towner Top Aga Bottom",
+          "winnerScore": 255.5,
+          "loserId": "saltese",
+          "loser": "Saltese Slamm",
+          "loserScore": 208.5
+        },
+        {
+          "week": 8,
+          "winnerId": "goats",
+          "winner": "Valley Old Goats",
+          "winnerScore": 253.0,
+          "loserId": "ttab",
+          "loser": "Towner Top Aga Bottom",
+          "loserScore": 213.5
+        },
+        {
+          "week": 9,
+          "winnerId": "substation",
+          "winner": "Substation",
+          "winnerScore": 280.5,
+          "loserId": "goats",
+          "loser": "Valley Old Goats",
+          "loserScore": 195.5
+        },
+        {
+          "week": 10,
+          "winnerId": "substation",
+          "winner": "Substation",
+          "winnerScore": 294.0,
+          "loserId": "lab",
+          "loser": "Little Ass Boys",
+          "loserScore": 198.0
+        }
+      ],
+      "aliveTeamIds": [
+        "doubtpfizer"
+      ],
+      "winner": "Mrs. Doubtpfizer"
+    },
+    "seasonAwardLeaders": {
+      "topRecord": {
+        "label": "Top Record",
+        "status": "live",
+        "leaders": [
+          {
+            "rank": 1,
+            "teamId": "eddies",
+            "team": "The Eddies",
+            "teamShort": "Eddies",
+            "value": "11-3",
+            "valueLabel": "11-3 · 3551.5 PF"
+          },
+          {
+            "rank": 2,
+            "teamId": "doubtpfizer",
+            "team": "Mrs. Doubtpfizer",
+            "teamShort": "Doubtpfizer",
+            "value": "9-5",
+            "valueLabel": "9-5 · 3746.5 PF"
+          },
+          {
+            "rank": 3,
+            "teamId": "goats",
+            "team": "Valley Old Goats",
+            "teamShort": "Goats",
+            "value": "9-5",
+            "valueLabel": "9-5 · 3186.5 PF"
+          }
+        ]
+      },
+      "topPoints": {
+        "label": "Top Points",
+        "status": "live",
+        "leaders": [
+          {
+            "rank": 1,
+            "teamId": "doubtpfizer",
+            "team": "Mrs. Doubtpfizer",
+            "teamShort": "Doubtpfizer",
+            "value": 3746.5,
+            "valueLabel": "3746.5"
+          },
+          {
+            "rank": 2,
+            "teamId": "pocket",
+            "team": "Pocket Agents",
+            "teamShort": "Pocket",
+            "value": 3632,
+            "valueLabel": "3632"
+          },
+          {
+            "rank": 3,
+            "teamId": "eddies",
+            "team": "The Eddies",
+            "teamShort": "Eddies",
+            "value": 3551.5,
+            "valueLabel": "3551.5"
+          }
+        ]
+      },
+      "topOffensivePlayer": {
+        "label": "Top Offensive Player",
+        "status": "live",
+        "leaders": [
+          {
+            "rank": 1,
+            "player": "Jahmyr Gibbs",
+            "pos": "RB",
+            "teamId": "slumlords",
+            "team": "Indian Trail Slumlords",
+            "teamShort": "Slumlords",
+            "value": 466,
+            "valueLabel": "466"
+          },
+          {
+            "rank": 2,
+            "player": "Jaxon Smith-Njigba",
+            "pos": "WR",
+            "teamId": "dongers",
+            "team": "Drummond Dongers",
+            "teamShort": "Dongers",
+            "value": 434,
+            "valueLabel": "434"
+          },
+          {
+            "rank": 3,
+            "player": "Joe Burrow",
+            "pos": "QB",
+            "teamId": "dongers",
+            "team": "Drummond Dongers",
+            "teamShort": "Dongers",
+            "value": 404,
+            "valueLabel": "404"
+          }
+        ]
+      },
+      "topDefensivePlayer": {
+        "label": "Top Defensive Player",
+        "status": "live",
+        "leaders": [
+          {
+            "rank": 1,
+            "player": "Nakobe Dean",
+            "pos": "LB",
+            "teamId": "doubtpfizer",
+            "team": "Mrs. Doubtpfizer",
+            "teamShort": "Doubtpfizer",
+            "value": 393,
+            "valueLabel": "393"
+          },
+          {
+            "rank": 2,
+            "player": "Alex Singleton",
+            "pos": "LB",
+            "teamId": "doubtpfizer",
+            "team": "Mrs. Doubtpfizer",
+            "teamShort": "Doubtpfizer",
+            "value": 391,
+            "valueLabel": "391"
+          },
+          {
+            "rank": 3,
+            "player": "Arvell Reese",
+            "pos": "LB",
+            "teamId": "goats",
+            "team": "Valley Old Goats",
+            "teamShort": "Goats",
+            "value": 361,
+            "valueLabel": "361"
+          }
+        ]
+      }
+    },
+    "superlatives": [
+      {
+        "award": "Most Active on the Wire",
+        "teamIds": [
+          "ultron"
+        ],
+        "teams": [
+          "Ultron"
+        ],
+        "value": 184,
+        "unit": "add/drop log rows in transactions.json"
+      },
+      {
+        "award": "Quietest on the Wire",
+        "teamIds": [
+          "lab"
+        ],
+        "teams": [
+          "Little Ass Boys"
+        ],
+        "value": 37,
+        "unit": "add/drop log rows in transactions.json"
+      },
+      {
+        "award": "Trade King",
+        "teamIds": [
+          "ultron",
+          "substation"
+        ],
+        "teams": [
+          "Ultron",
+          "Substation"
+        ],
+        "value": 20,
+        "unit": "official completed trades"
+      },
+      {
+        "award": "Biggest FAAB Spender",
+        "teamIds": [
+          "substation"
+        ],
+        "teams": [
+          "Substation"
+        ],
+        "value": 149,
+        "unit": "$ spent on winning claims"
+      },
+      {
+        "award": "Biggest FAAB Hoarder",
+        "teamIds": [
+          "doubtpfizer"
+        ],
+        "teams": [
+          "Mrs. Doubtpfizer"
+        ],
+        "value": 41,
+        "unit": "FAAB remaining, Dec 23 balances"
+      },
+      {
+        "award": "Luckiest Schedule",
+        "teamIds": [
+          "goats"
+        ],
+        "teams": [
+          "Valley Old Goats"
+        ],
+        "value": 3.23,
+        "unit": "actual wins minus all-play expected wins"
+      },
+      {
+        "award": "Most Cursed Schedule",
+        "teamIds": [
+          "hyper"
+        ],
+        "teams": [
+          "The Hypersecretors"
+        ],
+        "value": -3.38,
+        "unit": "actual wins minus all-play expected wins"
+      },
+      {
+        "award": "Boom-or-Bust Chaos Agent",
+        "teamIds": [
+          "substation"
+        ],
+        "teams": [
+          "Substation"
+        ],
+        "value": 49.2,
+        "unit": "std dev of weekly regular-season scores"
+      },
+      {
+        "award": "Steadiest Scoring",
+        "teamIds": [
+          "hyper"
+        ],
+        "teams": [
+          "The Hypersecretors"
+        ],
+        "value": 25.1,
+        "unit": "std dev of weekly regular-season scores"
+      }
+    ],
+    "regularSeasonStandings": [
+      {
+        "rank": 1,
+        "teamId": "eddies",
+        "team": "The Eddies",
+        "record": "11-3",
+        "pf": 3547.5,
+        "pa": 3175,
+        "seed": 1
+      },
+      {
+        "rank": 2,
+        "teamId": "doubtpfizer",
+        "team": "Mrs. Doubtpfizer",
+        "record": "9-5",
+        "pf": 3749.5,
+        "pa": 3504,
+        "seed": 2
+      },
+      {
+        "rank": 3,
+        "teamId": "goats",
+        "team": "Valley Old Goats",
+        "record": "9-5",
+        "pf": 3179.5,
+        "pa": 3132.5,
+        "seed": 3
+      },
+      {
+        "rank": 4,
+        "teamId": "pocket",
+        "team": "Pocket Agents",
+        "record": "8-6",
+        "pf": 3630,
+        "pa": 3419.5,
+        "seed": 4
+      },
+      {
+        "rank": 5,
+        "teamId": "ttab",
+        "team": "Towner Top Aga Bottom",
+        "record": "8-6",
+        "pf": 3368.5,
+        "pa": 3126,
+        "seed": 5
+      },
+      {
+        "rank": 6,
+        "teamId": "newman",
+        "team": "Newman Lake Sleep Paralysis Demons",
+        "record": "8-6",
+        "pf": 3363,
+        "pa": 3342,
+        "seed": 6
+      },
+      {
+        "rank": 7,
+        "teamId": "substation",
+        "team": "Substation",
+        "record": "7-7",
+        "pf": 3179.5,
+        "pa": 3134,
+        "seed": 7
+      },
+      {
+        "rank": 8,
+        "teamId": "hyper",
+        "team": "The Hypersecretors",
+        "record": "6-8",
+        "pf": 3523,
+        "pa": 3538.5,
+        "seed": 8
+      },
+      {
+        "rank": 9,
+        "teamId": "lab",
+        "team": "Little Ass Boys",
+        "record": "6-8",
+        "pf": 3261.5,
+        "pa": 3289,
+        "seed": null
+      },
+      {
+        "rank": 10,
+        "teamId": "ultron",
+        "team": "Ultron",
+        "record": "6-8",
+        "pf": 3090.5,
+        "pa": 3307.5,
+        "seed": null
+      },
+      {
+        "rank": 11,
+        "teamId": "saltese",
+        "team": "Saltese Slamm",
+        "record": "6-8",
+        "pf": 3065.5,
+        "pa": 3350.5,
+        "seed": null
+      },
+      {
+        "rank": 12,
+        "teamId": "dongers",
+        "team": "Drummond Dongers",
+        "record": "5-9",
+        "pf": 3429,
+        "pa": 3500,
+        "seed": null
+      },
+      {
+        "rank": 13,
+        "teamId": "slumlords",
+        "team": "Indian Trail Slumlords",
+        "record": "5-9",
+        "pf": 3416.5,
+        "pa": 3605,
+        "seed": null
+      },
+      {
+        "rank": 14,
+        "teamId": "morningside",
+        "team": "Morningside Muff Divers",
+        "record": "4-10",
+        "pf": 2900,
+        "pa": 3280,
+        "seed": null
+      }
+    ],
+    "playoffs": {
+      "seeds": [
+        {
+          "seed": 1,
+          "teamId": "eddies",
+          "team": "The Eddies"
+        },
+        {
+          "seed": 2,
+          "teamId": "doubtpfizer",
+          "team": "Mrs. Doubtpfizer"
+        },
+        {
+          "seed": 3,
+          "teamId": "goats",
+          "team": "Valley Old Goats"
+        },
+        {
+          "seed": 4,
+          "teamId": "pocket",
+          "team": "Pocket Agents"
+        },
+        {
+          "seed": 5,
+          "teamId": "ttab",
+          "team": "Towner Top Aga Bottom"
+        },
+        {
+          "seed": 6,
+          "teamId": "newman",
+          "team": "Newman Lake Sleep Paralysis Demons"
+        },
+        {
+          "seed": 7,
+          "teamId": "substation",
+          "team": "Substation"
+        },
+        {
+          "seed": 8,
+          "teamId": "hyper",
+          "team": "The Hypersecretors"
+        }
+      ],
+      "week15": [
+        {
+          "bracket": "playoff",
+          "a": "The Eddies",
+          "aPts": 232,
+          "b": "The Hypersecretors",
+          "bPts": 256
+        },
+        {
+          "bracket": "playoff",
+          "a": "Pocket Agents",
+          "aPts": 223.5,
+          "b": "Towner Top Aga Bottom",
+          "bPts": 271
+        },
+        {
+          "bracket": "playoff",
+          "a": "Mrs. Doubtpfizer",
+          "aPts": 352,
+          "b": "Substation",
+          "bPts": 230
+        },
+        {
+          "bracket": "playoff",
+          "a": "Valley Old Goats",
+          "aPts": 243.5,
+          "b": "Newman Lake Sleep Paralysis Demons",
+          "bPts": 215.5
+        },
+        {
+          "bracket": "consolation",
+          "a": "Morningside Muff Divers",
+          "aPts": 204.5,
+          "b": "Saltese Slamm",
+          "bPts": 177
+        },
+        {
+          "bracket": "consolation",
+          "a": "Indian Trail Slumlords",
+          "aPts": 257.5,
+          "b": "Drummond Dongers",
+          "bPts": 210
+        }
+      ],
+      "week15Byes": [
+        {
+          "team": "Little Ass Boys",
+          "pts": 242.5,
+          "note": "Losers Bracket Round 1 bye"
+        },
+        {
+          "team": "Ultron",
+          "pts": 212.5,
+          "note": "Losers Bracket Round 1 bye"
+        }
+      ],
+      "week16Posted": [
+        {
+          "bracket": "playoff",
+          "teams": [
+            "The Hypersecretors",
+            "Towner Top Aga Bottom"
+          ]
+        },
+        {
+          "bracket": "playoff",
+          "teams": [
+            "Valley Old Goats",
+            "Mrs. Doubtpfizer"
+          ]
+        }
+      ],
+      "week16Note": "Only the 2 Championship Semifinals are posted for Week 16; consolation Week 16 pairings were not posted on Fantrax as of the Dec 23 9:40 AM PT check (playoffs.json)."
+    },
+    "dataNotes": {
+      "teamsJsonPFvsRecount": [
+        {
+          "teamId": "slumlords",
+          "recountPF": 3416.5,
+          "teamsJsonPF": 3413.5,
+          "recountPA": 3605,
+          "teamsJsonPA": 3601
+        },
+        {
+          "teamId": "newman",
+          "recountPF": 3363,
+          "teamsJsonPF": 3365,
+          "recountPA": 3342,
+          "teamsJsonPA": 3332
+        },
+        {
+          "teamId": "saltese",
+          "recountPF": 3065.5,
+          "teamsJsonPF": 3062.5,
+          "recountPA": 3350.5,
+          "teamsJsonPA": 3351.5
+        },
+        {
+          "teamId": "lab",
+          "recountPF": 3261.5,
+          "teamsJsonPF": 3264.5,
+          "recountPA": 3289,
+          "teamsJsonPA": 3288
+        },
+        {
+          "teamId": "doubtpfizer",
+          "recountPF": 3749.5,
+          "teamsJsonPF": 3746.5,
+          "recountPA": 3504,
+          "teamsJsonPA": 3504
+        },
+        {
+          "teamId": "eddies",
+          "recountPF": 3547.5,
+          "teamsJsonPF": 3551.5,
+          "recountPA": 3175,
+          "teamsJsonPA": 3176
+        },
+        {
+          "teamId": "dongers",
+          "recountPF": 3429,
+          "teamsJsonPF": 3434,
+          "recountPA": 3500,
+          "teamsJsonPA": 3503
+        },
+        {
+          "teamId": "ttab",
+          "recountPF": 3368.5,
+          "teamsJsonPF": 3369.5,
+          "recountPA": 3126,
+          "teamsJsonPA": 3118
+        },
+        {
+          "teamId": "hyper",
+          "recountPF": 3523,
+          "teamsJsonPF": 3521,
+          "recountPA": 3538.5,
+          "teamsJsonPA": 3545.5
+        },
+        {
+          "teamId": "morningside",
+          "recountPF": 2900,
+          "teamsJsonPF": 2907,
+          "recountPA": 3280,
+          "teamsJsonPA": 3283
+        },
+        {
+          "teamId": "ultron",
+          "recountPF": 3090.5,
+          "teamsJsonPF": 3088.5,
+          "recountPA": 3307.5,
+          "teamsJsonPA": 3313.5
+        },
+        {
+          "teamId": "goats",
+          "recountPF": 3179.5,
+          "teamsJsonPF": 3186.5,
+          "recountPA": 3132.5,
+          "teamsJsonPA": 3131.5
+        },
+        {
+          "teamId": "pocket",
+          "recountPF": 3630,
+          "teamsJsonPF": 3632,
+          "recountPA": 3419.5,
+          "teamsJsonPA": 3426.5
+        },
+        {
+          "teamId": "substation",
+          "recountPF": 3179.5,
+          "teamsJsonPF": 3179.5,
+          "recountPA": 3134,
+          "teamsJsonPA": 3148
+        }
+      ],
+      "teamsJsonNote": "teams.json PF/PA come from the Fantrax standings page pulled Tue Dec 15 7:21 AM PT, before the Thu Dec 17 Week 14 stat corrections. Wrapped uses the recount from weekly score files.",
+      "awardsWeekScoresW14vsScoresFile": {
+        "slumlords": {
+          "awardsWeekScores": 223.5,
+          "scoresFile": 224.5
+        },
+        "eddies": {
+          "awardsWeekScores": 274.0,
+          "scoresFile": 270
+        },
+        "ttab": {
+          "awardsWeekScores": 283.0,
+          "scoresFile": 284
+        },
+        "pocket": {
+          "awardsWeekScores": 231.0,
+          "scoresFile": 230
+        }
+      },
+      "faabTradeLedgerLag": [
+        {
+          "teamId": "saltese",
+          "formulaRemaining": -4,
+          "verifiedRemaining": 6
+        },
+        {
+          "teamId": "eddies",
+          "formulaRemaining": 16,
+          "verifiedRemaining": 6
+        },
+        {
+          "teamId": "hyper",
+          "formulaRemaining": 5,
+          "verifiedRemaining": 0
+        },
+        {
+          "teamId": "ultron",
+          "formulaRemaining": -5,
+          "verifiedRemaining": 0
+        },
+        {
+          "teamId": "pocket",
+          "formulaRemaining": 39,
+          "verifiedRemaining": 29
+        },
+        {
+          "teamId": "substation",
+          "formulaRemaining": -10,
+          "verifiedRemaining": 0
+        }
+      ],
+      "faabNote": "FAAB remaining uses the verified Dec 23 balances. tradeIn/tradeOut ledger fields lag for some teams (known HQ issue, left alone).",
+      "transactionsNote": "transactions.json is a log; a few early-September rows bundle several moves, and trade rows are partial/duplicated by side, so trade counts come from trades.json."
+    },
+    "playerMvps": {
+      "available": true,
+      "asOf": "2026-12-25T13:54:08-08:00",
+      "asOfPT": "Dec 25, 2026 1:54 PM PT",
+      "source": "fantrax-2026-player-mvps.json (read-only Fantrax YTD rostered-player pull)",
+      "sourceUrl": "https://www.fantrax.com/fantasy/league/hms8onqvmsb3ulsx/players (Stats: 2026-27 Reg Season - YTD; Status/Team: All Taken Players; sorted by FPts desc; via Fantrax CSV export)",
+      "statsScope": "2026-27 NFL regular season, year to date (through Week 16 in progress)",
+      "note": "Fantrax YTD includes games through early Week 16 (Week 16 in progress at pull time), so these totals run past the Week 15 team scores used elsewhere in this Wrapped.",
+      "overallMVP": {
+        "name": "Jahmyr Gibbs",
+        "nflTeam": "DET",
+        "pos": "RB",
+        "fantasyTeamId": "slumlords",
+        "fantasyTeam": "Indian Trail Slumlords",
+        "fpts": 466.0,
+        "fpg": 35.85,
+        "overallRank": 1
+      },
+      "idpMVP": {
+        "name": "Nakobe Dean",
+        "nflTeam": "LV",
+        "pos": "LB",
+        "fantasyTeamId": "doubtpfizer",
+        "fantasyTeam": "Mrs. Doubtpfizer",
+        "fpts": 393.0,
+        "fpg": 28.07,
+        "overallRank": 4
+      },
+      "positionalLeaders": {
+        "QB": {
+          "name": "Joe Burrow",
+          "nflTeam": "CIN",
+          "pos": "QB",
+          "fantasyTeamId": "dongers",
+          "fantasyTeam": "Drummond Dongers",
+          "fpts": 404.0,
+          "fpg": 28.86,
+          "overallRank": 3
+        },
+        "RB": {
+          "name": "Jahmyr Gibbs",
+          "nflTeam": "DET",
+          "pos": "RB",
+          "fantasyTeamId": "slumlords",
+          "fantasyTeam": "Indian Trail Slumlords",
+          "fpts": 466.0,
+          "fpg": 35.85,
+          "overallRank": 1
+        },
+        "WR": {
+          "name": "Jaxon Smith-Njigba",
+          "nflTeam": "SEA",
+          "pos": "WR",
+          "fantasyTeamId": "dongers",
+          "fantasyTeam": "Drummond Dongers",
+          "fpts": 434.0,
+          "fpg": 31.0,
+          "overallRank": 2
+        },
+        "TE": {
+          "name": "Trey McBride",
+          "nflTeam": "ARI",
+          "pos": "TE",
+          "fantasyTeamId": "pocket",
+          "fantasyTeam": "Pocket Agents",
+          "fpts": 309.0,
+          "fpg": 22.07,
+          "overallRank": 30
+        },
+        "DL": {
+          "name": "Jeffery Simmons",
+          "nflTeam": "CHI",
+          "pos": "DL",
+          "fantasyTeamId": "slumlords",
+          "fantasyTeam": "Indian Trail Slumlords",
+          "fpts": 311.0,
+          "fpg": 20.73,
+          "overallRank": 45
+        },
+        "LB": {
+          "name": "Nakobe Dean",
+          "nflTeam": "LV",
+          "pos": "LB",
+          "fantasyTeamId": "doubtpfizer",
+          "fantasyTeam": "Mrs. Doubtpfizer",
+          "fpts": 393.0,
+          "fpg": 28.07,
+          "overallRank": 4
+        },
+        "DB": {
+          "name": "Evan Williams",
+          "nflTeam": "GB",
+          "pos": "DB",
+          "fantasyTeamId": "eddies",
+          "fantasyTeam": "The Eddies",
+          "fpts": 333.0,
+          "fpg": 22.2,
+          "overallRank": 33
+        }
+      },
+      "teamMvpDefinition": "Highest Fantrax YTD scorer on each team's current roster.",
+      "sourceNotes": [
+        "gp not provided in Fantrax export/view; omitted",
+        "Multi-eligible players (e.g. 'DL,LB') count toward each listed position",
+        "Per-team CSVs from the export lagged one filter behind, so team code->name mapping was verified from on-screen team views"
+      ],
+      "crossCheck": "PASS"
+    }
+  },
+  "teams": [
+    {
+      "id": "eddies",
+      "name": "Eagleridge Eddie's",
+      "displayName": "The Eddies",
+      "owner": "Bill",
+      "color": "#69BE28",
+      "logo": "img/logos/eddies.jpg",
+      "regularSeasonRank": 1,
+      "playoffSeed": 1,
+      "playoffStatus": "Championship bracket, #1 seed",
+      "record": {
+        "regularSeason": "11-3",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "pf": 3547.5,
+        "pa": 3175,
+        "regularSeasonRank": 1,
+        "teamsJsonStandings": {
+          "record": "11-3-0",
+          "pf": 3551.5,
+          "pa": 3176,
+          "standingsRank": 1
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "hyper",
+          "opponent": "The Hypersecretors",
+          "pts": 232,
+          "oppPts": 256,
+          "result": "L",
+          "margin": 24
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 120,
+          "losses": 61,
+          "ties": 1,
+          "games": 182,
+          "winPct": 0.662
+        },
+        "expectedWins": 9.27,
+        "actualWins": 11.0,
+        "luckDelta": 1.73,
+        "medianRecord": {
+          "wins": 10,
+          "losses": 4,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 29.7,
+        "label": "Caught Some Breaks"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 5,
+          "pts": 298,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 231.5,
+          "result": "W",
+          "margin": 66.5
+        },
+        "worstWeek": {
+          "week": 12,
+          "pts": 179,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 219.5,
+          "result": "L",
+          "margin": 40.5
+        },
+        "biggestWin": {
+          "week": 10,
+          "pts": 272,
+          "opponentId": "lab",
+          "opponent": "Little Ass Boys",
+          "oppPts": 198,
+          "result": "W",
+          "margin": 74
+        },
+        "worstLoss": {
+          "week": 12,
+          "pts": 179,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 219.5,
+          "result": "L",
+          "margin": 40.5
+        },
+        "closestLoss": {
+          "week": 1,
+          "pts": 241,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 255,
+          "result": "L",
+          "margin": 14
+        },
+        "powerRankingPeak": {
+          "rank": 1,
+          "weeks": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 9,
+          "weeks": [
+            3
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 7
+          },
+          {
+            "week": 2,
+            "rank": 8
+          },
+          {
+            "week": 3,
+            "rank": 9
+          },
+          {
+            "week": 5,
+            "rank": 5
+          },
+          {
+            "week": 6,
+            "rank": 4
+          },
+          {
+            "week": 7,
+            "rank": 3
+          },
+          {
+            "week": 8,
+            "rank": 2
+          },
+          {
+            "week": 9,
+            "rank": 1
+          },
+          {
+            "week": 10,
+            "rank": 1
+          },
+          {
+            "week": 11,
+            "rank": 1
+          },
+          {
+            "week": 12,
+            "rank": 1
+          },
+          {
+            "week": 13,
+            "rank": 1
+          },
+          {
+            "week": 14,
+            "rank": 1
+          },
+          {
+            "week": 15,
+            "rank": 1
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 71,
+        "wireRows": 62,
+        "addRows": 23,
+        "dropRows": 19,
+        "addDropRows": 20,
+        "transactionTradeRows": 9,
+        "completedTrades": 12,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese",
+            "substation"
+          ],
+          "trades": 3,
+          "teams": [
+            "Saltese Slamm",
+            "Substation"
+          ]
+        },
+        "tradePartners": {
+          "Substation": 3,
+          "Saltese Slamm": 3,
+          "Towner Top Aga Bottom": 2,
+          "Ultron": 2,
+          "Morningside Muff Divers": 1,
+          "Little Ass Boys": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 88,
+        "faabSpentOnClaimsCheck": 88,
+        "faabTradedOut": 11,
+        "faabTradedIn": 0,
+        "faabRemaining": 6,
+        "paidClaims": 19,
+        "biggestSingleBid": [
+          {
+            "player": "Dorian Williams",
+            "amount": 8,
+            "week": 2,
+            "date": "2026-09-16"
+          },
+          {
+            "player": "Mansoor Delane",
+            "amount": 8,
+            "week": 6,
+            "date": "2026-10-14"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 13,
+            "score": 275.0
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 12",
+        "survivorEliminations": [
+          {
+            "week": 12,
+            "score": 179.0
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 6,
+            "side": "offense",
+            "player": "Trevor Lawrence",
+            "pos": "QB",
+            "pts": 40
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "games": 4,
+          "record": "1-3",
+          "pointDiff": -85,
+          "winPct": 0.25
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 224,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [],
+          "ringCount": 0,
+          "podiumFinishes": [
+            {
+              "year": 2014,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2016,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2017,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2024,
+              "place": 3,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "96-66 (.593)",
+          "careerHardwareNote": "0 rings · 2nd in 2014, 2017 · 3rd in 2016, 2024",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Brock Purdy",
+        "nflTeam": "SF",
+        "pos": "QB",
+        "fantasyTeamId": "eddies",
+        "fantasyTeam": "The Eddies",
+        "fpts": 393.0,
+        "fpg": 30.23,
+        "overallRank": 5,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Regular-Season Royalty",
+        "tagline": "Best record in the WU, the 1 seed, and a Week 15 exit to the 8 seed.",
+        "roastBullets": [
+          "Finished 11-3 and 3,547.5 PF, the #1 seed, and sat at No. 1 in the power rankings for 7 straight boards (Weeks 9, 10, 11, 12, 13, 14 and 15). Then the 8-seed Hypersecretors won 256–232 in the Quarterfinal.",
+          "Started 0-2, then won nine straight until a Week 12 loss to Pocket (179) ended the streak and the Survivor ride in the same week.",
+          "Made 12 trades, including the Ja'Marr Chase deal with Substation, and walked into December with $6 of FAAB left."
+        ]
+      }
+    },
+    {
+      "id": "doubtpfizer",
+      "name": "Mrs. Doubtpfizer",
+      "displayName": "Mrs. Doubtpfizer",
+      "owner": "Kyle",
+      "color": "#EC4899",
+      "logo": "img/logos/doubtpfizer.jpg",
+      "regularSeasonRank": 2,
+      "playoffSeed": 2,
+      "playoffStatus": "Championship bracket, #2 seed",
+      "record": {
+        "regularSeason": "9-5",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "pf": 3749.5,
+        "pa": 3504,
+        "regularSeasonRank": 2,
+        "teamsJsonStandings": {
+          "record": "9-5-0",
+          "pf": 3746.5,
+          "pa": 3504,
+          "standingsRank": 2
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "pts": 352,
+          "oppPts": 230,
+          "result": "W",
+          "margin": 122
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "scheduled",
+          "bracket": "playoff",
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 124,
+          "losses": 58,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.681
+        },
+        "expectedWins": 9.54,
+        "actualWins": 9.0,
+        "luckDelta": -0.54,
+        "medianRecord": {
+          "wins": 9,
+          "losses": 5,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 41.8,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 10,
+          "pts": 341.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 179.5,
+          "result": "W",
+          "margin": 162
+        },
+        "worstWeek": {
+          "week": 2,
+          "pts": 213,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 261,
+          "result": "L",
+          "margin": 48
+        },
+        "biggestWin": {
+          "week": 10,
+          "pts": 341.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 179.5,
+          "result": "W",
+          "margin": 162
+        },
+        "worstLoss": {
+          "week": 4,
+          "pts": 268.5,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 361,
+          "result": "L",
+          "margin": 92.5
+        },
+        "closestLoss": {
+          "week": 1,
+          "pts": 237,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 258.5,
+          "result": "L",
+          "margin": 21.5
+        },
+        "powerRankingPeak": {
+          "rank": 2,
+          "weeks": [
+            14,
+            15
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 11,
+          "weeks": [
+            3,
+            6
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 9
+          },
+          {
+            "week": 2,
+            "rank": 9
+          },
+          {
+            "week": 3,
+            "rank": 11
+          },
+          {
+            "week": 5,
+            "rank": 9
+          },
+          {
+            "week": 6,
+            "rank": 11
+          },
+          {
+            "week": 7,
+            "rank": 10
+          },
+          {
+            "week": 8,
+            "rank": 6
+          },
+          {
+            "week": 9,
+            "rank": 8
+          },
+          {
+            "week": 10,
+            "rank": 7
+          },
+          {
+            "week": 11,
+            "rank": 4
+          },
+          {
+            "week": 12,
+            "rank": 3
+          },
+          {
+            "week": 13,
+            "rank": 3
+          },
+          {
+            "week": 14,
+            "rank": 2
+          },
+          {
+            "week": 15,
+            "rank": 2
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 71,
+        "wireRows": 71,
+        "addRows": 25,
+        "dropRows": 25,
+        "addDropRows": 21,
+        "transactionTradeRows": 0,
+        "completedTrades": 3,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "ultron"
+          ],
+          "trades": 2,
+          "teams": [
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Ultron": 2,
+          "Morningside Muff Divers": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 74,
+        "faabSpentOnClaimsCheck": 74,
+        "faabTradedOut": 0,
+        "faabTradedIn": 0,
+        "faabRemaining": 41,
+        "paidClaims": 23,
+        "biggestSingleBid": [
+          {
+            "player": "Bobby Wagner",
+            "amount": 7,
+            "week": 13,
+            "date": "2026-12-02"
+          },
+          {
+            "player": "Jordan Turner",
+            "amount": 7,
+            "week": 16,
+            "date": "2026-12-23"
+          },
+          {
+            "player": "Josh Hines-Allen",
+            "amount": 7,
+            "week": 16,
+            "date": "2026-12-23"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 5,
+        "weeklyKittyWeeks": [
+          {
+            "week": 7,
+            "score": 311.5
+          },
+          {
+            "week": 10,
+            "score": 341.5
+          },
+          {
+            "week": 12,
+            "score": 334.5
+          },
+          {
+            "week": 14,
+            "score": 326.5
+          },
+          {
+            "week": 15,
+            "score": 352.0
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Survivor winner (last team on the bus)",
+        "survivorEliminations": [],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 2,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 10,
+            "side": "offense",
+            "player": "Christian McCaffrey",
+            "pos": "RB",
+            "pts": 65
+          },
+          {
+            "week": 11,
+            "side": "offense",
+            "player": "Dak Prescott",
+            "pos": "QB",
+            "pts": 49
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": [
+          {
+            "award": "Top Defensive Player",
+            "rank": 1,
+            "player": "Nakobe Dean",
+            "pos": "LB",
+            "pts": 393
+          },
+          {
+            "award": "Top Defensive Player",
+            "rank": 2,
+            "player": "Alex Singleton",
+            "pos": "LB",
+            "pts": 391
+          }
+        ]
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "games": 4,
+          "record": "1-3",
+          "pointDiff": -117,
+          "winPct": 0.25
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 191.5,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2023,
+              "shared": false
+            },
+            {
+              "year": 2025,
+              "shared": false
+            }
+          ],
+          "ringCount": 2,
+          "podiumFinishes": [
+            {
+              "year": 2021,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2023,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2025,
+              "place": 1,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "87-75 (.537)",
+          "careerHardwareNote": "2 rings (2023, 2025)",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Nakobe Dean",
+        "nflTeam": "LV",
+        "pos": "LB",
+        "fantasyTeamId": "doubtpfizer",
+        "fantasyTeam": "Mrs. Doubtpfizer",
+        "fpts": 393.0,
+        "fpg": 28.07,
+        "overallRank": 4,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Defending Champ Who Found the Bus Keys",
+        "tagline": "Most points, most kitties, last team on the bus, and $41 still in the wallet.",
+        "roastBullets": [
+          "Led the WU with 3,749.5 regular-season points and won 5 weekly kitties, more than anyone.",
+          "Won Survivor as the last team on the bus, then dropped 352 on Substation in the Quarterfinal, a 122-point win.",
+          "Spent $74 on claims, one of the smallest tabs in the league, and still holds $41, the most FAAB left."
+        ]
+      }
+    },
+    {
+      "id": "goats",
+      "name": "Valley Old Goats",
+      "displayName": "Valley Old Goats",
+      "owner": "Heff",
+      "color": "#D97706",
+      "logo": "img/logos/goats.jpg",
+      "regularSeasonRank": 3,
+      "playoffSeed": 3,
+      "playoffStatus": "Championship bracket, #3 seed",
+      "record": {
+        "regularSeason": "9-5",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "pf": 3179.5,
+        "pa": 3132.5,
+        "regularSeasonRank": 3,
+        "teamsJsonStandings": {
+          "record": "9-5-0",
+          "pf": 3186.5,
+          "pa": 3131.5,
+          "standingsRank": 3
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "pts": 243.5,
+          "oppPts": 215.5,
+          "result": "W",
+          "margin": 28
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "scheduled",
+          "bracket": "playoff",
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 75,
+          "losses": 107,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.412
+        },
+        "expectedWins": 5.77,
+        "actualWins": 9.0,
+        "luckDelta": 3.23,
+        "medianRecord": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 37.7,
+        "label": "Schedule Darling"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 10,
+          "pts": 298,
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "oppPts": 255.5,
+          "result": "W",
+          "margin": 42.5
+        },
+        "worstWeek": {
+          "week": 14,
+          "pts": 179,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 237,
+          "result": "L",
+          "margin": 58
+        },
+        "biggestWin": {
+          "week": 3,
+          "pts": 219,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 144,
+          "result": "W",
+          "margin": 75
+        },
+        "worstLoss": {
+          "week": 11,
+          "pts": 188.5,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 298,
+          "result": "L",
+          "margin": 109.5
+        },
+        "closestLoss": {
+          "week": 7,
+          "pts": 203.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 208.5,
+          "result": "L",
+          "margin": 5
+        },
+        "powerRankingPeak": {
+          "rank": 1,
+          "weeks": [
+            3,
+            5
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 6,
+          "weeks": [
+            10,
+            15
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 5
+          },
+          {
+            "week": 2,
+            "rank": 2
+          },
+          {
+            "week": 3,
+            "rank": 1
+          },
+          {
+            "week": 5,
+            "rank": 1
+          },
+          {
+            "week": 6,
+            "rank": 3
+          },
+          {
+            "week": 7,
+            "rank": 4
+          },
+          {
+            "week": 8,
+            "rank": 4
+          },
+          {
+            "week": 9,
+            "rank": 3
+          },
+          {
+            "week": 10,
+            "rank": 6
+          },
+          {
+            "week": 11,
+            "rank": 2
+          },
+          {
+            "week": 12,
+            "rank": 4
+          },
+          {
+            "week": 13,
+            "rank": 5
+          },
+          {
+            "week": 14,
+            "rank": 3
+          },
+          {
+            "week": 15,
+            "rank": 6
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 51,
+        "wireRows": 51,
+        "addRows": 20,
+        "dropRows": 20,
+        "addDropRows": 11,
+        "transactionTradeRows": 0,
+        "completedTrades": 0,
+        "favoriteTradePartner": null,
+        "tradePartners": {},
+        "faabStarting": 100,
+        "faabSpentOnClaims": 100,
+        "faabSpentOnClaimsCheck": 100,
+        "faabTradedOut": 0,
+        "faabTradedIn": 0,
+        "faabRemaining": 0,
+        "paidClaims": 10,
+        "biggestSingleBid": [
+          {
+            "player": "Tank Dell",
+            "amount": 26,
+            "week": 10,
+            "date": "2026-11-11"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 7",
+        "survivorEliminations": [
+          {
+            "week": 7,
+            "score": 203.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 9,
+            "side": "defense",
+            "player": "Arvell Reese",
+            "pos": "LB",
+            "pts": 62
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": [
+          {
+            "award": "Top Defensive Player",
+            "rank": 3,
+            "player": "Arvell Reese",
+            "pos": "LB",
+            "pts": 361
+          }
+        ]
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "games": 4,
+          "record": "1-3",
+          "pointDiff": -183.5,
+          "winPct": 0.25
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "ultron",
+          "opponent": "Ultron",
+          "wins": 4,
+          "losses": 0,
+          "ties": 0,
+          "games": 4,
+          "record": "4-0",
+          "pointDiff": 269,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2017,
+              "shared": false
+            },
+            {
+              "year": 2024,
+              "shared": false
+            }
+          ],
+          "ringCount": 2,
+          "podiumFinishes": [
+            {
+              "year": 2015,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2017,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2018,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2021,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2024,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2025,
+              "place": 3,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "90-72 (.556)",
+          "careerHardwareNote": "2 rings (2017, 2024) · multiple runner-ups · 3rd in 2025",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Arvell Reese",
+        "nflTeam": "NYG",
+        "pos": "LB",
+        "fantasyTeamId": "goats",
+        "fantasyTeam": "Valley Old Goats",
+        "fpts": 361.0,
+        "fpg": 25.79,
+        "overallRank": 12,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Schedule Whisperer",
+        "tagline": "9-5 with fewer points than five teams that finished below them.",
+        "roastBullets": [
+          "Went 9-5 with 3,179.5 PF. All-play says that scoring was worth about 5.8 wins, so the schedule handed them +3.2 extra wins, the biggest luck boost in the WU.",
+          "Made zero trades all season, the only team that never dealt.",
+          "Scored 179 in Week 14, their lowest of the regular season, and still finished as the 3 seed. Beat the SPD's 243.5–215.5 in the Quarterfinal."
+        ]
+      }
+    },
+    {
+      "id": "pocket",
+      "name": "Pocket Agents",
+      "displayName": "Pocket Agents",
+      "owner": "KO",
+      "color": "#3B82F6",
+      "logo": "img/logos/pocket.jpg",
+      "regularSeasonRank": 4,
+      "playoffSeed": 4,
+      "playoffStatus": "Championship bracket, #4 seed",
+      "record": {
+        "regularSeason": "8-6",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pf": 3630,
+        "pa": 3419.5,
+        "regularSeasonRank": 4,
+        "teamsJsonStandings": {
+          "record": "8-6-0",
+          "pf": 3632,
+          "pa": 3426.5,
+          "standingsRank": 4
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "pts": 223.5,
+          "oppPts": 271,
+          "result": "L",
+          "margin": 47.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 113,
+          "losses": 68,
+          "ties": 1,
+          "games": 182,
+          "winPct": 0.624
+        },
+        "expectedWins": 8.73,
+        "actualWins": 8.0,
+        "luckDelta": -0.73,
+        "medianRecord": {
+          "wins": 7,
+          "losses": 7,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 42.8,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 4,
+          "pts": 361,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 268.5,
+          "result": "W",
+          "margin": 92.5
+        },
+        "worstWeek": {
+          "week": 13,
+          "pts": 207.5,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 219,
+          "result": "L",
+          "margin": 11.5
+        },
+        "biggestWin": {
+          "week": 11,
+          "pts": 298,
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "oppPts": 188.5,
+          "result": "W",
+          "margin": 109.5
+        },
+        "worstLoss": {
+          "week": 8,
+          "pts": 268,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 317.5,
+          "result": "L",
+          "margin": 49.5
+        },
+        "closestLoss": {
+          "week": 13,
+          "pts": 207.5,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 219,
+          "result": "L",
+          "margin": 11.5
+        },
+        "powerRankingPeak": {
+          "rank": 1,
+          "weeks": [
+            6,
+            7,
+            8
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 10,
+          "weeks": [
+            1
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 10
+          },
+          {
+            "week": 2,
+            "rank": 5
+          },
+          {
+            "week": 3,
+            "rank": 2
+          },
+          {
+            "week": 5,
+            "rank": 2
+          },
+          {
+            "week": 6,
+            "rank": 1
+          },
+          {
+            "week": 7,
+            "rank": 1
+          },
+          {
+            "week": 8,
+            "rank": 1
+          },
+          {
+            "week": 9,
+            "rank": 2
+          },
+          {
+            "week": 10,
+            "rank": 3
+          },
+          {
+            "week": 11,
+            "rank": 5
+          },
+          {
+            "week": 12,
+            "rank": 2
+          },
+          {
+            "week": 13,
+            "rank": 2
+          },
+          {
+            "week": 14,
+            "rank": 4
+          },
+          {
+            "week": 15,
+            "rank": 3
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 76,
+        "wireRows": 71,
+        "addRows": 26,
+        "dropRows": 28,
+        "addDropRows": 17,
+        "transactionTradeRows": 4,
+        "completedTrades": 5,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese"
+          ],
+          "trades": 2,
+          "teams": [
+            "Saltese Slamm"
+          ]
+        },
+        "tradePartners": {
+          "Saltese Slamm": 2,
+          "Towner Top Aga Bottom": 1,
+          "Ultron": 1,
+          "Substation": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 70,
+        "faabSpentOnClaimsCheck": 70,
+        "faabTradedOut": 20,
+        "faabTradedIn": 14,
+        "faabRemaining": 29,
+        "paidClaims": 12,
+        "biggestSingleBid": [
+          {
+            "player": "Josh Williams",
+            "amount": 15,
+            "week": 15,
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 4,
+        "weeklyKittyWeeks": [
+          {
+            "week": 2,
+            "score": 322.5
+          },
+          {
+            "week": 4,
+            "score": 361.0
+          },
+          {
+            "week": 6,
+            "score": 262.5
+          },
+          {
+            "week": 11,
+            "score": 298.0
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 13",
+        "survivorEliminations": [
+          {
+            "week": 13,
+            "score": 207.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 0,
+        "weeklyTopPlayerWins": [],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -117.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 170,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2015,
+              "shared": false
+            }
+          ],
+          "ringCount": 1,
+          "podiumFinishes": [
+            {
+              "year": 2015,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2018,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2019,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2025,
+              "place": 2,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "80-67 (.544)*",
+          "careerHardwareNote": "1 ring (2015) · 2nd in 2025",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Josiah Trotter",
+        "nflTeam": "TB",
+        "pos": "LB",
+        "fantasyTeamId": "pocket",
+        "fantasyTeam": "Pocket Agents",
+        "fpts": 345.0,
+        "fpg": 26.54,
+        "overallRank": 17,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The 361 Club",
+        "tagline": "Owner of the season's highest score, bounced in the Quarterfinal.",
+        "roastBullets": [
+          "Posted 361 in Week 4 against Doubtpfizer, the highest single-week score of the season, and won 4 kitties.",
+          "Finished 8-6 with 3,630 PF, second-most in the league, and the 4 seed.",
+          "Lost 271–223.5 to TTAB in the Quarterfinal and still has $29 of FAAB left."
+        ]
+      }
+    },
+    {
+      "id": "ttab",
+      "name": "Towner Top Aga Bottom",
+      "displayName": "Towner Top Aga Bottom",
+      "owner": "Chase",
+      "color": "#A78BFA",
+      "logo": "img/logos/ttab.jpg",
+      "regularSeasonRank": 5,
+      "playoffSeed": 5,
+      "playoffStatus": "Championship bracket, #5 seed",
+      "record": {
+        "regularSeason": "8-6",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pf": 3368.5,
+        "pa": 3126,
+        "regularSeasonRank": 5,
+        "teamsJsonStandings": {
+          "record": "8-6-0",
+          "pf": 3369.5,
+          "pa": 3118,
+          "standingsRank": 5
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "pts": 271,
+          "oppPts": 223.5,
+          "result": "W",
+          "margin": 47.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "scheduled",
+          "bracket": "playoff",
+          "opponentId": "hyper",
+          "opponent": "The Hypersecretors"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 86,
+          "losses": 95,
+          "ties": 1,
+          "games": 182,
+          "winPct": 0.475
+        },
+        "expectedWins": 6.65,
+        "actualWins": 8.0,
+        "luckDelta": 1.35,
+        "medianRecord": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 41.7,
+        "label": "Caught Some Breaks"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 12,
+          "pts": 319.5,
+          "opponentId": "ultron",
+          "opponent": "Ultron",
+          "oppPts": 230.5,
+          "result": "W",
+          "margin": 89
+        },
+        "worstWeek": {
+          "week": 6,
+          "pts": 186.5,
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "oppPts": 189.5,
+          "result": "L",
+          "margin": 3
+        },
+        "biggestWin": {
+          "week": 1,
+          "pts": 315,
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "oppPts": 176.5,
+          "result": "W",
+          "margin": 138.5
+        },
+        "worstLoss": {
+          "week": 4,
+          "pts": 216,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 295.5,
+          "result": "L",
+          "margin": 79.5
+        },
+        "closestLoss": {
+          "week": 6,
+          "pts": 186.5,
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "oppPts": 189.5,
+          "result": "L",
+          "margin": 3
+        },
+        "powerRankingPeak": {
+          "rank": 1,
+          "weeks": [
+            1
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 11,
+          "weeks": [
+            10
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 1
+          },
+          {
+            "week": 2,
+            "rank": 3
+          },
+          {
+            "week": 3,
+            "rank": 7
+          },
+          {
+            "week": 5,
+            "rank": 10
+          },
+          {
+            "week": 6,
+            "rank": 6
+          },
+          {
+            "week": 7,
+            "rank": 8
+          },
+          {
+            "week": 8,
+            "rank": 9
+          },
+          {
+            "week": 9,
+            "rank": 9
+          },
+          {
+            "week": 10,
+            "rank": 11
+          },
+          {
+            "week": 11,
+            "rank": 8
+          },
+          {
+            "week": 12,
+            "rank": 5
+          },
+          {
+            "week": 13,
+            "rank": 4
+          },
+          {
+            "week": 14,
+            "rank": 6
+          },
+          {
+            "week": 15,
+            "rank": 5
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 117,
+        "wireRows": 111,
+        "addRows": 43,
+        "dropRows": 45,
+        "addDropRows": 23,
+        "transactionTradeRows": 6,
+        "completedTrades": 11,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "ultron"
+          ],
+          "trades": 4,
+          "teams": [
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Ultron": 4,
+          "The Eddies": 2,
+          "Substation": 2,
+          "The Hypersecretors": 1,
+          "Pocket Agents": 1,
+          "Saltese Slamm": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 96,
+        "faabSpentOnClaimsCheck": 96,
+        "faabTradedOut": 37,
+        "faabTradedIn": 18,
+        "faabRemaining": 0,
+        "paidClaims": 10,
+        "biggestSingleBid": [
+          {
+            "player": "Omar Cooper Jr.",
+            "amount": 19,
+            "week": 7,
+            "date": "2026-10-21"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 1,
+            "score": 315.0
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 6",
+        "survivorEliminations": [
+          {
+            "week": 6,
+            "score": 186.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 11,
+            "side": "defense",
+            "player": "Quinnen Williams",
+            "pos": "DL",
+            "pts": 44
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "wins": 0,
+          "losses": 4,
+          "ties": 0,
+          "games": 4,
+          "record": "0-4",
+          "pointDiff": -159.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "wins": 5,
+          "losses": 1,
+          "ties": 0,
+          "games": 6,
+          "record": "5-1",
+          "pointDiff": 173.5,
+          "winPct": 0.833
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2016,
+              "shared": false
+            }
+          ],
+          "ringCount": 1,
+          "podiumFinishes": [
+            {
+              "year": 2015,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2016,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2024,
+              "place": 2,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "90-72 (.556)",
+          "careerHardwareNote": "1 ring (2016) · 3rd in 2015 · 2nd in 2024",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Dillon Thieneman",
+        "nflTeam": "CHI",
+        "pos": "DB",
+        "fantasyTeamId": "ttab",
+        "fantasyTeam": "Towner Top Aga Bottom",
+        "fpts": 313.0,
+        "fpg": 20.87,
+        "overallRank": 38,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Slow Starter Who Peaked Late",
+        "tagline": "From No. 11 in the Week 10 board to a Semifinal seat.",
+        "roastBullets": [
+          "Won the Week 1 kitty with 315 and sat No. 1 on the Week 1 power rankings, then fell to No. 11 in the Week 10 board.",
+          "Finished 8-6, the 5 seed, and knocked out Pocket 271–223.5 in the Quarterfinal.",
+          "Made 11 trades, 4 of them with Ultron, and has $0 of FAAB left."
+        ]
+      }
+    },
+    {
+      "id": "newman",
+      "name": "Newman Lake Sleep Paralysis Demons",
+      "displayName": "Newman Lake Sleep Paralysis Demons",
+      "owner": "Ryan",
+      "color": "#22D3EE",
+      "logo": "img/logos/newman.jpg",
+      "regularSeasonRank": 6,
+      "playoffSeed": 6,
+      "playoffStatus": "Championship bracket, #6 seed",
+      "record": {
+        "regularSeason": "8-6",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pf": 3363,
+        "pa": 3342,
+        "regularSeasonRank": 6,
+        "teamsJsonStandings": {
+          "record": "8-6-0",
+          "pf": 3365,
+          "pa": 3332,
+          "standingsRank": 6
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "pts": 215.5,
+          "oppPts": 243.5,
+          "result": "L",
+          "margin": 28
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 97,
+          "losses": 83,
+          "ties": 2,
+          "games": 182,
+          "winPct": 0.538
+        },
+        "expectedWins": 7.54,
+        "actualWins": 8.0,
+        "luckDelta": 0.46,
+        "medianRecord": {
+          "wins": 9,
+          "losses": 4,
+          "ties": 1
+        },
+        "weeklyScoreStdDev": 34.0,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 8,
+          "pts": 317.5,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 268,
+          "result": "W",
+          "margin": 49.5
+        },
+        "worstWeek": {
+          "week": 11,
+          "pts": 184,
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "oppPts": 257.5,
+          "result": "L",
+          "margin": 73.5
+        },
+        "biggestWin": {
+          "week": 14,
+          "pts": 237,
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "oppPts": 179,
+          "result": "W",
+          "margin": 58
+        },
+        "worstLoss": {
+          "week": 11,
+          "pts": 184,
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "oppPts": 257.5,
+          "result": "L",
+          "margin": 73.5
+        },
+        "closestLoss": {
+          "week": 5,
+          "pts": 246.5,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 257,
+          "result": "L",
+          "margin": 10.5
+        },
+        "powerRankingPeak": {
+          "rank": 3,
+          "weeks": [
+            3
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 11,
+          "weeks": [
+            1,
+            12
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 11
+          },
+          {
+            "week": 2,
+            "rank": 7
+          },
+          {
+            "week": 3,
+            "rank": 3
+          },
+          {
+            "week": 5,
+            "rank": 4
+          },
+          {
+            "week": 6,
+            "rank": 7
+          },
+          {
+            "week": 7,
+            "rank": 6
+          },
+          {
+            "week": 8,
+            "rank": 8
+          },
+          {
+            "week": 9,
+            "rank": 5
+          },
+          {
+            "week": 10,
+            "rank": 8
+          },
+          {
+            "week": 11,
+            "rank": 10
+          },
+          {
+            "week": 12,
+            "rank": 11
+          },
+          {
+            "week": 13,
+            "rank": 7
+          },
+          {
+            "week": 14,
+            "rank": 5
+          },
+          {
+            "week": 15,
+            "rank": 4
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 75,
+        "wireRows": 72,
+        "addRows": 29,
+        "dropRows": 30,
+        "addDropRows": 13,
+        "transactionTradeRows": 3,
+        "completedTrades": 4,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "substation"
+          ],
+          "trades": 2,
+          "teams": [
+            "Substation"
+          ]
+        },
+        "tradePartners": {
+          "Substation": 2,
+          "Little Ass Boys": 1,
+          "Saltese Slamm": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 105,
+        "faabSpentOnClaimsCheck": 105,
+        "faabTradedOut": 10,
+        "faabTradedIn": 0,
+        "faabRemaining": 0,
+        "paidClaims": 16,
+        "biggestSingleBid": [
+          {
+            "player": "Kirk Cousins",
+            "amount": 16,
+            "week": 5,
+            "date": "2026-10-07"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 8,
+            "score": 317.5
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 10",
+        "survivorEliminations": [
+          {
+            "week": 10,
+            "score": 201.0
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 0,
+        "weeklyTopPlayerWins": [],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -224,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 117.5,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2020,
+              "shared": false
+            }
+          ],
+          "ringCount": 1,
+          "podiumFinishes": [
+            {
+              "year": 2020,
+              "place": 1,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "41-55 (.427)",
+          "careerHardwareNote": "1 ring (2020) · 2024 Chump",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Jordan Love",
+        "nflTeam": "GB",
+        "pos": "QB",
+        "fantasyTeamId": "newman",
+        "fantasyTeam": "Newman Lake Sleep Paralysis Demons",
+        "fpts": 387.0,
+        "fpg": 25.8,
+        "overallRank": 9,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Coin-Flip Crew",
+        "tagline": "8-6, a playoff spot, and a Quarterfinal exit.",
+        "roastBullets": [
+          "Finished 8-6 with 3,363 PF and 3,342 PA, about as even as a season gets, and took the 6 seed.",
+          "Won the Week 8 kitty with 317.5.",
+          "Lost 243.5–215.5 to the Goats in the Quarterfinal."
+        ]
+      }
+    },
+    {
+      "id": "substation",
+      "name": "Substation",
+      "displayName": "Substation",
+      "owner": "Nate",
+      "color": "#EAB308",
+      "logo": "img/logos/substation.jpg",
+      "regularSeasonRank": 7,
+      "playoffSeed": 7,
+      "playoffStatus": "Championship bracket, #7 seed",
+      "record": {
+        "regularSeason": "7-7",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pf": 3179.5,
+        "pa": 3134,
+        "regularSeasonRank": 7,
+        "teamsJsonStandings": {
+          "record": "7-7-0",
+          "pf": 3179.5,
+          "pa": 3148,
+          "standingsRank": 7
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "pts": 230,
+          "oppPts": 352,
+          "result": "L",
+          "margin": 122
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 77,
+          "losses": 105,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.423
+        },
+        "expectedWins": 5.92,
+        "actualWins": 7.0,
+        "luckDelta": 1.08,
+        "medianRecord": {
+          "wins": 5,
+          "losses": 9,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 49.2,
+        "label": "Caught Some Breaks"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 4,
+          "pts": 295.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 216,
+          "result": "W",
+          "margin": 79.5
+        },
+        "worstWeek": {
+          "week": 11,
+          "pts": 135.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 178,
+          "result": "L",
+          "margin": 42.5
+        },
+        "biggestWin": {
+          "week": 14,
+          "pts": 293.5,
+          "opponentId": "ultron",
+          "opponent": "Ultron",
+          "oppPts": 207.5,
+          "result": "W",
+          "margin": 86
+        },
+        "worstLoss": {
+          "week": 8,
+          "pts": 203.5,
+          "opponentId": "hyper",
+          "opponent": "The Hypersecretors",
+          "oppPts": 257,
+          "result": "L",
+          "margin": 53.5
+        },
+        "closestLoss": {
+          "week": 13,
+          "pts": 215,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 226,
+          "result": "L",
+          "margin": 11
+        },
+        "powerRankingPeak": {
+          "rank": 3,
+          "weeks": [
+            11
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 13,
+          "weeks": [
+            3
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 12
+          },
+          {
+            "week": 2,
+            "rank": 12
+          },
+          {
+            "week": 3,
+            "rank": 13
+          },
+          {
+            "week": 5,
+            "rank": 7
+          },
+          {
+            "week": 6,
+            "rank": 5
+          },
+          {
+            "week": 7,
+            "rank": 7
+          },
+          {
+            "week": 8,
+            "rank": 5
+          },
+          {
+            "week": 9,
+            "rank": 10
+          },
+          {
+            "week": 10,
+            "rank": 5
+          },
+          {
+            "week": 11,
+            "rank": 3
+          },
+          {
+            "week": 12,
+            "rank": 7
+          },
+          {
+            "week": 13,
+            "rank": 9
+          },
+          {
+            "week": 14,
+            "rank": 10
+          },
+          {
+            "week": 15,
+            "rank": 8
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 177,
+        "wireRows": 158,
+        "addRows": 64,
+        "dropRows": 63,
+        "addDropRows": 31,
+        "transactionTradeRows": 19,
+        "completedTrades": 20,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese",
+            "ultron"
+          ],
+          "trades": 4,
+          "teams": [
+            "Saltese Slamm",
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Saltese Slamm": 4,
+          "Ultron": 4,
+          "The Eddies": 3,
+          "The Hypersecretors": 2,
+          "Newman Lake Sleep Paralysis Demons": 2,
+          "Towner Top Aga Bottom": 2,
+          "Little Ass Boys": 1,
+          "Drummond Dongers": 1,
+          "Pocket Agents": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 149,
+        "faabSpentOnClaimsCheck": 149,
+        "faabTradedOut": 35,
+        "faabTradedIn": 59,
+        "faabRemaining": 0,
+        "paidClaims": 20,
+        "biggestSingleBid": [
+          {
+            "player": "KC Concepcion",
+            "amount": 21,
+            "week": 8,
+            "date": "2026-10-28"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Weeks 8 and 11",
+        "survivorEliminations": [
+          {
+            "week": 8,
+            "score": 203.5
+          },
+          {
+            "week": 11,
+            "score": 135.5
+          }
+        ],
+        "survivorReentryWeeks": [
+          11
+        ],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 10,
+            "side": "defense",
+            "player": "Kaden Elliss",
+            "pos": "LB",
+            "pts": 47
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -125.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 74.5,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2018,
+              "shared": false
+            },
+            {
+              "year": 2019,
+              "shared": false
+            }
+          ],
+          "ringCount": 2,
+          "podiumFinishes": [
+            {
+              "year": 2018,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2019,
+              "place": 1,
+              "shared": false
+            },
+            {
+              "year": 2022,
+              "place": 2,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "69-52-1 (.569)",
+          "careerHardwareNote": "2 rings (2018, 2019) · 2nd in 2022",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Kyle Hamilton",
+        "nflTeam": "BAL",
+        "pos": "DB",
+        "fantasyTeamId": "substation",
+        "fantasyTeam": "Substation",
+        "fpts": 303.0,
+        "fpg": 21.64,
+        "overallRank": 32,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Chaos Agent",
+        "tagline": "Biggest scoring swings in the WU, a Last Ride title, and a 7 seed.",
+        "roastBullets": [
+          "Weekly scores swung more than any team in the league (standard deviation 49.2), from 295.5 in Week 4 down to 135.5 in Week 11, the lowest score of the season.",
+          "Won the Last Ride and got back on the bus for Week 11, then went off again at 135.5 that same week.",
+          "Made 20 trades, tied for the most, spent $149 on claims, the most in the league, and finished 7-7 to sneak in as the 7 seed. Lost 352–230 to Doubtpfizer."
+        ]
+      }
+    },
+    {
+      "id": "hyper",
+      "name": "The Hypersecretors",
+      "displayName": "The Hypersecretors",
+      "owner": "Jacob",
+      "color": "#14B8A6",
+      "logo": "img/logos/hyper.jpg",
+      "regularSeasonRank": 8,
+      "playoffSeed": 8,
+      "playoffStatus": "Championship bracket, #8 seed",
+      "record": {
+        "regularSeason": "6-8",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pf": 3523,
+        "pa": 3538.5,
+        "regularSeasonRank": 8,
+        "teamsJsonStandings": {
+          "record": "6-8-0",
+          "pf": 3521,
+          "pa": 3545.5,
+          "standingsRank": 8
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "playoff",
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "pts": 256,
+          "oppPts": 232,
+          "result": "W",
+          "margin": 24
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "scheduled",
+          "bracket": "playoff",
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 122,
+          "losses": 60,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.67
+        },
+        "expectedWins": 9.38,
+        "actualWins": 6.0,
+        "luckDelta": -3.38,
+        "medianRecord": {
+          "wins": 11,
+          "losses": 3,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 25.1,
+        "label": "Cursed Schedule"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 9,
+          "pts": 296.5,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 252,
+          "result": "W",
+          "margin": 44.5
+        },
+        "worstWeek": {
+          "week": 11,
+          "pts": 193.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 238,
+          "result": "L",
+          "margin": 44.5
+        },
+        "biggestWin": {
+          "week": 8,
+          "pts": 257,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 203.5,
+          "result": "W",
+          "margin": 53.5
+        },
+        "worstLoss": {
+          "week": 4,
+          "pts": 234.5,
+          "opponentId": "lab",
+          "opponent": "Little Ass Boys",
+          "oppPts": 280,
+          "result": "L",
+          "margin": 45.5
+        },
+        "closestLoss": {
+          "week": 2,
+          "pts": 272,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 279,
+          "result": "L",
+          "margin": 7
+        },
+        "powerRankingPeak": {
+          "rank": 2,
+          "weeks": [
+            1,
+            10
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 9,
+          "weeks": [
+            7
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 2
+          },
+          {
+            "week": 2,
+            "rank": 6
+          },
+          {
+            "week": 3,
+            "rank": 6
+          },
+          {
+            "week": 5,
+            "rank": 8
+          },
+          {
+            "week": 6,
+            "rank": 8
+          },
+          {
+            "week": 7,
+            "rank": 9
+          },
+          {
+            "week": 8,
+            "rank": 7
+          },
+          {
+            "week": 9,
+            "rank": 6
+          },
+          {
+            "week": 10,
+            "rank": 2
+          },
+          {
+            "week": 11,
+            "rank": 6
+          },
+          {
+            "week": 12,
+            "rank": 8
+          },
+          {
+            "week": 13,
+            "rank": 6
+          },
+          {
+            "week": 14,
+            "rank": 7
+          },
+          {
+            "week": 15,
+            "rank": 7
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 185,
+        "wireRows": 179,
+        "addRows": 81,
+        "dropRows": 75,
+        "addDropRows": 23,
+        "transactionTradeRows": 6,
+        "completedTrades": 5,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "substation",
+            "ultron"
+          ],
+          "trades": 2,
+          "teams": [
+            "Substation",
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Ultron": 2,
+          "Substation": 2,
+          "Towner Top Aga Bottom": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 127,
+        "faabSpentOnClaimsCheck": 127,
+        "faabTradedOut": 0,
+        "faabTradedIn": 17,
+        "faabRemaining": 0,
+        "paidClaims": 25,
+        "biggestSingleBid": [
+          {
+            "player": "Jaxson Dart",
+            "amount": 16,
+            "week": 2,
+            "date": "2026-09-16"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 9,
+            "score": 296.5
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 14",
+        "survivorEliminations": [
+          {
+            "week": 14,
+            "score": 255.0
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 7,
+            "side": "defense",
+            "player": "Blake Cashman",
+            "pos": "LB",
+            "pts": 60
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": null,
+        "victim": null,
+        "note": "No opponent with 3+ meetings yet (2026 rookie owner; does not inherit the previous owner's games).",
+        "season2026HeadToHead": [
+          {
+            "opponentId": "dongers",
+            "opponent": "Drummond Dongers",
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "games": 2,
+            "record": "1-1",
+            "pointDiff": -16
+          },
+          {
+            "opponentId": "slumlords",
+            "opponent": "Indian Trail Slumlords",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -17.5
+          },
+          {
+            "opponentId": "lab",
+            "opponent": "Little Ass Boys",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -45.5
+          },
+          {
+            "opponentId": "morningside",
+            "opponent": "Morningside Muff Divers",
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "games": 1,
+            "record": "1-0",
+            "pointDiff": 48
+          },
+          {
+            "opponentId": "doubtpfizer",
+            "opponent": "Mrs. Doubtpfizer",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -18
+          },
+          {
+            "opponentId": "newman",
+            "opponent": "Newman Lake Sleep Paralysis Demons",
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "games": 1,
+            "record": "1-0",
+            "pointDiff": 44.5
+          },
+          {
+            "opponentId": "pocket",
+            "opponent": "Pocket Agents",
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "games": 1,
+            "record": "1-0",
+            "pointDiff": 18
+          },
+          {
+            "opponentId": "saltese",
+            "opponent": "Saltese Slamm",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -7
+          },
+          {
+            "opponentId": "substation",
+            "opponent": "Substation",
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "games": 1,
+            "record": "1-0",
+            "pointDiff": 53.5
+          },
+          {
+            "opponentId": "eddies",
+            "opponent": "The Eddies",
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "games": 2,
+            "record": "1-1",
+            "pointDiff": 15
+          },
+          {
+            "opponentId": "ttab",
+            "opponent": "Towner Top Aga Bottom",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -44.5
+          },
+          {
+            "opponentId": "ultron",
+            "opponent": "Ultron",
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "games": 1,
+            "record": "0-1",
+            "pointDiff": -44
+          },
+          {
+            "opponentId": "goats",
+            "opponent": "Valley Old Goats",
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "games": 1,
+            "record": "1-0",
+            "pointDiff": 22
+          }
+        ],
+        "history": {
+          "rings": [],
+          "ringCount": 0,
+          "podiumFinishes": [],
+          "careerRecordThrough2025": "—",
+          "careerHardwareNote": "—",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Josh Allen",
+        "nflTeam": "BUF",
+        "pos": "QB",
+        "fantasyTeamId": "hyper",
+        "fantasyTeam": "The Hypersecretors",
+        "fpts": 385.0,
+        "fpg": 25.67,
+        "overallRank": 8,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Rookie Gatecrasher",
+        "tagline": "The most cursed schedule in the WU, then a first-round upset of the 1 seed.",
+        "roastBullets": [
+          "Scored 3,523 PF, fourth-most in the league, but finished 6-8. All-play says that was worth about 9.4 wins, a -3.4-win schedule hit, the worst in the WU.",
+          "Got the 8 seed anyway, then knocked out the 1-seed Eddies 256–232 in the Quarterfinal.",
+          "Logged 179 wire rows, second-most in the league, and made 5 trades."
+        ]
+      }
+    },
+    {
+      "id": "lab",
+      "name": "Little Ass Boys",
+      "displayName": "Little Ass Boys",
+      "owner": "Jesse",
+      "color": "#EF4444",
+      "logo": "img/logos/lab.jpg",
+      "regularSeasonRank": 9,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "6-8",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pf": 3261.5,
+        "pa": 3289,
+        "regularSeasonRank": 9,
+        "teamsJsonStandings": {
+          "record": "6-8-0",
+          "pf": 3264.5,
+          "pa": 3288,
+          "standingsRank": 9
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "bye": true,
+          "pts": 242.5,
+          "note": "Losers Bracket Round 1 bye"
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 85,
+          "losses": 97,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.467
+        },
+        "expectedWins": 6.54,
+        "actualWins": 6.0,
+        "luckDelta": -0.54,
+        "medianRecord": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 30.7,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 5,
+          "pts": 299.5,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 203,
+          "result": "W",
+          "margin": 96.5
+        },
+        "worstWeek": {
+          "week": 2,
+          "pts": 182,
+          "opponentId": "ultron",
+          "opponent": "Ultron",
+          "oppPts": 200.5,
+          "result": "L",
+          "margin": 18.5
+        },
+        "biggestWin": {
+          "week": 5,
+          "pts": 299.5,
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "oppPts": 203,
+          "result": "W",
+          "margin": 96.5
+        },
+        "worstLoss": {
+          "week": 10,
+          "pts": 198,
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "oppPts": 272,
+          "result": "L",
+          "margin": 74
+        },
+        "closestLoss": {
+          "week": 12,
+          "pts": 208,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 214.5,
+          "result": "L",
+          "margin": 6.5
+        },
+        "powerRankingPeak": {
+          "rank": 2,
+          "weeks": [
+            6,
+            7
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 12,
+          "weeks": [
+            12,
+            13
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 6
+          },
+          {
+            "week": 2,
+            "rank": 11
+          },
+          {
+            "week": 3,
+            "rank": 5
+          },
+          {
+            "week": 5,
+            "rank": 3
+          },
+          {
+            "week": 6,
+            "rank": 2
+          },
+          {
+            "week": 7,
+            "rank": 2
+          },
+          {
+            "week": 8,
+            "rank": 3
+          },
+          {
+            "week": 9,
+            "rank": 4
+          },
+          {
+            "week": 10,
+            "rank": 10
+          },
+          {
+            "week": 11,
+            "rank": 11
+          },
+          {
+            "week": 12,
+            "rank": 12
+          },
+          {
+            "week": 13,
+            "rank": 12
+          },
+          {
+            "week": 14,
+            "rank": 8
+          },
+          {
+            "week": 15,
+            "rank": 10
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 38,
+        "wireRows": 37,
+        "addRows": 14,
+        "dropRows": 15,
+        "addDropRows": 8,
+        "transactionTradeRows": 1,
+        "completedTrades": 5,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese"
+          ],
+          "trades": 2,
+          "teams": [
+            "Saltese Slamm"
+          ]
+        },
+        "tradePartners": {
+          "Saltese Slamm": 2,
+          "The Eddies": 1,
+          "Newman Lake Sleep Paralysis Demons": 1,
+          "Substation": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 93,
+        "faabSpentOnClaimsCheck": 93,
+        "faabTradedOut": 0,
+        "faabTradedIn": 0,
+        "faabRemaining": 22,
+        "paidClaims": 12,
+        "biggestSingleBid": [
+          {
+            "player": "Jaylen Wright",
+            "amount": 26,
+            "week": 4,
+            "date": "2026-09-30"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 5,
+            "score": 299.5
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 9",
+        "survivorEliminations": [
+          {
+            "week": 9,
+            "score": 214.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 9,
+            "side": "offense",
+            "player": "C.J. Stroud",
+            "pos": "QB",
+            "pts": 62
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -217,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 124,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [],
+          "ringCount": 0,
+          "podiumFinishes": [
+            {
+              "year": 2023,
+              "place": 3,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "43-53 (.448)",
+          "careerHardwareNote": "0 rings · 3rd in 2023",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Drue Tranquill",
+        "nflTeam": "KC",
+        "pos": "LB",
+        "fantasyTeamId": "lab",
+        "fantasyTeam": "Little Ass Boys",
+        "fpts": 294.0,
+        "fpg": 21.0,
+        "overallRank": 41,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Early Bloomer",
+        "tagline": "No. 2 in the power rankings in Weeks 6 and 7, then a slide out of the playoffs.",
+        "roastBullets": [
+          "Peaked at No. 2 in the power rankings in Weeks 6 and 7, then finished 6-8 and missed the playoffs.",
+          "Scored 299.5 in Week 5 to win that week's kitty.",
+          "Drew a Week 15 consolation bye and has $22 of FAAB left."
+        ]
+      }
+    },
+    {
+      "id": "ultron",
+      "name": "Ultron",
+      "displayName": "Ultron",
+      "owner": "Aga",
+      "color": "#E11D48",
+      "logo": "img/logos/ultron.jpg",
+      "regularSeasonRank": 10,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "6-8",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pf": 3090.5,
+        "pa": 3307.5,
+        "regularSeasonRank": 10,
+        "teamsJsonStandings": {
+          "record": "6-8-0",
+          "pf": 3088.5,
+          "pa": 3313.5,
+          "standingsRank": 10
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "bye": true,
+          "pts": 212.5,
+          "note": "Losers Bracket Round 1 bye"
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 67,
+          "losses": 115,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.368
+        },
+        "expectedWins": 5.15,
+        "actualWins": 6.0,
+        "luckDelta": 0.85,
+        "medianRecord": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 32.2,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 7,
+          "pts": 269.5,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 236.0,
+          "result": "W",
+          "margin": 33.5
+        },
+        "worstWeek": {
+          "week": 13,
+          "pts": 148,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 203,
+          "result": "L",
+          "margin": 55
+        },
+        "biggestWin": {
+          "week": 10,
+          "pts": 265,
+          "opponentId": "hyper",
+          "opponent": "The Hypersecretors",
+          "oppPts": 221,
+          "result": "W",
+          "margin": 44
+        },
+        "worstLoss": {
+          "week": 12,
+          "pts": 230.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 319.5,
+          "result": "L",
+          "margin": 89
+        },
+        "closestLoss": {
+          "week": 1,
+          "pts": 180,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 193,
+          "result": "L",
+          "margin": 13
+        },
+        "powerRankingPeak": {
+          "rank": 6,
+          "weeks": [
+            12
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 14,
+          "weeks": [
+            6
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 13
+          },
+          {
+            "week": 2,
+            "rank": 10
+          },
+          {
+            "week": 3,
+            "rank": 12
+          },
+          {
+            "week": 5,
+            "rank": 13
+          },
+          {
+            "week": 6,
+            "rank": 14
+          },
+          {
+            "week": 7,
+            "rank": 13
+          },
+          {
+            "week": 8,
+            "rank": 11
+          },
+          {
+            "week": 9,
+            "rank": 11
+          },
+          {
+            "week": 10,
+            "rank": 9
+          },
+          {
+            "week": 11,
+            "rank": 7
+          },
+          {
+            "week": 12,
+            "rank": 6
+          },
+          {
+            "week": 13,
+            "rank": 8
+          },
+          {
+            "week": 14,
+            "rank": 11
+          },
+          {
+            "week": 15,
+            "rank": 13
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 194,
+        "wireRows": 184,
+        "addRows": 63,
+        "dropRows": 64,
+        "addDropRows": 57,
+        "transactionTradeRows": 10,
+        "completedTrades": 20,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese",
+            "substation",
+            "ttab"
+          ],
+          "trades": 4,
+          "teams": [
+            "Saltese Slamm",
+            "Substation",
+            "Towner Top Aga Bottom"
+          ]
+        },
+        "tradePartners": {
+          "Saltese Slamm": 4,
+          "Towner Top Aga Bottom": 4,
+          "Substation": 4,
+          "Mrs. Doubtpfizer": 2,
+          "The Hypersecretors": 2,
+          "The Eddies": 2,
+          "Pocket Agents": 1,
+          "Indian Trail Slumlords": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 122,
+        "faabSpentOnClaimsCheck": 122,
+        "faabTradedOut": 50,
+        "faabTradedIn": 52,
+        "faabRemaining": 0,
+        "paidClaims": 17,
+        "biggestSingleBid": [
+          {
+            "player": "Bryce Young",
+            "amount": 41,
+            "week": 3,
+            "date": "2026-09-23"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 5",
+        "survivorEliminations": [
+          {
+            "week": 5,
+            "score": 207
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 0,
+        "weeklyTopPlayerWins": [],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "wins": 0,
+          "losses": 4,
+          "ties": 0,
+          "games": 4,
+          "record": "0-4",
+          "pointDiff": -269,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 108,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2014,
+              "shared": true
+            },
+            {
+              "year": 2022,
+              "shared": false
+            }
+          ],
+          "ringCount": 2,
+          "podiumFinishes": [
+            {
+              "year": 2014,
+              "place": 1,
+              "shared": true
+            },
+            {
+              "year": 2022,
+              "place": 1,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "90-72 (.556)",
+          "careerHardwareNote": "2 rings (2014 shared, 2022 solo)",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Nick Bolton",
+        "nflTeam": "KC",
+        "pos": "LB",
+        "fantasyTeamId": "ultron",
+        "fantasyTeam": "Ultron",
+        "fpts": 335.0,
+        "fpg": 23.93,
+        "overallRank": 18,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Trade Machine",
+        "tagline": "Tied for the most trades in the WU, and missed the playoffs at 6-8.",
+        "roastBullets": [
+          "Made 20 trades, tied for the most in the league, 4 of them each with Saltese, TTAB and Substation.",
+          "Logged 184 wire rows, the most in the league.",
+          "Finished 6-8 and drew a Week 15 consolation bye."
+        ]
+      }
+    },
+    {
+      "id": "saltese",
+      "name": "Saltese Slamm",
+      "displayName": "Saltese Slamm",
+      "owner": "Larry",
+      "color": "#F59E0B",
+      "logo": "img/logos/saltese.jpg",
+      "regularSeasonRank": 11,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "6-8",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pf": 3065.5,
+        "pa": 3350.5,
+        "regularSeasonRank": 11,
+        "teamsJsonStandings": {
+          "record": "6-8-0",
+          "pf": 3062.5,
+          "pa": 3351.5,
+          "standingsRank": 11
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "pts": 177,
+          "oppPts": 204.5,
+          "result": "L",
+          "margin": 27.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 56,
+          "losses": 124,
+          "ties": 2,
+          "games": 182,
+          "winPct": 0.313
+        },
+        "expectedWins": 4.38,
+        "actualWins": 6.0,
+        "luckDelta": 1.62,
+        "medianRecord": {
+          "wins": 3,
+          "losses": 11,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 29.0,
+        "label": "Caught Some Breaks"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 2,
+          "pts": 279,
+          "opponentId": "hyper",
+          "opponent": "The Hypersecretors",
+          "oppPts": 272,
+          "result": "W",
+          "margin": 7
+        },
+        "worstWeek": {
+          "week": 11,
+          "pts": 178,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 135.5,
+          "result": "W",
+          "margin": 42.5
+        },
+        "biggestWin": {
+          "week": 13,
+          "pts": 203,
+          "opponentId": "ultron",
+          "opponent": "Ultron",
+          "oppPts": 148,
+          "result": "W",
+          "margin": 55
+        },
+        "worstLoss": {
+          "week": 10,
+          "pts": 179.5,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 341.5,
+          "result": "L",
+          "margin": 162
+        },
+        "closestLoss": {
+          "week": 6,
+          "pts": 259.0,
+          "opponentId": "pocket",
+          "opponent": "Pocket Agents",
+          "oppPts": 262.5,
+          "result": "L",
+          "margin": 3.5
+        },
+        "powerRankingPeak": {
+          "rank": 1,
+          "weeks": [
+            2
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 13,
+          "weeks": [
+            10,
+            11,
+            12
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 4
+          },
+          {
+            "week": 2,
+            "rank": 1
+          },
+          {
+            "week": 3,
+            "rank": 4
+          },
+          {
+            "week": 5,
+            "rank": 11
+          },
+          {
+            "week": 6,
+            "rank": 12
+          },
+          {
+            "week": 7,
+            "rank": 11
+          },
+          {
+            "week": 8,
+            "rank": 10
+          },
+          {
+            "week": 9,
+            "rank": 12
+          },
+          {
+            "week": 10,
+            "rank": 13
+          },
+          {
+            "week": 11,
+            "rank": 13
+          },
+          {
+            "week": 12,
+            "rank": 13
+          },
+          {
+            "week": 13,
+            "rank": 11
+          },
+          {
+            "week": 14,
+            "rank": 9
+          },
+          {
+            "week": 15,
+            "rank": 12
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 145,
+        "wireRows": 135,
+        "addRows": 51,
+        "dropRows": 53,
+        "addDropRows": 31,
+        "transactionTradeRows": 10,
+        "completedTrades": 19,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "substation",
+            "ultron"
+          ],
+          "trades": 4,
+          "teams": [
+            "Substation",
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Substation": 4,
+          "Ultron": 4,
+          "The Eddies": 3,
+          "Pocket Agents": 2,
+          "Little Ass Boys": 2,
+          "Morningside Muff Divers": 1,
+          "Drummond Dongers": 1,
+          "Towner Top Aga Bottom": 1,
+          "Newman Lake Sleep Paralysis Demons": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 110,
+        "faabSpentOnClaimsCheck": 110,
+        "faabTradedOut": 34,
+        "faabTradedIn": 25,
+        "faabRemaining": 6,
+        "paidClaims": 24,
+        "biggestSingleBid": [
+          {
+            "player": "Denzel Boston",
+            "amount": 31,
+            "week": 3,
+            "date": "2026-09-23"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 4",
+        "survivorEliminations": [
+          {
+            "week": 4,
+            "score": 206.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 0,
+        "weeklyTopPlayerWins": [],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -191.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 124.5,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2021,
+              "shared": false
+            }
+          ],
+          "ringCount": 1,
+          "podiumFinishes": [
+            {
+              "year": 2014,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2021,
+              "place": 1,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "79-83 (.488)",
+          "careerHardwareNote": "1 ring (2021) · 3rd in 2014",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "C.J. Stroud",
+        "nflTeam": "HOU",
+        "pos": "QB",
+        "fantasyTeamId": "saltese",
+        "fantasyTeam": "Saltese Slamm",
+        "fpts": 357.0,
+        "fpg": 23.8,
+        "overallRank": 14,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Week 1 Giant Killer",
+        "tagline": "Beat The Eddies in Week 1, finished 6-8.",
+        "roastBullets": [
+          "Opened the season by beating The Eddies 255–241 in Week 1 and hit No. 1 in the Week 2 power rankings.",
+          "Took the season's worst beating, 179.5–341.5 against Doubtpfizer in Week 10, a 162-point loss.",
+          "Made 19 trades and finished 6-8. Lost 204.5–177 to Morningside in the Week 15 consolation game."
+        ]
+      }
+    },
+    {
+      "id": "dongers",
+      "name": "Drummond Dongers",
+      "displayName": "Drummond Dongers",
+      "owner": "Big Show",
+      "color": "#F97316",
+      "logo": "img/logos/dongers.jpg",
+      "regularSeasonRank": 12,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "5-9",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pf": 3429,
+        "pa": 3500,
+        "regularSeasonRank": 12,
+        "teamsJsonStandings": {
+          "record": "5-9-0",
+          "pf": 3434,
+          "pa": 3503,
+          "standingsRank": 12
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "pts": 210,
+          "oppPts": 257.5,
+          "result": "L",
+          "margin": 47.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 99,
+          "losses": 81,
+          "ties": 2,
+          "games": 182,
+          "winPct": 0.549
+        },
+        "expectedWins": 7.69,
+        "actualWins": 5.0,
+        "luckDelta": -2.69,
+        "medianRecord": {
+          "wins": 9,
+          "losses": 5,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 41.9,
+        "label": "Cursed Schedule"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 10,
+          "pts": 289.5,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 294,
+          "result": "L",
+          "margin": 4.5
+        },
+        "worstWeek": {
+          "week": 2,
+          "pts": 158.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 188.5,
+          "result": "L",
+          "margin": 30
+        },
+        "biggestWin": {
+          "week": 11,
+          "pts": 277,
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "oppPts": 237,
+          "result": "W",
+          "margin": 40
+        },
+        "worstLoss": {
+          "week": 12,
+          "pts": 274.5,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 334.5,
+          "result": "L",
+          "margin": 60
+        },
+        "closestLoss": {
+          "week": 10,
+          "pts": 289.5,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 294,
+          "result": "L",
+          "margin": 4.5
+        },
+        "powerRankingPeak": {
+          "rank": 8,
+          "weeks": [
+            1
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 14,
+          "weeks": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            14
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 8
+          },
+          {
+            "week": 2,
+            "rank": 14
+          },
+          {
+            "week": 3,
+            "rank": 14
+          },
+          {
+            "week": 5,
+            "rank": 14
+          },
+          {
+            "week": 6,
+            "rank": 13
+          },
+          {
+            "week": 7,
+            "rank": 14
+          },
+          {
+            "week": 8,
+            "rank": 14
+          },
+          {
+            "week": 9,
+            "rank": 13
+          },
+          {
+            "week": 10,
+            "rank": 12
+          },
+          {
+            "week": 11,
+            "rank": 12
+          },
+          {
+            "week": 12,
+            "rank": 10
+          },
+          {
+            "week": 13,
+            "rank": 13
+          },
+          {
+            "week": 14,
+            "rank": 14
+          },
+          {
+            "week": 15,
+            "rank": 9
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 48,
+        "wireRows": 46,
+        "addRows": 14,
+        "dropRows": 16,
+        "addDropRows": 16,
+        "transactionTradeRows": 2,
+        "completedTrades": 2,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "saltese",
+            "substation"
+          ],
+          "trades": 1,
+          "teams": [
+            "Saltese Slamm",
+            "Substation"
+          ]
+        },
+        "tradePartners": {
+          "Saltese Slamm": 1,
+          "Substation": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 111,
+        "faabSpentOnClaimsCheck": 111,
+        "faabTradedOut": 3,
+        "faabTradedIn": 0,
+        "faabRemaining": 1,
+        "paidClaims": 9,
+        "biggestSingleBid": [
+          {
+            "player": "Isaiah McDuffie",
+            "amount": 42,
+            "week": 5,
+            "date": "2026-10-07"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 2",
+        "survivorEliminations": [
+          {
+            "week": 2,
+            "score": 158.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 7,
+            "side": "offense",
+            "player": "Tony Pollard",
+            "pos": "RB",
+            "pts": 44
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": [
+          {
+            "award": "Top Offensive Player",
+            "rank": 2,
+            "player": "Jaxon Smith-Njigba",
+            "pos": "WR",
+            "pts": 434
+          },
+          {
+            "award": "Top Offensive Player",
+            "rank": 3,
+            "player": "Joe Burrow",
+            "pos": "QB",
+            "pts": 404
+          }
+        ]
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "wins": 0,
+          "losses": 5,
+          "ties": 0,
+          "games": 5,
+          "record": "0-5",
+          "pointDiff": -230.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "slumlords",
+          "opponent": "Indian Trail Slumlords",
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "games": 3,
+          "record": "3-0",
+          "pointDiff": 176,
+          "winPct": 1.0
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [],
+          "ringCount": 0,
+          "podiumFinishes": [
+            {
+              "year": 2020,
+              "place": 3,
+              "shared": false
+            },
+            {
+              "year": 2022,
+              "place": 3,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "57-51-1 (.527)",
+          "careerHardwareNote": "0 rings · 3rd in 2020, 2022",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Jaxon Smith-Njigba",
+        "nflTeam": "SEA",
+        "pos": "WR",
+        "fantasyTeamId": "dongers",
+        "fantasyTeam": "Drummond Dongers",
+        "fpts": 434.0,
+        "fpg": 31.0,
+        "overallRank": 2,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Unlucky Scorer",
+        "tagline": "More points than three playoff teams, still 5-9.",
+        "roastBullets": [
+          "Scored 3,429 PF, more than the SPD's, TTAB and the Goats, but finished 5-9. Luck delta: -2.7 wins.",
+          "Dropped $42 on Isaiah McDuffie, the second-biggest claim of the season.",
+          "Lost 257.5–210 to the Slumlords in the Week 15 consolation game."
+        ]
+      }
+    },
+    {
+      "id": "slumlords",
+      "name": "Indian Trail Slumlords",
+      "displayName": "Indian Trail Slumlords",
+      "owner": "Towner",
+      "color": "#8B5CF6",
+      "logo": "img/logos/slumlords.jpg",
+      "regularSeasonRank": 13,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "5-9",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pf": 3416.5,
+        "pa": 3605,
+        "regularSeasonRank": 13,
+        "teamsJsonStandings": {
+          "record": "5-9-0",
+          "pf": 3413.5,
+          "pa": 3601,
+          "standingsRank": 13
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "opponentId": "dongers",
+          "opponent": "Drummond Dongers",
+          "pts": 257.5,
+          "oppPts": 210,
+          "result": "W",
+          "margin": 47.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 99,
+          "losses": 83,
+          "ties": 0,
+          "games": 182,
+          "winPct": 0.544
+        },
+        "expectedWins": 7.62,
+        "actualWins": 5.0,
+        "luckDelta": -2.62,
+        "medianRecord": {
+          "wins": 9,
+          "losses": 5,
+          "ties": 0
+        },
+        "weeklyScoreStdDev": 33.7,
+        "label": "Cursed Schedule"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 8,
+          "pts": 305,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 235.5,
+          "result": "W",
+          "margin": 69.5
+        },
+        "worstWeek": {
+          "week": 1,
+          "pts": 176.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 315,
+          "result": "L",
+          "margin": 138.5
+        },
+        "biggestWin": {
+          "week": 9,
+          "pts": 271.5,
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "oppPts": 188.5,
+          "result": "W",
+          "margin": 83
+        },
+        "worstLoss": {
+          "week": 1,
+          "pts": 176.5,
+          "opponentId": "ttab",
+          "opponent": "Towner Top Aga Bottom",
+          "oppPts": 315,
+          "result": "L",
+          "margin": 138.5
+        },
+        "closestLoss": {
+          "week": 4,
+          "pts": 218.5,
+          "opponentId": "eddies",
+          "opponent": "The Eddies",
+          "oppPts": 226,
+          "result": "L",
+          "margin": 7.5
+        },
+        "powerRankingPeak": {
+          "rank": 4,
+          "weeks": [
+            10
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 14,
+          "weeks": [
+            1
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 14
+          },
+          {
+            "week": 2,
+            "rank": 13
+          },
+          {
+            "week": 3,
+            "rank": 8
+          },
+          {
+            "week": 5,
+            "rank": 12
+          },
+          {
+            "week": 6,
+            "rank": 9
+          },
+          {
+            "week": 7,
+            "rank": 5
+          },
+          {
+            "week": 8,
+            "rank": 12
+          },
+          {
+            "week": 9,
+            "rank": 7
+          },
+          {
+            "week": 10,
+            "rank": 4
+          },
+          {
+            "week": 11,
+            "rank": 9
+          },
+          {
+            "week": 12,
+            "rank": 9
+          },
+          {
+            "week": 13,
+            "rank": 10
+          },
+          {
+            "week": 14,
+            "rank": 12
+          },
+          {
+            "week": 15,
+            "rank": 11
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 72,
+        "wireRows": 71,
+        "addRows": 32,
+        "dropRows": 28,
+        "addDropRows": 11,
+        "transactionTradeRows": 1,
+        "completedTrades": 1,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "ultron"
+          ],
+          "trades": 1,
+          "teams": [
+            "Ultron"
+          ]
+        },
+        "tradePartners": {
+          "Ultron": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 130,
+        "faabSpentOnClaimsCheck": 130,
+        "faabTradedOut": 0,
+        "faabTradedIn": 15,
+        "faabRemaining": 0,
+        "paidClaims": 13,
+        "biggestSingleBid": [
+          {
+            "player": "Will Shipley",
+            "amount": 30,
+            "week": 5,
+            "date": "2026-10-07"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 1,
+        "weeklyKittyWeeks": [
+          {
+            "week": 3,
+            "score": 299.0
+          }
+        ],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 1",
+        "survivorEliminations": [
+          {
+            "week": 1,
+            "score": 176.5
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 0,
+        "weeklyTopPlayerWins": [],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": [
+          {
+            "award": "Top Offensive Player",
+            "rank": 1,
+            "player": "Jahmyr Gibbs",
+            "pos": "RB",
+            "pts": 466
+          }
+        ]
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "dongers",
+          "opponent": "Drummond Dongers",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -176,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "morningside",
+          "opponent": "Morningside Muff Divers",
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "games": 3,
+          "record": "2-1",
+          "pointDiff": 63.5,
+          "winPct": 0.667
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [
+            {
+              "year": 2014,
+              "shared": true
+            }
+          ],
+          "ringCount": 1,
+          "podiumFinishes": [
+            {
+              "year": 2014,
+              "place": 1,
+              "shared": true
+            },
+            {
+              "year": 2019,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2020,
+              "place": 2,
+              "shared": false
+            },
+            {
+              "year": 2023,
+              "place": 2,
+              "shared": false
+            }
+          ],
+          "careerRecordThrough2025": "87-75 (.537)",
+          "careerHardwareNote": "1 ring (2014 shared) · 2nd in 2019, 2020, 2023",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Jahmyr Gibbs",
+        "nflTeam": "DET",
+        "pos": "RB",
+        "fantasyTeamId": "slumlords",
+        "fantasyTeam": "Indian Trail Slumlords",
+        "fpts": 466.0,
+        "fpg": 35.85,
+        "overallRank": 1,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The Week 1 Punchline, Consolation Contender",
+        "tagline": "First team off the bus, now alive in the consolation bracket.",
+        "roastBullets": [
+          "Scored 176.5 in Week 1 and became the first team off the Survivor bus, and started No. 14 in the power rankings.",
+          "Won the Week 3 kitty with 299 and finished 5-9.",
+          "Beat the Dongers 257.5–210 in the Week 15 consolation game."
+        ]
+      }
+    },
+    {
+      "id": "morningside",
+      "name": "Morningside Muff Divers",
+      "displayName": "Morningside Muff Divers",
+      "owner": "Grizz",
+      "color": "#84CC16",
+      "logo": "img/logos/morningside.jpg",
+      "regularSeasonRank": 14,
+      "playoffSeed": null,
+      "playoffStatus": "Consolation / Chumpionship bracket",
+      "record": {
+        "regularSeason": "4-10",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pf": 2900,
+        "pa": 3280,
+        "regularSeasonRank": 14,
+        "teamsJsonStandings": {
+          "record": "4-10-0",
+          "pf": 2907,
+          "pa": 3283,
+          "standingsRank": 14
+        },
+        "week15": {
+          "week": 15,
+          "bracket": "consolation",
+          "opponentId": "saltese",
+          "opponent": "Saltese Slamm",
+          "pts": 204.5,
+          "oppPts": 177,
+          "result": "W",
+          "margin": 27.5
+        },
+        "nextWeek": {
+          "week": 16,
+          "status": "not posted",
+          "note": "Week 16 pairing not posted on Fantrax as of the latest HQ sync"
+        }
+      },
+      "luckIndex": {
+        "allPlay": {
+          "wins": 48,
+          "losses": 131,
+          "ties": 3,
+          "games": 182,
+          "winPct": 0.272
+        },
+        "expectedWins": 3.81,
+        "actualWins": 4.0,
+        "luckDelta": 0.19,
+        "medianRecord": {
+          "wins": 1,
+          "losses": 12,
+          "ties": 1
+        },
+        "weeklyScoreStdDev": 26.1,
+        "label": "Schedule Neutral"
+      },
+      "highsAndLows": {
+        "bestWeek": {
+          "week": 1,
+          "pts": 258.5,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 237,
+          "result": "W",
+          "margin": 21.5
+        },
+        "worstWeek": {
+          "week": 3,
+          "pts": 144,
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "oppPts": 219,
+          "result": "L",
+          "margin": 75
+        },
+        "biggestWin": {
+          "week": 2,
+          "pts": 215,
+          "opponentId": "substation",
+          "opponent": "Substation",
+          "oppPts": 171,
+          "result": "W",
+          "margin": 44
+        },
+        "worstLoss": {
+          "week": 14,
+          "pts": 217.5,
+          "opponentId": "doubtpfizer",
+          "opponent": "Mrs. Doubtpfizer",
+          "oppPts": 326.5,
+          "result": "L",
+          "margin": 109
+        },
+        "closestLoss": {
+          "week": 10,
+          "pts": 194.5,
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "oppPts": 201,
+          "result": "L",
+          "margin": 6.5
+        },
+        "powerRankingPeak": {
+          "rank": 3,
+          "weeks": [
+            1
+          ]
+        },
+        "powerRankingTrough": {
+          "rank": 14,
+          "weeks": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            15
+          ]
+        },
+        "powerRankingArc": [
+          {
+            "week": 1,
+            "rank": 3
+          },
+          {
+            "week": 2,
+            "rank": 4
+          },
+          {
+            "week": 3,
+            "rank": 10
+          },
+          {
+            "week": 5,
+            "rank": 6
+          },
+          {
+            "week": 6,
+            "rank": 10
+          },
+          {
+            "week": 7,
+            "rank": 12
+          },
+          {
+            "week": 8,
+            "rank": 13
+          },
+          {
+            "week": 9,
+            "rank": 14
+          },
+          {
+            "week": 10,
+            "rank": 14
+          },
+          {
+            "week": 11,
+            "rank": 14
+          },
+          {
+            "week": 12,
+            "rank": 14
+          },
+          {
+            "week": 13,
+            "rank": 14
+          },
+          {
+            "week": 14,
+            "rank": 13
+          },
+          {
+            "week": 15,
+            "rank": 14
+          }
+        ]
+      },
+      "gmHabits": {
+        "transactionLogRows": 61,
+        "wireRows": 60,
+        "addRows": 22,
+        "dropRows": 25,
+        "addDropRows": 13,
+        "transactionTradeRows": 1,
+        "completedTrades": 3,
+        "favoriteTradePartner": {
+          "teamIds": [
+            "doubtpfizer",
+            "eddies",
+            "saltese"
+          ],
+          "trades": 1,
+          "teams": [
+            "Mrs. Doubtpfizer",
+            "The Eddies",
+            "Saltese Slamm"
+          ]
+        },
+        "tradePartners": {
+          "Mrs. Doubtpfizer": 1,
+          "The Eddies": 1,
+          "Saltese Slamm": 1
+        },
+        "faabStarting": 115,
+        "faabSpentOnClaims": 115,
+        "faabSpentOnClaimsCheck": 115,
+        "faabTradedOut": 0,
+        "faabTradedIn": 0,
+        "faabRemaining": 0,
+        "paidClaims": 13,
+        "biggestSingleBid": [
+          {
+            "player": "Ollie Gordon",
+            "amount": 65,
+            "week": 4,
+            "date": "2026-09-30"
+          }
+        ]
+      },
+      "hardwareAndCash": {
+        "weeklyKittyWins": 0,
+        "weeklyKittyWeeks": [],
+        "kittyCashAmount": null,
+        "kittyCashNote": "HQ awards data records kitty winners and scores, not dollar amounts.",
+        "survivorStatus": "Eliminated Week 3",
+        "survivorEliminations": [
+          {
+            "week": 3,
+            "score": 144
+          }
+        ],
+        "survivorReentryWeeks": [],
+        "weeklyTopPlayerAwards": 1,
+        "weeklyTopPlayerWins": [
+          {
+            "week": 6,
+            "side": "defense",
+            "player": "Bobby Okereke",
+            "pos": "LB",
+            "pts": 41
+          }
+        ],
+        "weeklyTopPlayersCoverageWeeks": [
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "seasonTopPlayerLeaderboard": []
+      },
+      "rivalries": {
+        "scope": "2024-2025 (h2h-history.json) + 2026 regular season and championship-bracket games through Week 15; consolation games excluded, matching h2h-history.json",
+        "minGames": 3,
+        "nemesis": {
+          "opponentId": "goats",
+          "opponent": "Valley Old Goats",
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "games": 3,
+          "record": "0-3",
+          "pointDiff": -124.5,
+          "winPct": 0.0
+        },
+        "nemesisTiedWith": [],
+        "victim": {
+          "opponentId": "newman",
+          "opponent": "Newman Lake Sleep Paralysis Demons",
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "games": 3,
+          "record": "2-1",
+          "pointDiff": 77,
+          "winPct": 0.667
+        },
+        "victimTiedWith": [],
+        "tieBreak": "win pct, then point differential, then games played",
+        "history": {
+          "rings": [],
+          "ringCount": 0,
+          "podiumFinishes": [],
+          "careerRecordThrough2025": "59-74-1 (.444)",
+          "careerHardwareNote": "0 rings",
+          "source": "data/history.json (podium, careers; through 2025)"
+        }
+      },
+      "teamMvp": {
+        "name": "Boye Mafe",
+        "nflTeam": "CIN",
+        "pos": "DL,LB",
+        "fantasyTeamId": "morningside",
+        "fantasyTeam": "Morningside Muff Divers",
+        "fpts": 263.0,
+        "fpg": 18.79,
+        "overallRank": 69,
+        "verifiedAgainstPlayerList": true
+      },
+      "wrappedCopy": {
+        "persona": "The $65 Swing",
+        "tagline": "Biggest FAAB splurge of the season, fewest points in the league.",
+        "roastBullets": [
+          "Spent $65 on Ollie Gordon, the biggest single claim of the season.",
+          "Finished 4-10 with 2,900 PF, both last in the league.",
+          "Beat Saltese 204.5–177 in the Week 15 consolation game."
+        ]
+      }
+    }
+  ]
+}
