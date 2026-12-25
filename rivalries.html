@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="wu-hq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="img/wu-mark.png" type="image/png" />
+  <link rel="apple-touch-icon" href="img/wu-mark.png" />
+  <title>Who Owns Whom — Wheels Up Collective</title>
+  <meta name="description" content="All-time rivalry matrix, head-to-head explorer, and franchise trophy case for the WU." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/design-system-tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/design-system-apply.css" />
+  <link rel="stylesheet" href="css/departures.css" />
+  <link rel="stylesheet" href="css/rivalries.css" />
+</head>
+<body class="ds">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="site-nav"></div>
+  <main class="wrap" id="main-content">
+    <header class="page-hero">
+      <span class="eyebrow">The WU · All-time</span>
+      <h1>Who Owns Whom</h1>
+      <p class="lede">Head-to-head history, the 14×14 rivalry matrix, and the franchise trophy case. Fantrax games from 2024 through posted 2026 finals. ESPN years feed the ledger, not the game log.</p>
+      <p class="rv-hero-links">
+        <a class="tap-link" href="#explorer">Matchup explorer</a>
+        <a class="tap-link" href="#matrix">Rivalry matrix</a>
+        <a class="tap-link" href="#trophy">Trophy case</a>
+      </p>
+    </header>
+
+    <p class="muted" id="pageStatus">Loading rivalry history…</p>
+
+    <section class="card rv-section" id="explorer">
+      <h2>Head-to-head explorer</h2>
+      <p class="rv-note">Pick any two clubs in the WU. Records count regular-season games and winners-bracket playoff games. Consolation games stay out, same as the team-page table.</p>
+      <div class="rv-pickers">
+        <label>Club A
+          <select id="pickA" aria-label="Club A"></select>
+        </label>
+        <button type="button" class="btn btn-ghost rv-swap" id="swapSides">Swap</button>
+        <label>Club B
+          <select id="pickB" aria-label="Club B"></select>
+        </label>
+      </div>
+      <div class="rv-matchup" id="explorerBody"></div>
+    </section>
+
+    <section class="card rv-section" id="matrix">
+      <h2>All-time rivalry matrix</h2>
+      <p class="rv-note">Each cell is the row club’s record against the column club. Tap a cell to open that series above.</p>
+      <div class="rv-matrix-wrap">
+        <table class="rv-table" id="matrixTable" aria-label="All-time record of every club against every opponent"></table>
+      </div>
+      <div class="rv-mobile">
+        <label class="rv-filter">Show opponents for
+          <select id="matrixFilter" aria-label="Club for the opponent list"></select>
+        </label>
+        <div class="rv-opp-list" id="oppList"></div>
+      </div>
+      <p class="rv-legend">
+        <span><i class="rv-swatch up"></i>Row club leads</span>
+        <span><i class="rv-swatch down"></i>Row club trails</span>
+        <span><i class="rv-swatch even"></i>Dead even</span>
+      </p>
+    </section>
+
+    <section class="rv-section" id="trophy">
+      <h2>Franchise trophy case</h2>
+      <p class="rv-note">Rings, podium finishes, and all-time win rates through 2025, plus ESPN-era superlatives from the season books.</p>
+      <div class="rv-trophy-grid" id="trophyGrid"></div>
+    </section>
+
+    <section class="card rv-section">
+      <h2>All-time ledger</h2>
+      <p class="rv-note">Historical superlatives from the WU archive.</p>
+      <div class="rv-super" id="superlatives"></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/league.js"></script>
+  <script src="js/rivalries.js"></script>
+</body>
+</html>

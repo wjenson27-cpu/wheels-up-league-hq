@@ -32,6 +32,7 @@ Then open <http://localhost:8080>.
 | `rankings.html` | Power rankings and blurbs. Team names link to team pages. |
 | `awards.html` | Weekly kitty, Survivor, Last Ride, and season award trackers. |
 | `recap.html` | Written week recaps. |
+| `rivalries.html` | Who Owns Whom: head-to-head explorer, 14×14 rivalry matrix, and franchise trophy case. |
 | `history.html` | League history summary. |
 | `archives.html` | 2014–2025 trophy book. This page keeps its own layout. |
 | `podcast.html` | Spotify show. |
