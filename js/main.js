@@ -13,6 +13,7 @@
   const MORE = [
     { href: "awards.html", label: "Awards" },
     { href: "recap.html", label: "Recap" },
+    { href: "rivalries.html", label: "Who Owns Whom" },
     { href: "history.html", label: "History & Archives", also: ["archives.html"] },
     { href: "rosters.html#transactions", label: "Transactions" },
     { href: "schedule.html", label: "Schedule" },

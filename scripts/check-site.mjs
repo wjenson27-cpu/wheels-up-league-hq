@@ -36,6 +36,7 @@ const PAGES = [
   ["faab.html", "/faab.html"],
   ["td-parlay.html", "/td-parlay.html"],
   ["history.html", "/history.html"],
+  ["rivalries.html", "/rivalries.html"],
   ["archives.html", "/archives.html"],
   ["podcast.html", "/podcast.html"],
   ["scoring.html", "/scoring.html"],
@@ -86,8 +87,8 @@ async function checkJson() {
   const required = [
     "index.html", "matchups.html", "standings.html", "team.html", "rosters.html", "trades.html",
     "rankings.html", "recap.html", "awards.html", "faab.html", "td-parlay.html",
-    "history.html", "archives.html", "podcast.html", "scoring.html",
-    "css/styles.css", "js/main.js", "js/config.js", "js/league.js",
+    "history.html", "rivalries.html", "archives.html", "podcast.html", "scoring.html",
+    "css/styles.css", "css/rivalries.css", "js/main.js", "js/config.js", "js/league.js", "js/rivalries.js",
     "js/live-prob.js", "js/matchups-page.js", "scripts/build-matchups-live.mjs",
     "data/matchups-live.json"
   ];
@@ -1135,7 +1136,7 @@ async function checkPages() {
               labels
             };
           });
-          if (privacy.eagle && name !== "recap.html") errors.push("page shows an old Eddies name");
+          if (privacy.eagle && name !== "recap.html" && name !== "rivalries.html") errors.push("page shows an old Eddies name");
           if (name === "recap.html") {
             const recap = await page.evaluate(() => {
               const cards = [...document.querySelectorAll(".recap-card")];
@@ -1337,6 +1338,60 @@ async function checkPages() {
               const npListed = ((live.playoff.nonPlayoff || {}).games || []).length + ((live.playoff.nonPlayoff || {}).teams || []).length;
               if (npListed && !pb.np) errors.push("non-playoff section missing");
               if (pb.wide) errors.push("a bracket slot overflows");
+            }
+          }
+          if (name === "rivalries.html") {
+            const info = await page.evaluate(() => {
+              const text = document.body.innerText || "";
+              const html = document.documentElement.innerHTML || "";
+              const explorer = document.getElementById("explorerBody");
+              const matrix = document.getElementById("matrixTable");
+              const list = document.getElementById("oppList");
+              const trophies = document.querySelectorAll(".rv-franchise").length;
+              const supers = document.querySelectorAll("#superlatives article").length;
+              const overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
+              const matrixVisible = matrix && getComputedStyle(matrix.closest(".rv-matrix-wrap") || matrix).display !== "none";
+              const mobileVisible = list && getComputedStyle(list.closest(".rv-mobile") || list).display !== "none";
+              return {
+                text,
+                html,
+                explorer: explorer ? explorer.innerText : "",
+                cells: matrix ? matrix.querySelectorAll("button.rv-cell").length : 0,
+                opps: list ? list.querySelectorAll(".rv-opp").length : 0,
+                trophies,
+                supers,
+                overflow,
+                matrixVisible,
+                mobileVisible,
+                pickers: Boolean(document.getElementById("pickA") && document.getElementById("pickB")),
+                nav: [...document.querySelectorAll("#navLinks a, #navMoreMenu a")].some((a) => /rivalries\.html/.test(a.getAttribute("href") || ""))
+              };
+            });
+            if (!/Who Owns Whom/.test(info.text)) errors.push("rivalry page title missing");
+            if (!/\bThe Eddies\b/.test(info.text)) errors.push("rivalry page does not say The Eddies");
+            if (/Eagleridge Eddie's|Eagle Ridge Eddies/.test(info.text)) errors.push("rivalry page shows the other Eddies name");
+            if (/\bBill\b/.test(info.text)) errors.push("rivalry page names Bill");
+            if (/\bTowner\b/.test(info.text) && !/Towner Top Aga Bottom/.test(info.text) && !/\bTTAB\b/.test(info.text)) {
+              errors.push("rivalry page uses Towner alone");
+            }
+            if (/(^|[^A-Za-z])Towner([^A-Za-z]|$)/.test(info.text.replace(/Towner Top Aga Bottom/g, ""))) {
+              errors.push("rivalry page uses Towner alone");
+            }
+            if (/\b(pending|bids?|claims?)\b/i.test(info.text)) errors.push("rivalry page mentions a bid, claim, or pending item");
+            if (!info.pickers) errors.push("matchup pickers missing");
+            if (!/\d+-\d+/.test(info.explorer)) errors.push("explorer did not render a series record");
+            if (info.trophies < 14) errors.push(`trophy case has ${info.trophies} clubs`);
+            if (info.supers < 4) errors.push("ledger superlatives missing");
+            if (!info.nav) errors.push("nav is missing Who Owns Whom");
+            if (info.overflow > 1) errors.push(`rivalry page overflows by ${info.overflow}px`);
+            if (viewport.name === "desktop") {
+              if (!info.matrixVisible) errors.push("desktop matrix is hidden");
+              if (info.cells !== 14 * 13) errors.push(`matrix has ${info.cells} cells`);
+            }
+            if (viewport.name === "mobile") {
+              if (!info.mobileVisible) errors.push("mobile opponent list is hidden");
+              if (info.opps !== 13) errors.push(`mobile list has ${info.opps} opponents`);
+              if (info.matrixVisible) errors.push("phone still shows the 14x14 grid");
             }
           }
           if (name === "schedule.html") {
