@@ -11,6 +11,7 @@
   ];
 
   const MORE = [
+    { href: "wrapped-2026/", label: "Wrapped" },
     { href: "awards.html", label: "Awards" },
     { href: "recap.html", label: "Recap" },
     { href: "history.html", label: "History & Archives", also: ["archives.html"] },

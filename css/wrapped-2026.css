@@ -1,0 +1,680 @@
+/* WU Wrapped 2026 — Flight Log / Boarding Pass preview */
+
+:root {
+  --wu-bg: #061428;
+  --wu-bg-deep: #04101F;
+  --wu-surface: #0B2240;
+  --wu-border: #1E3A5F;
+  --wu-text: #EAF0F7;
+  --wu-muted: #AFC0D6;
+  --wu-green: #6CC24A;
+  --wu-gold: #E9B44C;
+  --wu-pass: #F4EFE3;
+  --wu-pass-ink: #0B2240;
+  --wu-pass-muted: #4C607A;
+  --wu-pass-line: #C9C1AE;
+  --wu-tap: 44px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  background: var(--wu-bg-deep);
+  color: var(--wu-text);
+  font-family: "Archivo", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; }
+
+[hidden] { display: none !important; }
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  background: var(--wu-green);
+  color: #0A1A0A;
+  padding: 8px 12px;
+  z-index: 80;
+}
+.skip-link:focus { top: 8px; }
+
+.landing {
+  min-height: 100dvh;
+  background:
+    radial-gradient(1200px 500px at 50% -10%, rgba(108, 194, 74, 0.12), transparent 55%),
+    linear-gradient(180deg, var(--wu-bg) 0%, var(--wu-bg-deep) 100%);
+  padding: 16px 16px 28px;
+}
+
+.landing-hero {
+  max-width: 920px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.hq-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--wu-tap);
+  color: var(--wu-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.wu-mark {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 8px auto 12px;
+  object-fit: contain;
+}
+
+.kicker {
+  margin: 0 0 8px;
+  color: var(--wu-green);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.landing-hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 7vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.lede {
+  margin: 0 auto 12px;
+  max-width: 36rem;
+  color: var(--wu-muted);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.preview-badge,
+.preview-footer {
+  color: var(--wu-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.preview-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  margin: 0 0 16px;
+  padding: 6px 12px;
+  border: 1px solid var(--wu-border);
+  border-radius: 999px;
+  background: rgba(11, 34, 64, 0.8);
+}
+
+.play-league {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  min-width: min(100%, 320px);
+  padding: 0 22px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--wu-green);
+  color: #0A1A0A;
+  font: 800 16px/1 "Archivo", sans-serif;
+  cursor: pointer;
+}
+
+.play-league:focus-visible,
+.team-tile:focus-visible,
+.story-nav:focus-visible,
+.story-close:focus-visible,
+.save-pass:focus-visible {
+  outline: 3px solid #8BD86A;
+  outline-offset: 2px;
+}
+
+.landing-main {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.grid-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.grid-help {
+  margin: 0 0 12px;
+  color: var(--wu-muted);
+  font-size: 13px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.team-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 132px;
+  padding: 12px 8px;
+  border: 1px solid var(--wu-border);
+  border-radius: 14px;
+  background: var(--wu-surface);
+  color: var(--wu-text);
+  cursor: pointer;
+  text-align: center;
+}
+
+.team-tile img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--tile-accent, var(--wu-green));
+}
+
+.team-tile .tile-name {
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.team-tile .tile-code {
+  color: var(--wu-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.preview-footer {
+  max-width: 920px;
+  margin: 24px auto 0;
+  text-align: center;
+}
+
+.story {
+  position: relative;
+  height: 100dvh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, var(--wu-bg) 0%, var(--wu-bg-deep) 100%);
+  overflow: hidden;
+}
+
+.story-progress {
+  display: flex;
+  gap: 4px;
+  padding: 10px 12px 0;
+  z-index: 5;
+}
+
+.story-progress span {
+  flex: 1;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(175, 192, 214, 0.28);
+}
+
+.story-progress span.is-done,
+.story-progress span.is-current {
+  background: var(--wu-green);
+}
+
+.story-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 12px;
+  z-index: 5;
+}
+
+.story-close,
+.story-nav,
+.save-pass {
+  min-height: var(--wu-tap);
+  min-width: var(--wu-tap);
+  border-radius: 12px;
+  border: 1px solid var(--wu-border);
+  background: var(--wu-surface);
+  color: var(--wu-text);
+  font: 700 14px/1 "Archivo", sans-serif;
+  cursor: pointer;
+  padding: 0 14px;
+}
+
+.story-label {
+  margin: 0;
+  color: var(--wu-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.story-stage {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 8px 16px 12px;
+  z-index: 4;
+}
+
+.story-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px 4px;
+  z-index: 6;
+}
+
+.story-footer {
+  margin: 0 16px 10px;
+  z-index: 6;
+}
+
+.tap-zone {
+  position: absolute;
+  top: 72px;
+  bottom: 108px;
+  width: 28%;
+  border: 0;
+  background: transparent;
+  z-index: 3;
+}
+.tap-left { left: 0; }
+.tap-right { right: 0; }
+
+.slide {
+  max-width: 720px;
+  margin: 0 auto;
+  min-height: 100%;
+}
+
+.slide h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 6vw, 36px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.slide .sub {
+  margin: 0 0 16px;
+  color: var(--wu-muted);
+  line-height: 1.45;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.stat-card,
+.award-card,
+.mvp-card,
+.note-card {
+  background: var(--wu-surface);
+  border: 1px solid var(--wu-border);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.stat-card .label,
+.award-card .label,
+.pass-stat .label {
+  display: block;
+  color: var(--wu-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.stat-card .value,
+.award-card .value {
+  display: block;
+  margin-top: 4px;
+  color: var(--wu-green);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.award-card .award-title {
+  margin: 0 0 8px;
+  color: var(--wu-gold);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.team-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.team-row img,
+.crest {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent, var(--wu-green));
+  flex: none;
+}
+
+.team-row .who {
+  min-width: 0;
+}
+
+.team-row .who strong {
+  display: block;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.team-row .who span {
+  color: var(--wu-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.award-card .team-row img,
+.mvp-card .team-row img {
+  width: 36px;
+  height: 36px;
+}
+.award-card .team-row,
+.mvp-card .team-row {
+  align-items: flex-start;
+}
+
+.persona-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  min-height: 32px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--accent, var(--wu-green));
+  color: var(--wu-text);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.intro-crest {
+  width: 112px;
+  height: 112px;
+  margin: 8px auto 12px;
+  display: block;
+}
+
+.center { text-align: center; }
+
+.roast-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: var(--wu-muted);
+}
+
+.roast-list li { margin: 0 0 8px; }
+
+.small-note {
+  margin: 12px 0 0;
+  color: var(--wu-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.stand-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.stand-table th,
+.stand-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--wu-border);
+  text-align: left;
+}
+.stand-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.stand-table td:nth-child(4),
+.stand-table th:nth-child(4) { white-space: nowrap; }
+
+.boarding-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.boarding-pass {
+  width: min(100%, 360px);
+  background: var(--wu-pass);
+  color: var(--wu-pass-ink);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.pass-brandbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 8px;
+  background: #061428;
+  color: #EAF0F7;
+}
+.pass-brandbar img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+.pass-brandbar .pass-kicker { color: #EAF0F7; }
+.pass-brandbar .pass-brand { color: #6CC24A; }
+
+.pass-stripe { height: 10px; background: var(--accent, var(--wu-green)); }
+
+.pass-head,
+.pass-body,
+.pass-stub {
+  padding: 12px 14px;
+}
+
+.pass-kicker {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.pass-brand {
+  margin: 2px 0 0;
+  color: var(--wu-pass-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pass-id {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.pass-id img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent, var(--wu-green));
+}
+
+.pass-id .code-label,
+.pass-stat .label {
+  color: var(--wu-pass-muted);
+}
+
+.pass-id .code {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.pass-id .team-name {
+  margin: 2px 0 6px;
+  font-size: 16px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.pass-id .persona-pill {
+  color: var(--wu-pass-ink);
+  background: rgba(11, 34, 64, 0.06);
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  color: var(--wu-pass-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.route .line {
+  flex: 1;
+  border-top: 2px dashed var(--wu-pass-line);
+  position: relative;
+}
+
+.route .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent, var(--wu-green));
+}
+
+.pass-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pass-stat .value {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.pass-perf {
+  border-top: 2px dashed var(--wu-pass-line);
+  margin: 0 10px;
+}
+
+.pass-stub .story-kicker {
+  margin: 0 0 4px;
+  color: var(--wu-pass-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.pass-stub .tagline {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.barcode {
+  height: 28px;
+  background: repeating-linear-gradient(
+    90deg,
+    #0B2240 0 2px,
+    transparent 2px 4px,
+    #0B2240 4px 5px,
+    transparent 5px 8px,
+    #0B2240 8px 11px,
+    transparent 11px 13px
+  );
+}
+
+.pass-code {
+  margin: 6px 0 0;
+  color: var(--wu-pass-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.save-pass {
+  width: min(100%, 360px);
+  background: var(--wu-green);
+  color: #0A1A0A;
+  border-color: transparent;
+}
+
+.load-error {
+  padding: 24px;
+  text-align: center;
+}
+
+@media (min-width: 720px) {
+  .team-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 430px) {
+  .slide .stat-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 390px) {
+  .landing { padding: 12px 12px 24px; }
+  .story-stage { padding: 8px 12px 12px; }
+  .pass-stats { gap: 6px; }
+}
+
+@media (max-height: 430px) and (orientation: landscape) {
+  .landing-hero h1 { font-size: 26px; }
+  .wu-mark { width: 48px; height: 48px; }
+  .team-tile { min-height: 108px; }
+  .story-stage { padding-top: 4px; }
+  .intro-crest { width: 72px; height: 72px; }
+  .tap-zone { top: 56px; bottom: 88px; }
+  .boarding-pass { width: min(100%, 520px); }
+}

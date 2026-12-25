@@ -1323,6 +1323,8 @@ body.week-recap-open { overflow: hidden; }
   border-radius: 10px;
   box-shadow: var(--shadow);
   z-index: 120;
+  max-height: min(70vh, 28rem);
+  overflow-y: auto;
 }
 .nav-more.open .nav-more-menu,
 .nav-more:focus-within .nav-more-menu { display: block; }
